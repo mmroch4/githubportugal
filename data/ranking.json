@@ -1,13 +1,13 @@
 {
- "geradoEm": "2026-11-23T16:13:41.713Z",
- "totalAnalisado": 5109,
+ "geradoEm": "2026-11-30T17:23:22.528Z",
+ "totalAnalisado": 5115,
  "pessoas": [
   {
    "login": "0Darkn",
    "nome": "José Raposo ",
    "avatar": "https://avatars.githubusercontent.com/u/164822269?s=96&u=a9a006ab3ce37d758a94b2266c11da7c73f8b7f9&v=4",
    "localizacao": "Lisbon to Mars",
-   "seguidores": 4548,
+   "seguidores": 4557,
    "contribuicoes": 281,
    "cidade": "lisboa"
   },
@@ -25,8 +25,8 @@
    "nome": "André Baptista",
    "avatar": "https://avatars.githubusercontent.com/u/4028874?s=96&u=78cc00732d12f3b78149033d6bd01d7f76f1756d&v=4",
    "localizacao": "Portugal",
-   "seguidores": 645,
-   "contribuicoes": 44,
+   "seguidores": 646,
+   "contribuicoes": 43,
    "cidade": "outra"
   },
   {
@@ -34,8 +34,8 @@
    "nome": "Ferit",
    "avatar": "https://avatars.githubusercontent.com/u/3106907?s=96&u=156a7a0d0df01dfde11e7f49d7f9477bcb4a82b7&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 140,
-   "contribuicoes": 2972,
+   "seguidores": 139,
+   "contribuicoes": 2941,
    "cidade": "lisboa"
   },
   {
@@ -71,7 +71,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/105572537?s=96&u=72d5792bd6378fae767a0324e2e9d20e404ac43d&v=4",
    "localizacao": "Lisboa",
    "seguidores": 540,
-   "contribuicoes": 16,
+   "contribuicoes": 17,
    "cidade": "lisboa"
   },
   {
@@ -79,8 +79,8 @@
    "nome": "Afonso Martins",
    "avatar": "https://avatars.githubusercontent.com/u/88838373?s=96&u=a3346582d303020236c8c8e01a70c4507928c057&v=4",
    "localizacao": "Braga",
-   "seguidores": 50,
-   "contribuicoes": 151,
+   "seguidores": 53,
+   "contribuicoes": 152,
    "cidade": "braga"
   },
   {
@@ -89,7 +89,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/12702456?s=96&u=a76bbcbc73f76baf21c8f48f8fec2aed0aa33544&v=4",
    "localizacao": "Coimbra",
    "seguidores": 7,
-   "contribuicoes": 385,
+   "contribuicoes": 342,
    "cidade": "coimbra"
   },
   {
@@ -134,7 +134,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/147250246?s=96&u=2372e393cb795a2ea07e28d647b3678c993524f5&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 22,
-   "contribuicoes": 1105,
+   "contribuicoes": 1100,
    "cidade": "braga"
   },
   {
@@ -151,7 +151,7 @@
    "nome": "Oleh Krehel",
    "avatar": "https://avatars.githubusercontent.com/u/2937359?s=96&u=e6ef55f2c196413dc7e690a7321523055e6241ab&v=4",
    "localizacao": "Matosinhos, Portugal",
-   "seguidores": 1853,
+   "seguidores": 1854,
    "contribuicoes": 14,
    "cidade": "outra"
   },
@@ -161,7 +161,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1655859?s=96&u=91af90243a5351e95ffce6a0ff5a86bbb91927e5&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 227,
-   "contribuicoes": 1115,
+   "contribuicoes": 1188,
    "cidade": "lisboa"
   },
   {
@@ -179,7 +179,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/24493328?s=96&u=62a01d3c941f69cdf0b9f081f64773a033712574&v=4",
    "localizacao": "Aveiro, Portugal",
    "seguidores": 132,
-   "contribuicoes": 6401,
+   "contribuicoes": 6425,
    "cidade": "outra"
   },
   {
@@ -187,8 +187,8 @@
    "nome": "Adam Johnson",
    "avatar": "https://avatars.githubusercontent.com/u/857609?s=96&v=4",
    "localizacao": "London / Lisbon",
-   "seguidores": 3985,
-   "contribuicoes": 3469,
+   "seguidores": 3981,
+   "contribuicoes": 3453,
    "cidade": "lisboa"
   },
   {
@@ -196,7 +196,7 @@
    "nome": "António Duarte Costa",
    "avatar": "https://avatars.githubusercontent.com/u/118270?s=96&v=4",
    "localizacao": "Braga - Portugal",
-   "seguidores": 88,
+   "seguidores": 87,
    "contribuicoes": 59,
    "cidade": "braga"
   },
@@ -205,8 +205,8 @@
    "nome": "Adolfo Usier ",
    "avatar": "https://avatars.githubusercontent.com/u/35583002?s=96&u=44c8cf1daeb1b2399439f5c3fe5f174d42c9ad0f&v=4",
    "localizacao": "Coimbra, Portugal",
-   "seguidores": 132,
-   "contribuicoes": 12707,
+   "seguidores": 131,
+   "contribuicoes": 13034,
    "cidade": "coimbra"
   },
   {
@@ -215,7 +215,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/169837?s=96&v=4",
    "localizacao": "Coimbra",
    "seguidores": 207,
-   "contribuicoes": 293,
+   "contribuicoes": 289,
    "cidade": "coimbra"
   },
   {
@@ -223,8 +223,8 @@
    "nome": "Afonso Martins",
    "avatar": "https://avatars.githubusercontent.com/u/145707571?s=96&u=aa4b8b992b46ebd962e1c0200566dc1548068acc&v=4",
    "localizacao": "Braga",
-   "seguidores": 64,
-   "contribuicoes": 170,
+   "seguidores": 65,
+   "contribuicoes": 163,
    "cidade": "braga"
   },
   {
@@ -233,7 +233,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/116525378?s=96&u=a3e6202aed40a8eb54505bb2865f02a96167e093&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 249,
-   "contribuicoes": 990,
+   "contribuicoes": 1007,
    "cidade": "lisboa"
   },
   {
@@ -250,8 +250,8 @@
    "nome": "André Cadete",
    "avatar": "https://avatars.githubusercontent.com/u/71138696?s=96&u=c0664c7a5122dcce21be2a692e0cefe46adfaa98&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 26,
-   "contribuicoes": 1507,
+   "seguidores": 28,
+   "contribuicoes": 1502,
    "cidade": "lisboa"
   },
   {
@@ -269,7 +269,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/4395895?s=96&u=38a3a30df49f7e0af44736fc596842d09dfabccb&v=4",
    "localizacao": "Portugal",
    "seguidores": 74,
-   "contribuicoes": 4055,
+   "contribuicoes": 3962,
    "cidade": "outra"
   },
   {
@@ -287,7 +287,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/107698197?s=96&u=494fb3497687cb1930c6dca488a915ee65d2ac81&v=4",
    "localizacao": "Porto - Portugal",
    "seguidores": 46,
-   "contribuicoes": 436,
+   "contribuicoes": 452,
    "cidade": "porto"
   },
   {
@@ -295,8 +295,8 @@
    "nome": "Alcides Fonseca",
    "avatar": "https://avatars.githubusercontent.com/u/7089?s=96&u=54ad9150d2af1191e74e27b9b3a6fce6b7ec1a67&v=4",
    "localizacao": "Lisboa, Portugal",
-   "seguidores": 358,
-   "contribuicoes": 1811,
+   "seguidores": 357,
+   "contribuicoes": 1837,
    "cidade": "lisboa"
   },
   {
@@ -305,7 +305,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/38806121?s=96&u=05446d587fca577d19ea91499b0ae9ce4d66c3ae&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 483,
-   "contribuicoes": 134,
+   "contribuicoes": 130,
    "cidade": "lisboa"
   },
   {
@@ -322,8 +322,8 @@
    "nome": "Alexandro Castro",
    "avatar": "https://avatars.githubusercontent.com/u/10711649?s=96&u=753be56b80f5a8d1f84ebff3db3999e829ceffe4&v=4",
    "localizacao": "Portugal",
-   "seguidores": 182,
-   "contribuicoes": 2618,
+   "seguidores": 181,
+   "contribuicoes": 2601,
    "cidade": "outra"
   },
   {
@@ -340,8 +340,8 @@
    "nome": "Allan Pereira Abrahão",
    "avatar": "https://avatars.githubusercontent.com/u/68200962?s=96&u=98552790fd6085d0ac95d80c8da5836a7018af13&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 262,
-   "contribuicoes": 318,
+   "seguidores": 258,
+   "contribuicoes": 325,
    "cidade": "lisboa"
   },
   {
@@ -350,7 +350,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/42935195?s=96&u=9eb623ab5e7231b58f2bd3ee68b4dd2dc18a3fc6&v=4",
    "localizacao": "Portugal",
    "seguidores": 83,
-   "contribuicoes": 3575,
+   "contribuicoes": 3768,
    "cidade": "outra"
   },
   {
@@ -358,7 +358,7 @@
    "nome": "Tiago Alves",
    "avatar": "https://avatars.githubusercontent.com/u/407470?s=96&v=4",
    "localizacao": "Porto",
-   "seguidores": 121,
+   "seguidores": 120,
    "contribuicoes": 7,
    "cidade": "porto"
   },
@@ -367,7 +367,7 @@
    "nome": "Álvaro Lopes",
    "avatar": "https://avatars.githubusercontent.com/u/146481?s=96&v=4",
    "localizacao": "Coimbra, Portugal",
-   "seguidores": 59,
+   "seguidores": 60,
    "contribuicoes": 2,
    "cidade": "coimbra"
   },
@@ -377,8 +377,17 @@
    "avatar": "https://avatars.githubusercontent.com/u/118547?s=96&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 101,
-   "contribuicoes": 737,
+   "contribuicoes": 744,
    "cidade": "braga"
+  },
+  {
+   "login": "amdj15",
+   "nome": "Anton Biliaiev",
+   "avatar": "https://avatars.githubusercontent.com/u/3541552?s=96&u=22064e8586cef5870ab6a82fcf215db84b9cf1c6&v=4",
+   "localizacao": "Lisbon, Portugal",
+   "seguidores": 182,
+   "contribuicoes": 0,
+   "cidade": "lisboa"
   },
   {
    "login": "amyodov",
@@ -386,7 +395,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/672311?s=96&u=93ae5160aa269bce2dc95c092d91a41508ffc18d&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 22,
-   "contribuicoes": 963,
+   "contribuicoes": 975,
    "cidade": "coimbra"
   },
   {
@@ -413,7 +422,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/22928302?s=96&u=7543d1dedd00571d20d4a61f7ebfc872e2f3555d&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 27,
-   "contribuicoes": 1533,
+   "contribuicoes": 1618,
    "cidade": "lisboa"
   },
   {
@@ -421,8 +430,8 @@
    "nome": "Andrea Peruffo",
    "avatar": "https://avatars.githubusercontent.com/u/5792097?s=96&u=4b5cf9b70eb1633a91849488fef988110c305bec&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 174,
-   "contribuicoes": 1984,
+   "seguidores": 175,
+   "contribuicoes": 2024,
    "cidade": "lisboa"
   },
   {
@@ -430,8 +439,8 @@
    "nome": "André Brás",
    "avatar": "https://avatars.githubusercontent.com/u/410131?s=96&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 52,
-   "contribuicoes": 1134,
+   "seguidores": 50,
+   "contribuicoes": 1697,
    "cidade": "lisboa"
   },
   {
@@ -449,7 +458,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/24394220?s=96&u=03ce1d5334ea2bc2062c91adabb79335141ec85f&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 7,
-   "contribuicoes": 301,
+   "contribuicoes": 299,
    "cidade": "coimbra"
   },
   {
@@ -457,8 +466,8 @@
    "nome": "André Neves",
    "avatar": "https://avatars.githubusercontent.com/u/3869532?s=96&u=943d52e7715e9a9563824e16db060732cd31e32c&v=4",
    "localizacao": "Braga, Portugal",
-   "seguidores": 60,
-   "contribuicoes": 8,
+   "seguidores": 59,
+   "contribuicoes": 10,
    "cidade": "braga"
   },
   {
@@ -467,7 +476,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/147782?s=96&u=a0f6a10bed5d9fd2b39b82c806fcef164b0168ab&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 63,
-   "contribuicoes": 2382,
+   "contribuicoes": 2374,
    "cidade": "porto"
   },
   {
@@ -476,7 +485,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/23224577?s=96&u=740c4b15c7abfdbcb9f31dd1345a3775dbe6ce7b&v=4",
    "localizacao": "Porto",
    "seguidores": 40,
-   "contribuicoes": 301,
+   "contribuicoes": 308,
    "cidade": "porto"
   },
   {
@@ -485,7 +494,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/12762356?s=96&u=6df9a1a7bc019d8616f342c0dd67d0110615e5d9&v=4",
    "localizacao": "Portugal",
    "seguidores": 579,
-   "contribuicoes": 1077,
+   "contribuicoes": 1108,
    "cidade": "outra"
   },
   {
@@ -494,7 +503,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/2513664?s=96&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 5,
-   "contribuicoes": 333,
+   "contribuicoes": 359,
    "cidade": "braga"
   },
   {
@@ -502,8 +511,8 @@
    "nome": "André Silva",
    "avatar": "https://avatars.githubusercontent.com/u/123550?s=96&u=ea5672a6956ddf8b7a138064fb1011be6e2a934d&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 374,
-   "contribuicoes": 1271,
+   "seguidores": 373,
+   "contribuicoes": 1285,
    "cidade": "porto"
   },
   {
@@ -511,8 +520,8 @@
    "nome": "Andrey Romanov",
    "avatar": "https://avatars.githubusercontent.com/u/2734841?s=96&u=0701f94ecbb1c964d27820d7f78aa90e96633995&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 714,
-   "contribuicoes": 45,
+   "seguidores": 711,
+   "contribuicoes": 46,
    "cidade": "lisboa"
   },
   {
@@ -538,7 +547,7 @@
    "nome": "António Pedro",
    "avatar": "https://avatars.githubusercontent.com/u/42675180?s=96&u=42285f90292573b1b05fd4d15fd08a7892dcd31c&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 205,
+   "seguidores": 207,
    "contribuicoes": 109,
    "cidade": "porto"
   },
@@ -547,8 +556,8 @@
    "nome": "Antonio Brandao",
    "avatar": "https://avatars.githubusercontent.com/u/464121?s=96&u=4447ee48270365b26dd48664ca81c2dafd53d5c1&v=4",
    "localizacao": "Braga, Portugal",
-   "seguidores": 73,
-   "contribuicoes": 62,
+   "seguidores": 72,
+   "contribuicoes": 54,
    "cidade": "braga"
   },
   {
@@ -557,7 +566,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/3236388?s=96&u=b0cdd1c76a97da125def805a3234395d4d8e7ff5&v=4",
    "localizacao": "Braga, portugal",
    "seguidores": 95,
-   "contribuicoes": 5,
+   "contribuicoes": 6,
    "cidade": "braga"
   },
   {
@@ -565,8 +574,8 @@
    "nome": "Antônio Lucas",
    "avatar": "https://avatars.githubusercontent.com/u/161335582?s=96&u=67f6f8a7138bc6810fe59e3698e80f8fd7eff00c&v=4",
    "localizacao": "Coimbra, Portugal",
-   "seguidores": 38,
-   "contribuicoes": 6,
+   "seguidores": 36,
+   "contribuicoes": 4,
    "cidade": "coimbra"
   },
   {
@@ -575,7 +584,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/44723227?s=96&u=77c3a6766ed7cf93ff376ded6480d034bcce1ce0&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 6,
-   "contribuicoes": 223,
+   "contribuicoes": 200,
    "cidade": "braga"
   },
   {
@@ -584,7 +593,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/5618493?s=96&u=ec6620714c5ecde3a26e249ed706136c2d4dd47b&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 110,
-   "contribuicoes": 364,
+   "contribuicoes": 360,
    "cidade": "porto"
   },
   {
@@ -593,7 +602,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/35626?s=96&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 320,
-   "contribuicoes": 151,
+   "contribuicoes": 188,
    "cidade": "porto"
   },
   {
@@ -601,7 +610,7 @@
    "nome": "Andreia Ribeiro",
    "avatar": "https://avatars.githubusercontent.com/u/80212431?s=96&u=d9b61d63e312750a06d2704d3a244342842b0a84&v=4",
    "localizacao": "Braga, Portugal",
-   "seguidores": 109,
+   "seguidores": 110,
    "contribuicoes": 0,
    "cidade": "braga"
   },
@@ -610,8 +619,8 @@
    "nome": "Art Shendrik",
    "avatar": "https://avatars.githubusercontent.com/u/423417?s=96&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 124,
-   "contribuicoes": 5317,
+   "seguidores": 125,
+   "contribuicoes": 5438,
    "cidade": "lisboa"
   },
   {
@@ -637,8 +646,8 @@
    "nome": "Antonin Do Souto",
    "avatar": "https://avatars.githubusercontent.com/u/122133590?s=96&u=96612dfd6f2c9c536453caaef7202d2a40c2497b&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 50,
-   "contribuicoes": 1014,
+   "seguidores": 51,
+   "contribuicoes": 1079,
    "cidade": "porto"
   },
   {
@@ -646,8 +655,8 @@
    "nome": "Diogo Azevedo",
    "avatar": "https://avatars.githubusercontent.com/u/183098609?s=96&u=871f11a1d11ec8256c326f7f18823283342ef94b&v=4",
    "localizacao": "Braga, Portugal",
-   "seguidores": 50,
-   "contribuicoes": 6732,
+   "seguidores": 51,
+   "contribuicoes": 6624,
    "cidade": "braga"
   },
   {
@@ -656,7 +665,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/121353318?s=96&u=3a5f2a3dbea9b0459fc09421c988b10cd16e1a41&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 113,
-   "contribuicoes": 129,
+   "contribuicoes": 125,
    "cidade": "porto"
   },
   {
@@ -665,7 +674,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/31757501?s=96&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 1,
-   "contribuicoes": 225,
+   "contribuicoes": 208,
    "cidade": "coimbra"
   },
   {
@@ -674,7 +683,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1048589?s=96&u=96823c5ec0d7d331a0513bd051a85fbe45acd607&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 68,
-   "contribuicoes": 1449,
+   "contribuicoes": 1446,
    "cidade": "lisboa"
   },
   {
@@ -700,7 +709,7 @@
    "nome": "Leonardo Bastos ",
    "avatar": "https://avatars.githubusercontent.com/u/74212269?s=96&u=4252359c8d8df0d89fa71b5240d8df4a16c8143b&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 410,
+   "seguidores": 415,
    "contribuicoes": 198,
    "cidade": "porto"
   },
@@ -709,7 +718,7 @@
    "nome": "Bruno Caceiro",
    "avatar": "https://avatars.githubusercontent.com/u/2139254?s=96&u=9732be45d5c1c69f706d1207eeccf363c639f320&v=4",
    "localizacao": "Coimbra",
-   "seguidores": 24,
+   "seguidores": 25,
    "contribuicoes": 5,
    "cidade": "coimbra"
   },
@@ -718,8 +727,8 @@
    "nome": "Bruno Mendes",
    "avatar": "https://avatars.githubusercontent.com/u/61701401?s=96&u=302e45ddc7e5c7a2f8f363b25344075d4df3fd8f&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 138,
-   "contribuicoes": 1969,
+   "seguidores": 140,
+   "contribuicoes": 1978,
    "cidade": "porto"
   },
   {
@@ -727,8 +736,8 @@
    "nome": "Benevanio",
    "avatar": "https://avatars.githubusercontent.com/u/78994881?s=96&u=2dddbaddd3fde0f19ac795170674759ee7954850&v=4",
    "localizacao": "Porto Da Folha-SE",
-   "seguidores": 131,
-   "contribuicoes": 827,
+   "seguidores": 130,
+   "contribuicoes": 847,
    "cidade": "porto"
   },
   {
@@ -745,7 +754,7 @@
    "nome": "Bernardo Trindade de Abreu",
    "avatar": "https://avatars.githubusercontent.com/u/13338262?s=96&u=26cb1b348a0f4ce32ed4f7eae70fc614c9d46dcd&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 46,
+   "seguidores": 45,
    "contribuicoes": 588,
    "cidade": "porto"
   },
@@ -754,7 +763,7 @@
    "nome": "Bruno Correia",
    "avatar": "https://avatars.githubusercontent.com/u/2984462?s=96&u=d6d7c63c90c8110b6eaec704979048ba5fc99b28&v=4",
    "localizacao": "Coimbra, Portugal",
-   "seguidores": 63,
+   "seguidores": 62,
    "contribuicoes": 79,
    "cidade": "coimbra"
   },
@@ -763,8 +772,8 @@
    "nome": "Bruno Martins",
    "avatar": "https://avatars.githubusercontent.com/u/1696148?s=96&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 428,
-   "contribuicoes": 2104,
+   "seguidores": 427,
+   "contribuicoes": 2122,
    "cidade": "lisboa"
   },
   {
@@ -773,16 +782,25 @@
    "avatar": "https://avatars.githubusercontent.com/u/118073776?s=96&u=865a33518ae7a415ef79d5fa6f417194e05d2418&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 3,
-   "contribuicoes": 186,
+   "contribuicoes": 187,
+   "cidade": "coimbra"
+  },
+  {
+   "login": "billy-esteves",
+   "nome": "billy-esteves",
+   "avatar": "https://avatars.githubusercontent.com/u/150725388?s=96&u=129e2ea1511c40249a906d6471a11e9c480c7b65&v=4",
+   "localizacao": "Coimbra",
+   "seguidores": 5,
+   "contribuicoes": 176,
    "cidade": "coimbra"
   },
   {
    "login": "birth1mark",
-   "nome": "Pedro",
+   "nome": "birth1mark",
    "avatar": "https://avatars.githubusercontent.com/u/4558616?s=96&u=7bdc3f0fb3995d7577aa0b51a2b49fcd644829e6&v=4",
    "localizacao": "Oporto",
-   "seguidores": 4,
-   "contribuicoes": 333,
+   "seguidores": 5,
+   "contribuicoes": 375,
    "cidade": "porto"
   },
   {
@@ -790,8 +808,8 @@
    "nome": "Björn Johansson",
    "avatar": "https://avatars.githubusercontent.com/u/9726401?s=96&u=fd382c83f754256948630ec07bf716a46c7066b9&v=4",
    "localizacao": "Braga, Portugal",
-   "seguidores": 66,
-   "contribuicoes": 333,
+   "seguidores": 65,
+   "contribuicoes": 315,
    "cidade": "braga"
   },
   {
@@ -800,7 +818,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/2600471?s=96&u=41f242110719685e324a81048b5f0a1339364f14&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 61,
-   "contribuicoes": 1328,
+   "contribuicoes": 1359,
    "cidade": "lisboa"
   },
   {
@@ -809,7 +827,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/20261421?s=96&u=e14a7bc9f0ba82492fa91ff041c4bd1ea7a62925&v=4",
    "localizacao": "Portugal - Braga",
    "seguidores": 134,
-   "contribuicoes": 763,
+   "contribuicoes": 723,
    "cidade": "braga"
   },
   {
@@ -835,8 +853,8 @@
    "nome": "Orne Brocaar",
    "avatar": "https://avatars.githubusercontent.com/u/165497?s=96&u=93ed22c26e46fb293b5ecdf9c35a9412d0e4ace7&v=4",
    "localizacao": "Aljezur, Algarve, Portugal",
-   "seguidores": 1045,
-   "contribuicoes": 518,
+   "seguidores": 1047,
+   "contribuicoes": 530,
    "cidade": "outra"
   },
   {
@@ -845,7 +863,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/2729225?s=96&u=a47bf5060758e84dbae296e47ab59e5eacf2625c&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 144,
-   "contribuicoes": 275,
+   "contribuicoes": 276,
    "cidade": "braga"
   },
   {
@@ -853,8 +871,8 @@
    "nome": "Bruno Amaral",
    "avatar": "https://avatars.githubusercontent.com/u/543344?s=96&u=69618a26b1544638fee1b4a40565055cfd2e9928&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 83,
-   "contribuicoes": 2574,
+   "seguidores": 84,
+   "contribuicoes": 2588,
    "cidade": "lisboa"
   },
   {
@@ -863,7 +881,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/35770396?s=96&u=784e0a177387638c09e20104494c1f2041c50991&v=4",
    "localizacao": "Braga",
    "seguidores": 4,
-   "contribuicoes": 2309,
+   "contribuicoes": 2583,
    "cidade": "braga"
   },
   {
@@ -872,7 +890,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/2318030?s=96&u=123eafcbc5eb3bcf00fa21336df9d55f74c2e859&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 84,
-   "contribuicoes": 530,
+   "contribuicoes": 527,
    "cidade": "coimbra"
   },
   {
@@ -881,16 +899,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1239616?s=96&u=6a9bfea14526fc6c7e36997db2cf8a875c426250&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 228,
-   "contribuicoes": 158,
-   "cidade": "porto"
-  },
-  {
-   "login": "brunocasanova",
-   "nome": "Bruno Casanova",
-   "avatar": "https://avatars.githubusercontent.com/u/4107768?s=96&v=4",
-   "localizacao": "Póvoa de Varzim, Porto, Portugal",
-   "seguidores": 2352,
-   "contribuicoes": 0,
+   "contribuicoes": 161,
    "cidade": "porto"
   },
   {
@@ -908,7 +917,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/5984159?s=96&u=b4c1d3f9820c390d094dca810207a7960cb5b9c4&v=4",
    "localizacao": "Porto - Portugal",
    "seguidores": 116,
-   "contribuicoes": 71,
+   "contribuicoes": 41,
    "cidade": "porto"
   },
   {
@@ -917,7 +926,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/60748944?s=96&u=4d0ba3854a0d411b0ff64e57e9f2b2353422d6db&v=4",
    "localizacao": "Porto",
    "seguidores": 46,
-   "contribuicoes": 261,
+   "contribuicoes": 260,
    "cidade": "porto"
   },
   {
@@ -926,7 +935,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/600419?s=96&u=e7f1e57f78c31e7610285bf85a505f2d7c87e459&v=4",
    "localizacao": "Lisbon - Portugal",
    "seguidores": 318,
-   "contribuicoes": 225,
+   "contribuicoes": 223,
    "cidade": "lisboa"
   },
   {
@@ -935,7 +944,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/191394?s=96&u=513b8cea36f8159d3bab43082c03734bf51b5d7e&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 145,
-   "contribuicoes": 2357,
+   "contribuicoes": 3160,
    "cidade": "porto"
   },
   {
@@ -944,7 +953,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/782316?s=96&u=121e9eaf8cd956457192037bb3f4dac145aa2021&v=4",
    "localizacao": "Lisbon",
    "seguidores": 216,
-   "contribuicoes": 1281,
+   "contribuicoes": 1264,
    "cidade": "lisboa"
   },
   {
@@ -953,7 +962,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/54408098?s=96&u=f0ba993075b7f9096569b71e8c4cd531a64e0d0d&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 97,
-   "contribuicoes": 300,
+   "contribuicoes": 305,
    "cidade": "porto"
   },
   {
@@ -966,12 +975,21 @@
    "cidade": "coimbra"
   },
   {
+   "login": "cactuskid",
+   "nome": "Dave Moi",
+   "avatar": "https://avatars.githubusercontent.com/u/11315661?s=96&u=091db05fda8120a43ea0ac1bd8096aa4d366331d&v=4",
+   "localizacao": "UMinho Braga",
+   "seguidores": 8,
+   "contribuicoes": 271,
+   "cidade": "braga"
+  },
+  {
    "login": "camilagksantos",
    "nome": "Camila Kfouri",
    "avatar": "https://avatars.githubusercontent.com/u/114008325?s=96&u=754769e7d155e86e84fb6480eff259d0aa486b21&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 7,
-   "contribuicoes": 187,
+   "contribuicoes": 189,
    "cidade": "braga"
   },
   {
@@ -979,8 +997,17 @@
    "nome": "Caneco",
    "avatar": "https://avatars.githubusercontent.com/u/502041?s=96&u=85d2f64106667b6fc8d36a6848765016922c1372&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 928,
-   "contribuicoes": 1,
+   "seguidores": 929,
+   "contribuicoes": 2,
+   "cidade": "lisboa"
+  },
+  {
+   "login": "carjorvaz",
+   "nome": "Carlos Vaz",
+   "avatar": "https://avatars.githubusercontent.com/u/21079473?s=96&u=87cc7aaca9671e872e476b57679866435c718eee&v=4",
+   "localizacao": "Lisbon, Portugal",
+   "seguidores": 30,
+   "contribuicoes": 1351,
    "cidade": "lisboa"
   },
   {
@@ -989,7 +1016,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1500881?s=96&u=6b4f80028aea4589bc3632739a40191bbcf58d22&v=4",
    "localizacao": "Lisbon",
    "seguidores": 201,
-   "contribuicoes": 5044,
+   "contribuicoes": 5191,
    "cidade": "lisboa"
   },
   {
@@ -997,7 +1024,7 @@
    "nome": "Carlos Miguel Correia da Costa",
    "avatar": "https://avatars.githubusercontent.com/u/4126433?s=96&u=d31d359de015712e11b009839b994d240b1c88b2&v=4",
    "localizacao": "Porto",
-   "seguidores": 195,
+   "seguidores": 194,
    "contribuicoes": 1,
    "cidade": "porto"
   },
@@ -1007,7 +1034,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/78096813?s=96&u=98a8c4457f3b6e727065a704685206f0cd8b0193&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 5,
-   "contribuicoes": 428,
+   "contribuicoes": 411,
    "cidade": "coimbra"
   },
   {
@@ -1033,7 +1060,7 @@
    "nome": "Míriam Casal - Recruiter",
    "avatar": "https://avatars.githubusercontent.com/u/90770784?s=96&u=f0342329c92b9d76b3668639039a78116b8dcf16&v=4",
    "localizacao": "A Coruña - Porto - Amsterdam",
-   "seguidores": 116,
+   "seguidores": 117,
    "contribuicoes": 1,
    "cidade": "porto"
   },
@@ -1051,7 +1078,7 @@
    "nome": "Carlos Azevedo",
    "avatar": "https://avatars.githubusercontent.com/u/7913981?s=96&u=108fb91f19a491e84042b92b84aab974fc1135fc&v=4",
    "localizacao": "Coimbra, Portugal",
-   "seguidores": 29,
+   "seguidores": 30,
    "contribuicoes": 35,
    "cidade": "coimbra"
   },
@@ -1060,8 +1087,8 @@
    "nome": "Carlos Baquero",
    "avatar": "https://avatars.githubusercontent.com/u/1908492?s=96&u=89ff81abbd50a0a937b4f872dcb8573a580d7c9e&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 131,
-   "contribuicoes": 144,
+   "seguidores": 132,
+   "contribuicoes": 193,
    "cidade": "porto"
   },
   {
@@ -1070,7 +1097,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/333519?s=96&u=59954d45e820a47f4cc3b0b3542b1a593704a6f3&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 80,
-   "contribuicoes": 33,
+   "contribuicoes": 40,
    "cidade": "coimbra"
   },
   {
@@ -1078,8 +1105,8 @@
    "nome": "Celso Martinho",
    "avatar": "https://avatars.githubusercontent.com/u/14289?s=96&u=ec0c389ce8f17f37549f44997962f3584f3b5975&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 321,
-   "contribuicoes": 159,
+   "seguidores": 329,
+   "contribuicoes": 157,
    "cidade": "lisboa"
   },
   {
@@ -1123,7 +1150,7 @@
    "nome": "Christopher Moura",
    "avatar": "https://avatars.githubusercontent.com/u/14416?s=96&u=8dcda3b18d662aa4aff6aa4bddd1334ec0dd2cc0&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 116,
+   "seguidores": 115,
    "contribuicoes": 7,
    "cidade": "porto"
   },
@@ -1133,7 +1160,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/92340418?s=96&u=f255c78d27083e7f6154b3b7fc50d720463a47d6&v=4",
    "localizacao": "Coimbra-PT",
    "seguidores": 42,
-   "contribuicoes": 110,
+   "contribuicoes": 118,
    "cidade": "coimbra"
   },
   {
@@ -1141,18 +1168,9 @@
    "nome": "Cleidiana Barbosa ",
    "avatar": "https://avatars.githubusercontent.com/u/84573782?s=96&u=05dc28d5d7586eb7d35960a496dfb3387fc40cd2&v=4",
    "localizacao": "Lisboa, Portugal",
-   "seguidores": 937,
+   "seguidores": 938,
    "contribuicoes": 0,
    "cidade": "lisboa"
-  },
-  {
-   "login": "CLMartello",
-   "nome": "Carolina Lumertz Martello",
-   "avatar": "https://avatars.githubusercontent.com/u/135345875?s=96&u=095cc8292f540a7e6debd94b9c0bc5631d9dd1a8&v=4",
-   "localizacao": "Porto, Portugal",
-   "seguidores": 43,
-   "contribuicoes": 274,
-   "cidade": "porto"
   },
   {
    "login": "cmfonseca",
@@ -1169,7 +1187,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/23704769?s=96&u=21e928698454bf73cc4411e14226b3847d39703a&v=4",
    "localizacao": "Lisbon",
    "seguidores": 257,
-   "contribuicoes": 641,
+   "contribuicoes": 622,
    "cidade": "lisboa"
   },
   {
@@ -1177,7 +1195,7 @@
    "nome": "ana128@sapo.pt",
    "avatar": "https://avatars.githubusercontent.com/u/112607693?s=96&u=6c52a72475dcc8b738c57b82f20e6083b3742610&v=4",
    "localizacao": "lisbon portugal",
-   "seguidores": 601,
+   "seguidores": 602,
    "contribuicoes": 0,
    "cidade": "lisboa"
   },
@@ -1187,7 +1205,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/914007?s=96&v=4",
    "localizacao": "San Francisco and Lisbon",
    "seguidores": 90,
-   "contribuicoes": 1679,
+   "contribuicoes": 1712,
    "cidade": "lisboa"
   },
   {
@@ -1196,16 +1214,25 @@
    "avatar": "https://avatars.githubusercontent.com/u/16155781?s=96&u=6132bd1ee5046b3d906550e923a14e317d2cab69&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 500,
-   "contribuicoes": 35049,
+   "contribuicoes": 34397,
    "cidade": "porto"
+  },
+  {
+   "login": "cpruijsen",
+   "nome": "Christopher Pruijsen",
+   "avatar": "https://avatars.githubusercontent.com/u/3891941?s=96&u=08f13c9e50735c7cdfbd8b880d8ec8d780ff02f4&v=4",
+   "localizacao": "Remote - Lisbon, Portugal",
+   "seguidores": 28,
+   "contribuicoes": 1097,
+   "cidade": "lisboa"
   },
   {
    "login": "crnacura",
    "nome": "Manoela Ilic",
    "avatar": "https://avatars.githubusercontent.com/u/1044196?s=96&v=4",
    "localizacao": "Portimão, Portugal",
-   "seguidores": 7160,
-   "contribuicoes": 139,
+   "seguidores": 7161,
+   "contribuicoes": 124,
    "cidade": "outra"
   },
   {
@@ -1213,7 +1240,7 @@
    "nome": "Carlos Ricardo Santos",
    "avatar": "https://avatars.githubusercontent.com/u/25558?s=96&u=de20deb54832dec695ac8188e5092181c756a14d&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 112,
+   "seguidores": 111,
    "contribuicoes": 8,
    "cidade": "porto"
   },
@@ -1232,7 +1259,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/71226697?s=96&u=2f23f43f13ea7e01f9d1a9a86ac50874406890a4&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 4,
-   "contribuicoes": 317,
+   "contribuicoes": 286,
    "cidade": "braga"
   },
   {
@@ -1240,8 +1267,8 @@
    "nome": "Marcos Glasner",
    "avatar": "https://avatars.githubusercontent.com/u/43869056?s=96&u=ede865bafe832bf39134294541aad662381fe526&v=4",
    "localizacao": "Braga - Portugal",
-   "seguidores": 121,
-   "contribuicoes": 365,
+   "seguidores": 120,
+   "contribuicoes": 334,
    "cidade": "braga"
   },
   {
@@ -1249,7 +1276,7 @@
    "nome": "José Moreira",
    "avatar": "https://avatars.githubusercontent.com/u/3604053?s=96&u=d1fe198629ce2efb587438237749f22ee93bbafe&v=4",
    "localizacao": "Póvoa de Varzim, Porto, Portugal",
-   "seguidores": 8340,
+   "seguidores": 8345,
    "contribuicoes": 1,
    "cidade": "porto"
   },
@@ -1268,7 +1295,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/153724638?s=96&u=7a6ded669a6071701ebe572ba11a42bb832ba954&v=4",
    "localizacao": "Braga",
    "seguidores": 7,
-   "contribuicoes": 282,
+   "contribuicoes": 287,
    "cidade": "braga"
   },
   {
@@ -1276,7 +1303,7 @@
    "nome": "Tiago Barros",
    "avatar": "https://avatars.githubusercontent.com/u/6841439?s=96&u=5c2144be6d2f13e758ae220032fc87f3b7774e99&v=4",
    "localizacao": "Coimbra",
-   "seguidores": 18,
+   "seguidores": 17,
    "contribuicoes": 165,
    "cidade": "coimbra"
   },
@@ -1294,8 +1321,8 @@
    "nome": "Daniel Azevedo",
    "avatar": "https://avatars.githubusercontent.com/u/49279228?s=96&u=015df4109764371eb1cc4f95f4bdce5b05632cce&v=4",
    "localizacao": "Oporto, Portugal",
-   "seguidores": 32,
-   "contribuicoes": 883,
+   "seguidores": 31,
+   "contribuicoes": 945,
    "cidade": "porto"
   },
   {
@@ -1303,8 +1330,8 @@
    "nome": "Daniel Oliveira",
    "avatar": "https://avatars.githubusercontent.com/u/36623265?s=96&u=fc6c1ee17b743979506e994fbd26c7c41aa328ba&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 593,
-   "contribuicoes": 15294,
+   "seguidores": 588,
+   "contribuicoes": 15471,
    "cidade": "lisboa"
   },
   {
@@ -1312,8 +1339,8 @@
    "nome": "Daniela Padilha",
    "avatar": "https://avatars.githubusercontent.com/u/129836273?s=96&u=b81543eb67b0b6805e04180d124e9427d04b32c7&v=4",
    "localizacao": "Porto",
-   "seguidores": 74,
-   "contribuicoes": 386,
+   "seguidores": 75,
+   "contribuicoes": 384,
    "cidade": "porto"
   },
   {
@@ -1340,7 +1367,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1474523?s=96&u=69119742699f1eaf83ebbdc6e96ff444cd58e327&v=4",
    "localizacao": "Braga",
    "seguidores": 49,
-   "contribuicoes": 25,
+   "contribuicoes": 24,
    "cidade": "braga"
   },
   {
@@ -1349,7 +1376,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/171140792?s=96&u=d5f9a20b03ac2d45873e39332198ba3157fb83f9&v=4",
    "localizacao": "Porto",
    "seguidores": 124,
-   "contribuicoes": 344,
+   "contribuicoes": 341,
    "cidade": "porto"
   },
   {
@@ -1358,7 +1385,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/3706415?s=96&u=f317f4b5cc3a9ab003f3e2ad6a2a2f1956a70fb3&v=4",
    "localizacao": "Portugal",
    "seguidores": 106,
-   "contribuicoes": 2275,
+   "contribuicoes": 2337,
    "cidade": "outra"
   },
   {
@@ -1366,8 +1393,8 @@
    "nome": "Daniel Sá",
    "avatar": "https://avatars.githubusercontent.com/u/36199541?s=96&u=e61886538ad992b07e483a74cb33143d36ed671d&v=4",
    "localizacao": "Porto - Portugal",
-   "seguidores": 424,
-   "contribuicoes": 96,
+   "seguidores": 421,
+   "contribuicoes": 116,
    "cidade": "porto"
   },
   {
@@ -1376,7 +1403,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/19411211?s=96&u=f17537019e31b2e86451bd26fe8fcd08ebdabcea&v=4",
    "localizacao": "Braga",
    "seguidores": 20,
-   "contribuicoes": 210,
+   "contribuicoes": 204,
    "cidade": "braga"
   },
   {
@@ -1384,8 +1411,8 @@
    "nome": "Daniel Pereira",
    "avatar": "https://avatars.githubusercontent.com/u/46000449?s=96&u=0bdbdfb6f24b830a4b4af59eb459dc637159d6ad&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 83,
-   "contribuicoes": 260,
+   "seguidores": 84,
+   "contribuicoes": 261,
    "cidade": "porto"
   },
   {
@@ -1394,7 +1421,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/3481514?s=96&u=b22dc110e9927774102339b803b9f371f1aa67d9&v=4",
    "localizacao": "Porto",
    "seguidores": 291,
-   "contribuicoes": 5150,
+   "contribuicoes": 5378,
    "cidade": "porto"
   },
   {
@@ -1403,7 +1430,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/3247183?s=96&u=eca56656f87bfa1f46bca8ce4dd7aa1333edbfe0&v=4",
    "localizacao": "Porto",
    "seguidores": 123,
-   "contribuicoes": 2010,
+   "contribuicoes": 2080,
    "cidade": "porto"
   },
   {
@@ -1412,7 +1439,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/12610236?s=96&u=bbcff340ea98dd960c282388fe5e0f51bd4d6082&v=4",
    "localizacao": "Porto - PT",
    "seguidores": 165,
-   "contribuicoes": 13,
+   "contribuicoes": 12,
    "cidade": "porto"
   },
   {
@@ -1430,7 +1457,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/70149057?s=96&u=5935246e111966d7ee801673612dd26aff557780&v=4",
    "localizacao": "Coimbra",
    "seguidores": 37,
-   "contribuicoes": 150,
+   "contribuicoes": 149,
    "cidade": "coimbra"
   },
   {
@@ -1448,17 +1475,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/152318399?s=96&u=8b0109a974264776013104a29d40fa9800f523df&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 11,
-   "contribuicoes": 512,
+   "contribuicoes": 497,
    "cidade": "braga"
-  },
-  {
-   "login": "DaviGama08",
-   "nome": "Davi Gama",
-   "avatar": "https://avatars.githubusercontent.com/u/121517954?s=96&u=414ad2276e62d0f9583d1edea61f0a195e035c60&v=4",
-   "localizacao": "Coimbra, Portugal",
-   "seguidores": 7,
-   "contribuicoes": 200,
-   "cidade": "coimbra"
   },
   {
    "login": "dbgfribeiro",
@@ -1466,7 +1484,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/44748017?s=96&u=f41dc9fc0abb0c72dd4e3c2c142c24fc5f8e108c&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 29,
-   "contribuicoes": 85,
+   "contribuicoes": 95,
    "cidade": "coimbra"
   },
   {
@@ -1475,7 +1493,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/718166?s=96&u=af94622e075b7253520b53a9c2bd0684925ac1b4&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 71,
-   "contribuicoes": 1131,
+   "contribuicoes": 1133,
    "cidade": "porto"
   },
   {
@@ -1484,7 +1502,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/744921?s=96&u=97e317594d600cdfebc40212ba939981d7d11559&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 188,
-   "contribuicoes": 941,
+   "contribuicoes": 1014,
    "cidade": "lisboa"
   },
   {
@@ -1493,7 +1511,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/8696354?s=96&u=fdf9eca41d6e31a6d705ed7c26261d917532888b&v=4",
    "localizacao": "Lisbon",
    "seguidores": 47,
-   "contribuicoes": 2035,
+   "contribuicoes": 2032,
    "cidade": "lisboa"
   },
   {
@@ -1501,8 +1519,8 @@
    "nome": "Décio Ferreira",
    "avatar": "https://avatars.githubusercontent.com/u/1104511?s=96&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 53,
-   "contribuicoes": 297,
+   "seguidores": 52,
+   "contribuicoes": 296,
    "cidade": "porto"
   },
   {
@@ -1511,7 +1529,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/93453046?s=96&u=fdc091dd58ea66237e1255ab87442e17fb1bc320&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 63,
-   "contribuicoes": 1855,
+   "contribuicoes": 1881,
    "cidade": "porto"
   },
   {
@@ -1520,7 +1538,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/72114542?s=96&u=181ac2f931b1e21bdaaa0e708f9e7afbd64722c0&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 4,
-   "contribuicoes": 2522,
+   "contribuicoes": 3744,
    "cidade": "braga"
   },
   {
@@ -1529,7 +1547,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/867446?s=96&u=39b318da4c9ae82e276cd6b55342dba3bdfb6d89&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 47,
-   "contribuicoes": 338,
+   "contribuicoes": 340,
    "cidade": "porto"
   },
   {
@@ -1538,7 +1556,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/49992461?s=96&u=f36bea70c128e3746dc03512e61af8242d4d0026&v=4",
    "localizacao": "Coimbra",
    "seguidores": 23,
-   "contribuicoes": 1,
+   "contribuicoes": 2,
    "cidade": "coimbra"
   },
   {
@@ -1548,15 +1566,6 @@
    "localizacao": "Lisbon, Portugal",
    "seguidores": 675,
    "contribuicoes": 21,
-   "cidade": "lisboa"
-  },
-  {
-   "login": "dickhardt",
-   "nome": "Dick Hardt",
-   "avatar": "https://avatars.githubusercontent.com/u/688982?s=96&u=77cf3fd5c865acf37070e05a3ad1e8156165320b&v=4",
-   "localizacao": "Lisbon",
-   "seguidores": 138,
-   "contribuicoes": 1061,
    "cidade": "lisboa"
   },
   {
@@ -1574,7 +1583,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/129545476?s=96&u=b70fb4100ce042dacb83a1d35d6691f70aec572f&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 8,
-   "contribuicoes": 226,
+   "contribuicoes": 224,
    "cidade": "braga"
   },
   {
@@ -1585,15 +1594,6 @@
    "seguidores": 24,
    "contribuicoes": 0,
    "cidade": "coimbra"
-  },
-  {
-   "login": "DinisRosa",
-   "nome": "Dinis Rosa",
-   "avatar": "https://avatars.githubusercontent.com/u/103907459?s=96&u=552c4fbf683356b147a50a96646c674d13f134cf&v=4",
-   "localizacao": "Coimbra->Braga->Coimbra (Portugal)",
-   "seguidores": 5,
-   "contribuicoes": 192,
-   "cidade": "braga"
   },
   {
    "login": "diogo-costa-silva",
@@ -1614,21 +1614,12 @@
    "cidade": "coimbra"
   },
   {
-   "login": "Diogo-Rodriigues",
-   "nome": "Diogo Rodrigues",
-   "avatar": "https://avatars.githubusercontent.com/u/154286952?s=96&u=16f6fb426dd08054aa9c3987cb12dc33eabc59ed&v=4",
-   "localizacao": "Braga, Portugal",
-   "seguidores": 4,
-   "contribuicoes": 180,
-   "cidade": "braga"
-  },
-  {
    "login": "Diogo-Serra",
    "nome": "Diogo Serra",
    "avatar": "https://avatars.githubusercontent.com/u/221182033?s=96&u=c83c0f0cd0e37a63d6a661cb793de8cd9d313fe3&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 61,
-   "contribuicoes": 2232,
+   "seguidores": 60,
+   "contribuicoes": 2167,
    "cidade": "lisboa"
   },
   {
@@ -1636,8 +1627,8 @@
    "nome": "Diogo Carrola",
    "avatar": "https://avatars.githubusercontent.com/u/94233657?s=96&u=b03099d22bae0bfb647936041c485676916cdaf3&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 1032,
-   "contribuicoes": 157,
+   "seguidores": 1026,
+   "contribuicoes": 145,
    "cidade": "porto"
   },
   {
@@ -1646,7 +1637,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/100921531?s=96&u=8f1b08bb610deaca948ef2fe16119e5ed30b7e9c&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 13,
-   "contribuicoes": 209,
+   "contribuicoes": 208,
    "cidade": "braga"
   },
   {
@@ -1655,7 +1646,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/132235172?s=96&u=70569eea403a41fab291314fb6079a0721947b48&v=4",
    "localizacao": "Braga",
    "seguidores": 16,
-   "contribuicoes": 418,
+   "contribuicoes": 414,
    "cidade": "braga"
   },
   {
@@ -1663,8 +1654,8 @@
    "nome": "Diogo Matos",
    "avatar": "https://avatars.githubusercontent.com/u/80540164?s=96&u=9e450bfae511ce82f7a27256bd7e3bee5407455a&v=4",
    "localizacao": "Braga",
-   "seguidores": 68,
-   "contribuicoes": 120,
+   "seguidores": 69,
+   "contribuicoes": 124,
    "cidade": "braga"
   },
   {
@@ -1673,7 +1664,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/118282799?s=96&u=fadc8f85f84e9888eda6320cabca4af53fc61aea&v=4",
    "localizacao": "Braga/Porto",
    "seguidores": 11,
-   "contribuicoes": 722,
+   "contribuicoes": 624,
    "cidade": "porto"
   },
   {
@@ -1682,7 +1673,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/36792034?s=96&u=7efb1aa63ed6a0799fb43163efd4184346d7c071&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 14,
-   "contribuicoes": 331,
+   "contribuicoes": 325,
    "cidade": "coimbra"
   },
   {
@@ -1690,8 +1681,8 @@
    "nome": "Diogo Ribeiro",
    "avatar": "https://avatars.githubusercontent.com/u/15965640?s=96&u=505c8fcda3950f918b15306ba933e4058b447426&v=4",
    "localizacao": "Portugal ",
-   "seguidores": 662,
-   "contribuicoes": 33192,
+   "seguidores": 657,
+   "contribuicoes": 33604,
    "cidade": "outra"
   },
   {
@@ -1699,8 +1690,8 @@
    "nome": "Diogo Correia",
    "avatar": "https://avatars.githubusercontent.com/u/7467891?s=96&u=6058ebed2172723836267378e8c112ecb30883ff&v=4",
    "localizacao": "Lisbon, Portugal | Living in Stockholm, Sweden",
-   "seguidores": 320,
-   "contribuicoes": 2027,
+   "seguidores": 323,
+   "contribuicoes": 2034,
    "cidade": "lisboa"
   },
   {
@@ -1709,17 +1700,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/232501?s=96&u=a8eb54a72c105adc8b98ac488f5d3ca608cc7d14&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 26,
-   "contribuicoes": 2,
+   "contribuicoes": 1,
    "cidade": "coimbra"
-  },
-  {
-   "login": "djcouto",
-   "nome": "Diogo Couto",
-   "avatar": "https://avatars.githubusercontent.com/u/17494742?s=96&u=49e00c0a827bccef37f167e410507c0ace9ba2c7&v=4",
-   "localizacao": "Braga",
-   "seguidores": 27,
-   "contribuicoes": 176,
-   "cidade": "braga"
   },
   {
    "login": "DMeneses01",
@@ -1745,7 +1727,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/110714056?s=96&u=b2a1abf94a3a51ac202ae367ddc265e33221cb80&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 16,
-   "contribuicoes": 206,
+   "contribuicoes": 216,
    "cidade": "braga"
   },
   {
@@ -1760,10 +1742,10 @@
   {
    "login": "dpasukhi",
    "nome": "Pasukhin Dmitry",
-   "avatar": "https://avatars.githubusercontent.com/u/44947322?s=96&u=c15b3f23b1872f912e47c67c3165aff84a1237b1&v=4",
+   "avatar": "https://avatars.githubusercontent.com/u/44947322?s=96&u=f83cdc5d4dd239d8aefeb0fa7225362c7925067e&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 66,
-   "contribuicoes": 983,
+   "seguidores": 67,
+   "contribuicoes": 956,
    "cidade": "porto"
   },
   {
@@ -1771,7 +1753,7 @@
    "nome": "Daniel Vaz Gaspar",
    "avatar": "https://avatars.githubusercontent.com/u/4025227?s=96&u=baab56022cb77c91dd55a2d523568f2614a35605&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 1440,
+   "seguidores": 1442,
    "contribuicoes": 196,
    "cidade": "lisboa"
   },
@@ -1781,7 +1763,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1246629?s=96&u=c555238737b7c778fc8db890744d34a45b442ba3&v=4",
    "localizacao": "Lisbon",
    "seguidores": 382,
-   "contribuicoes": 1306,
+   "contribuicoes": 1318,
    "cidade": "lisboa"
   },
   {
@@ -1789,8 +1771,8 @@
    "nome": "Duarte Cardoso",
    "avatar": "https://avatars.githubusercontent.com/u/126091251?s=96&u=dcceeb1769da8a20c6507daf34ed4ad79ae2a061&v=4",
    "localizacao": "Porto",
-   "seguidores": 137,
-   "contribuicoes": 1025,
+   "seguidores": 135,
+   "contribuicoes": 1107,
    "cidade": "porto"
   },
   {
@@ -1798,7 +1780,7 @@
    "nome": "Daniel Voigt Godoy",
    "avatar": "https://avatars.githubusercontent.com/u/5184020?s=96&u=09eccf80d5d5855c762461c169af8d47df83906f&v=4",
    "localizacao": "Portugal",
-   "seguidores": 662,
+   "seguidores": 664,
    "contribuicoes": 64,
    "cidade": "outra"
   },
@@ -1817,7 +1799,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/114100784?s=96&u=bba40de9aff9383cefda38e2e39a5e4562402ce9&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 15,
-   "contribuicoes": 227,
+   "contribuicoes": 218,
    "cidade": "braga"
   },
   {
@@ -1853,7 +1835,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1170767?s=96&u=00040d625496f2c19fd3c9e7b8a43bf8752ba1ab&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 45,
-   "contribuicoes": 2444,
+   "contribuicoes": 2508,
    "cidade": "lisboa"
   },
   {
@@ -1862,7 +1844,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/71183931?s=96&u=d2e33fbd500e50ae61c2307bce0bb2543cd6759d&v=4",
    "localizacao": "Lisboa",
    "seguidores": 17,
-   "contribuicoes": 3156,
+   "contribuicoes": 3085,
    "cidade": "lisboa"
   },
   {
@@ -1870,8 +1852,8 @@
    "nome": "Elisa Kalil",
    "avatar": "https://avatars.githubusercontent.com/u/60624768?s=96&u=c88dd29a15ade47fe10084bf57aa96880aa4772f&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 450,
-   "contribuicoes": 32,
+   "seguidores": 449,
+   "contribuicoes": 33,
    "cidade": "lisboa"
   },
   {
@@ -1879,8 +1861,8 @@
    "nome": "Elizabet Oliveira",
    "avatar": "https://avatars.githubusercontent.com/u/2750668?s=96&u=a10c1936533c219bdc25f5cefb4fe79ee8e5f90b&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 1025,
-   "contribuicoes": 298,
+   "seguidores": 1026,
+   "contribuicoes": 301,
    "cidade": "lisboa"
   },
   {
@@ -1889,7 +1871,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/11192126?s=96&u=47b311f8f58239a493bb4e2e525ce4e51fe48c87&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 49,
-   "contribuicoes": 1365,
+   "contribuicoes": 1384,
    "cidade": "lisboa"
   },
   {
@@ -1907,7 +1889,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/168974048?s=96&u=cc4da994fcd7eed5d4db1f84b71bf207f16db14a&v=4",
    "localizacao": "Portugal-Lisboa",
    "seguidores": 35,
-   "contribuicoes": 2202,
+   "contribuicoes": 2185,
    "cidade": "lisboa"
   },
   {
@@ -1915,7 +1897,7 @@
    "nome": "Emile",
    "avatar": "https://avatars.githubusercontent.com/u/303135?s=96&u=ae1767b09243fba9312f59fc8ab2cd5a02efb41d&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 187,
+   "seguidores": 185,
    "contribuicoes": 17,
    "cidade": "lisboa"
   },
@@ -1924,7 +1906,7 @@
    "nome": "Emil Wallner",
    "avatar": "https://avatars.githubusercontent.com/u/12543699?s=96&u=7c01c0fd416759246cfc11aab0e926ca7df1f42f&v=4",
    "localizacao": "Porto",
-   "seguidores": 1938,
+   "seguidores": 1939,
    "contribuicoes": 0,
    "cidade": "porto"
   },
@@ -1933,8 +1915,8 @@
    "nome": "Emmanuel Gomes",
    "avatar": "https://avatars.githubusercontent.com/u/28756072?s=96&u=05a56b55b1c3ea038038e2e83223efd8bb23a9eb&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 64,
-   "contribuicoes": 717,
+   "seguidores": 63,
+   "contribuicoes": 701,
    "cidade": "porto"
   },
   {
@@ -1942,7 +1924,7 @@
    "nome": "Enivaldo Queiroz",
    "avatar": "https://avatars.githubusercontent.com/u/22641157?s=96&u=5ff2baf3e6ab7b847756c1cb21a43da06e9d4329&v=4",
    "localizacao": "Portugal - Lisbon",
-   "seguidores": 326,
+   "seguidores": 322,
    "contribuicoes": 1,
    "cidade": "lisboa"
   },
@@ -1951,17 +1933,8 @@
    "nome": "LUCAS SOARES",
    "avatar": "https://avatars.githubusercontent.com/u/32417736?s=96&u=7a57997c6fe7f2d2b81b4ce0d6751ec8b0d4ef84&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 275,
-   "contribuicoes": 684,
-   "cidade": "lisboa"
-  },
-  {
-   "login": "enterprise46722",
-   "nome": "Enterprise",
-   "avatar": "https://avatars.githubusercontent.com/u/16161449?s=96&v=4",
-   "localizacao": "Lisbon, Portugal",
-   "seguidores": 193,
-   "contribuicoes": 1756,
+   "seguidores": 276,
+   "contribuicoes": 675,
    "cidade": "lisboa"
   },
   {
@@ -1970,7 +1943,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/73349819?s=96&u=bfd54eff8c3bc5f31ddb697f84ab9c0c722e3748&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 47,
-   "contribuicoes": 63,
+   "contribuicoes": 64,
    "cidade": "braga"
   },
   {
@@ -1988,7 +1961,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/169607875?s=96&u=62c681a8ffc1fb6c82a6e1ed4eadb0d10195227e&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 5,
-   "contribuicoes": 441,
+   "contribuicoes": 425,
    "cidade": "braga"
   },
   {
@@ -1997,7 +1970,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/121685596?s=96&u=9f4741d4dda8d6674a0bcce4d0e94842c12f2046&v=4",
    "localizacao": "Coimbra",
    "seguidores": 3,
-   "contribuicoes": 248,
+   "contribuicoes": 237,
    "cidade": "coimbra"
   },
   {
@@ -2010,13 +1983,13 @@
    "cidade": "porto"
   },
   {
-   "login": "fabiocosta191",
-   "nome": "Fábio Costa",
-   "avatar": "https://avatars.githubusercontent.com/u/132665477?s=96&u=cee85f5d31ebb249ac82a4f8a3911f3fa6279446&v=4",
-   "localizacao": "Amares, Braga",
-   "seguidores": 6,
-   "contribuicoes": 186,
-   "cidade": "braga"
+   "login": "fabiogiolito",
+   "nome": "Fabio Giolito",
+   "avatar": "https://avatars.githubusercontent.com/u/81450?s=96&v=4",
+   "localizacao": "Rio, Brazil → Lisbon, Portugal",
+   "seguidores": 44,
+   "contribuicoes": 1081,
+   "cidade": "lisboa"
   },
   {
    "login": "FabioPinheiro",
@@ -2024,7 +1997,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/4622245?s=96&u=6c80a95d63b3ded7182672aaed78196eadab81b6&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 34,
-   "contribuicoes": 2002,
+   "contribuicoes": 1888,
    "cidade": "lisboa"
   },
   {
@@ -2033,7 +2006,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1611595?s=96&u=67c4ac26cfe18320d353bb5a68d2e9662d5df818&v=4",
    "localizacao": "Lisbon",
    "seguidores": 198,
-   "contribuicoes": 185,
+   "contribuicoes": 187,
    "cidade": "lisboa"
   },
   {
@@ -2041,8 +2014,8 @@
    "nome": "Fábio Soares",
    "avatar": "https://avatars.githubusercontent.com/u/85080530?s=96&u=65815251181732351d51353266676e983a8060ac&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 41,
-   "contribuicoes": 693,
+   "seguidores": 46,
+   "contribuicoes": 884,
    "cidade": "porto"
   },
   {
@@ -2050,8 +2023,8 @@
    "nome": "Fernando Correia",
    "avatar": "https://avatars.githubusercontent.com/u/10081850?s=96&u=c2467edb75930801f88841d5bd8625e4cc013de1&v=4",
    "localizacao": "Portugal",
-   "seguidores": 279,
-   "contribuicoes": 13487,
+   "seguidores": 275,
+   "contribuicoes": 13738,
    "cidade": "outra"
   },
   {
@@ -2059,7 +2032,7 @@
    "nome": "Rafael Patrick de Souza",
    "avatar": "https://avatars.githubusercontent.com/u/45822152?s=96&u=cc2e28135c92b81e69b141ee46cc54b8813b20db&v=4",
    "localizacao": "Braga, Portugal",
-   "seguidores": 74,
+   "seguidores": 75,
    "contribuicoes": 38,
    "cidade": "braga"
   },
@@ -2068,8 +2041,8 @@
    "nome": "Fanon Jupkwo",
    "avatar": "https://avatars.githubusercontent.com/u/25267726?s=96&u=64011e31cf850e3a202802d169d429223b3afaf5&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 609,
-   "contribuicoes": 844,
+   "seguidores": 607,
+   "contribuicoes": 1019,
    "cidade": "lisboa"
   },
   {
@@ -2077,8 +2050,8 @@
    "nome": "Fabricio Aguiar",
    "avatar": "https://avatars.githubusercontent.com/u/17153022?s=96&u=a3aefefd2f169f5138b21963bacd6415280d082f&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 95,
-   "contribuicoes": 360,
+   "seguidores": 94,
+   "contribuicoes": 355,
    "cidade": "porto"
   },
   {
@@ -2087,7 +2060,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/5087?s=96&u=35fa700a5dbd8b2ad95fb59472f83dc4708399a3&v=4",
    "localizacao": "Coimbra",
    "seguidores": 32,
-   "contribuicoes": 113,
+   "contribuicoes": 116,
    "cidade": "coimbra"
   },
   {
@@ -2104,8 +2077,8 @@
    "nome": "Felipe Hillebrand",
    "avatar": "https://avatars.githubusercontent.com/u/230234948?s=96&u=9080fca09480cdb749b77ef0ceff120ebdeb14d3&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 91,
-   "contribuicoes": 494,
+   "seguidores": 103,
+   "contribuicoes": 515,
    "cidade": "porto"
   },
   {
@@ -2114,7 +2087,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/56228311?s=96&u=4771eed53ad917c7cd0f1e6f8a1d63ffb145acbb&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 4,
-   "contribuicoes": 204,
+   "contribuicoes": 207,
    "cidade": "braga"
   },
   {
@@ -2122,7 +2095,7 @@
    "nome": "Felipe Kellermann",
    "avatar": "https://avatars.githubusercontent.com/u/141078?s=96&v=4",
    "localizacao": "Porto",
-   "seguidores": 124,
+   "seguidores": 125,
    "contribuicoes": 55,
    "cidade": "porto"
   },
@@ -2132,7 +2105,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/62520717?s=96&u=7d9c9bacaa6cfe1d10fa6404576bba84c6249e63&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 18,
-   "contribuicoes": 747,
+   "contribuicoes": 729,
    "cidade": "coimbra"
   },
   {
@@ -2141,7 +2114,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/168366?s=96&u=7f41fdefe1e6e8cfcef8b520464f98672f5b02df&v=4",
    "localizacao": "London, UK / Porto, Portugal",
    "seguidores": 94,
-   "contribuicoes": 889,
+   "contribuicoes": 1409,
    "cidade": "porto"
   },
   {
@@ -2149,8 +2122,8 @@
    "nome": "Filipe Laíns",
    "avatar": "https://avatars.githubusercontent.com/u/11718923?s=96&u=c20851d8f7dcd9373557fb7b1a64774214d58fa1&v=4",
    "localizacao": "Portugal",
-   "seguidores": 489,
-   "contribuicoes": 194,
+   "seguidores": 488,
+   "contribuicoes": 191,
    "cidade": "outra"
   },
   {
@@ -2158,8 +2131,8 @@
    "nome": "Pedro Fidalgo",
    "avatar": "https://avatars.githubusercontent.com/u/41859298?s=96&u=ce2af386c76f7694028097d7d99d03a3ac6b3d29&v=4",
    "localizacao": "Portugal",
-   "seguidores": 723,
-   "contribuicoes": 110,
+   "seguidores": 724,
+   "contribuicoes": 109,
    "cidade": "outra"
   },
   {
@@ -2168,7 +2141,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/94096?s=96&u=6f9d843cc6fc91ce32d0d18c00a85dd4907b294f&v=4",
    "localizacao": "Lisbon - Portugal",
    "seguidores": 2335,
-   "contribuicoes": 17,
+   "contribuicoes": 16,
    "cidade": "lisboa"
   },
   {
@@ -2186,7 +2159,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1697301?s=96&u=89c1d70163ea56981515b72827edad3195f30be4&v=4",
    "localizacao": "Lisbon",
    "seguidores": 197,
-   "contribuicoes": 2359,
+   "contribuicoes": 2401,
    "cidade": "lisboa"
   },
   {
@@ -2203,8 +2176,8 @@
    "nome": "Filipe Marques",
    "avatar": "https://avatars.githubusercontent.com/u/33165733?s=96&u=10b11af2e400dc3eef59e2b0c15e46a9ccc99127&v=4",
    "localizacao": "Lisbon, Portugal ",
-   "seguidores": 31,
-   "contribuicoes": 1063,
+   "seguidores": 30,
+   "contribuicoes": 1064,
    "cidade": "lisboa"
   },
   {
@@ -2212,7 +2185,7 @@
    "nome": "Filipi Pires",
    "avatar": "https://avatars.githubusercontent.com/u/31785433?s=96&u=c7c2e73d75838c3f2bd2c3efe43c32d3aa139432&v=4",
    "localizacao": "Portugal",
-   "seguidores": 505,
+   "seguidores": 504,
    "contribuicoes": 190,
    "cidade": "outra"
   },
@@ -2221,7 +2194,7 @@
    "nome": "Filipe Dobreira",
    "avatar": "https://avatars.githubusercontent.com/u/382538?s=96&u=3b8d13cb84e831a94bae9c475adb195c9d51c424&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 420,
+   "seguidores": 421,
    "contribuicoes": 0,
    "cidade": "lisboa"
   },
@@ -2230,8 +2203,8 @@
    "nome": "Finn Pauls",
    "avatar": "https://avatars.githubusercontent.com/u/841788?s=96&u=9617423ff8913172d254b7f6bdad894916ffd7a9&v=4",
    "localizacao": "Porto/Berlin",
-   "seguidores": 244,
-   "contribuicoes": 64,
+   "seguidores": 243,
+   "contribuicoes": 65,
    "cidade": "porto"
   },
   {
@@ -2239,7 +2212,7 @@
    "nome": "Flávia Araújo",
    "avatar": "https://avatars.githubusercontent.com/u/73347444?s=96&u=10dc0731c0b1aff97c2df1c0ebba141aa9abe655&v=4",
    "localizacao": "Braga",
-   "seguidores": 52,
+   "seguidores": 53,
    "contribuicoes": 214,
    "cidade": "braga"
   },
@@ -2249,7 +2222,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/970514?s=96&u=e711148bd241aabce1708385822017cae0d0e82f&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 44,
-   "contribuicoes": 1150,
+   "contribuicoes": 1137,
    "cidade": "lisboa"
   },
   {
@@ -2275,8 +2248,8 @@
    "nome": "Francisco Maria Calisto",
    "avatar": "https://avatars.githubusercontent.com/u/1298239?s=96&u=c169a3b13f69c3c8df0adfb45bab0f56bd701fa3&v=4",
    "localizacao": "Portugal",
-   "seguidores": 685,
-   "contribuicoes": 326,
+   "seguidores": 686,
+   "contribuicoes": 328,
    "cidade": "outra"
   },
   {
@@ -2285,7 +2258,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/8659538?s=96&u=d7c9f87217f32054b2674e2e86f89ea625a0e93b&v=4",
    "localizacao": "Oporto, Portugal",
    "seguidores": 3,
-   "contribuicoes": 1280,
+   "contribuicoes": 1303,
    "cidade": "porto"
   },
   {
@@ -2303,7 +2276,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/30115559?s=96&u=e0e0452f0991edcf147dec05ffdad23d8579630c&v=4",
    "localizacao": "Braga",
    "seguidores": 17,
-   "contribuicoes": 592,
+   "contribuicoes": 642,
    "cidade": "braga"
   },
   {
@@ -2311,7 +2284,7 @@
    "nome": "Francisco Franco",
    "avatar": "https://avatars.githubusercontent.com/u/792248?s=96&u=03b2bd978df9ae613b87a19e7a79892d76b128a1&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 1018,
+   "seguidores": 1020,
    "contribuicoes": 0,
    "cidade": "lisboa"
   },
@@ -2330,7 +2303,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/4325027?s=96&u=a4fabc01deb9fdc44eda52c1de82ab258843f66e&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 172,
-   "contribuicoes": 656,
+   "contribuicoes": 659,
    "cidade": "porto"
   },
   {
@@ -2338,7 +2311,7 @@
    "nome": "Ademílson Tonato",
    "avatar": "https://avatars.githubusercontent.com/u/5417662?s=96&u=4035d989032aeb68ed82b7da3934ef1289164b33&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 185,
+   "seguidores": 184,
    "contribuicoes": 116,
    "cidade": "lisboa"
   },
@@ -2356,7 +2329,7 @@
    "nome": "Fytex",
    "avatar": "https://avatars.githubusercontent.com/u/25065248?s=96&u=cfb97be8f4eef00e3f11ed883cd8b2b5f98d1ed9&v=4",
    "localizacao": "Portugal",
-   "seguidores": 677,
+   "seguidores": 675,
    "contribuicoes": 0,
    "cidade": "outra"
   },
@@ -2375,7 +2348,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/7349502?s=96&u=f9715dfad69515c11d8061f5eda459ff01e61054&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 74,
-   "contribuicoes": 1306,
+   "contribuicoes": 1290,
    "cidade": "lisboa"
   },
   {
@@ -2383,8 +2356,8 @@
    "nome": "Gabriel Massadas",
    "avatar": "https://avatars.githubusercontent.com/u/5445926?s=96&u=958b06b3c175014c4bce445bdeaf9326ae385778&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 211,
-   "contribuicoes": 1375,
+   "seguidores": 212,
+   "contribuicoes": 1356,
    "cidade": "lisboa"
   },
   {
@@ -2393,7 +2366,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/19472113?s=96&v=4",
    "localizacao": "Lisbon",
    "seguidores": 74,
-   "contribuicoes": 1617,
+   "contribuicoes": 1661,
    "cidade": "lisboa"
   },
   {
@@ -2410,8 +2383,8 @@
    "nome": "Gabriel de Jesus",
    "avatar": "https://avatars.githubusercontent.com/u/59370348?s=96&u=7d7a9f4cdd2a5450fe5b60301ff56ef7eac0aa37&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 960,
-   "contribuicoes": 19,
+   "seguidores": 961,
+   "contribuicoes": 18,
    "cidade": "lisboa"
   },
   {
@@ -2428,7 +2401,7 @@
    "nome": "Gabriel Conceição",
    "avatar": "https://avatars.githubusercontent.com/u/5131269?s=96&u=2e6ab2a09cf8c84bb6be5c614f9ddfb43d27b766&v=4",
    "localizacao": "Porto",
-   "seguidores": 2023,
+   "seguidores": 2021,
    "contribuicoes": 0,
    "cidade": "porto"
   },
@@ -2438,15 +2411,24 @@
    "avatar": "https://avatars.githubusercontent.com/u/934580?s=96&u=a2ee7458574f409b400edb3bcd90fd2ade834ef5&v=4",
    "localizacao": "Braga",
    "seguidores": 129,
-   "contribuicoes": 142,
+   "contribuicoes": 141,
    "cidade": "braga"
+  },
+  {
+   "login": "gbl08ma",
+   "nome": "Gabriel",
+   "avatar": "https://avatars.githubusercontent.com/u/984584?s=96&u=0e1d4e02e910281f50014fcaa29d58bf87c3189a&v=4",
+   "localizacao": "Portugal",
+   "seguidores": 67,
+   "contribuicoes": 2210,
+   "cidade": "outra"
   },
   {
    "login": "gdbinit",
    "nome": "fG!",
    "avatar": "https://avatars.githubusercontent.com/u/859134?s=96&u=2f7962ffc0815071a999ccfab100adc4d7a20c2d&v=4",
    "localizacao": "Portugal",
-   "seguidores": 1716,
+   "seguidores": 1714,
    "contribuicoes": 13,
    "cidade": "outra"
   },
@@ -2465,7 +2447,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/55887077?s=96&u=cdcbb774f593b4fcaf8151765f52094037a8f574&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 82,
-   "contribuicoes": 1815,
+   "contribuicoes": 1889,
    "cidade": "lisboa"
   },
   {
@@ -2483,7 +2465,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/50376686?s=96&u=a2e2abb1c069d29b52ff12550fccda011bff6ffc&v=4",
    "localizacao": "Lisboa",
    "seguidores": 43,
-   "contribuicoes": 2122,
+   "contribuicoes": 2497,
    "cidade": "lisboa"
   },
   {
@@ -2492,7 +2474,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/40496?s=96&u=7306b263550a878aa032ff02946b89bfbfe67fc3&v=4",
    "localizacao": "Lisbon",
    "seguidores": 224,
-   "contribuicoes": 21,
+   "contribuicoes": 41,
    "cidade": "lisboa"
   },
   {
@@ -2500,7 +2482,7 @@
    "nome": "Mariana",
    "avatar": "https://avatars.githubusercontent.com/u/73724268?s=96&u=c7da7bd1c0ce51d02665b29c604d7beba789bc50&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 126,
+   "seguidores": 127,
    "contribuicoes": 0,
    "cidade": "porto"
   },
@@ -2518,8 +2500,8 @@
    "nome": "Gonçalo Silva",
    "avatar": "https://avatars.githubusercontent.com/u/102931?s=96&u=5953d0caf2d7932df7e18c2cfac917a0bfe3bf79&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 199,
-   "contribuicoes": 2064,
+   "seguidores": 200,
+   "contribuicoes": 2061,
    "cidade": "porto"
   },
   {
@@ -2537,7 +2519,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1399952?s=96&u=4c677811cedf50e882ae3c27cc2b6b3ea7ec5ab8&v=4",
    "localizacao": "Lisbon, PT",
    "seguidores": 212,
-   "contribuicoes": 25,
+   "contribuicoes": 23,
    "cidade": "lisboa"
   },
   {
@@ -2545,8 +2527,8 @@
    "nome": "Gui Ferreira",
    "avatar": "https://avatars.githubusercontent.com/u/1719764?s=96&u=5f2db9e5d256f7177e9812d259a1230388b18358&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 456,
-   "contribuicoes": 59,
+   "seguidores": 458,
+   "contribuicoes": 61,
    "cidade": "porto"
   },
   {
@@ -2555,7 +2537,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/12343794?s=96&u=0a4e61fff7e2ff66d81eb989e8d06fe66ae84e03&v=4",
    "localizacao": "Braga - Portugal",
    "seguidores": 103,
-   "contribuicoes": 104,
+   "contribuicoes": 102,
    "cidade": "braga"
   },
   {
@@ -2564,7 +2546,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/11543544?s=96&u=7836939d4dc3a0283e68f2f652534cf52b64dc4d&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 37,
-   "contribuicoes": 286,
+   "contribuicoes": 364,
    "cidade": "braga"
   },
   {
@@ -2573,7 +2555,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/24591228?s=96&u=d05241a66ae9e1edbed8acf9e56504d2eaa83789&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 32,
-   "contribuicoes": 1271,
+   "contribuicoes": 1285,
    "cidade": "lisboa"
   },
   {
@@ -2590,8 +2572,8 @@
    "nome": "Guilherme Pessoa",
    "avatar": "https://avatars.githubusercontent.com/u/77997696?s=96&u=95af66e090bcf1aa43684692fcd05b73935fee86&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 1426,
-   "contribuicoes": 303,
+   "seguidores": 1451,
+   "contribuicoes": 346,
    "cidade": "lisboa"
   },
   {
@@ -2600,7 +2582,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1310179?s=96&u=a5a9fb40af0fd8283d11ec6a27d7ca655375cd39&v=4",
    "localizacao": "Lisboa, Portugal",
    "seguidores": 6,
-   "contribuicoes": 1205,
+   "contribuicoes": 1209,
    "cidade": "lisboa"
   },
   {
@@ -2618,7 +2600,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/16890942?s=96&u=9efbbaa1e0a50665da626be934084e484a2a9ddf&v=4",
    "localizacao": "Lisbon",
    "seguidores": 283,
-   "contribuicoes": 5903,
+   "contribuicoes": 6590,
    "cidade": "lisboa"
   },
   {
@@ -2631,12 +2613,21 @@
    "cidade": "porto"
   },
   {
+   "login": "hallllow29",
+   "nome": "Pedro Antunes",
+   "avatar": "https://avatars.githubusercontent.com/u/152165031?s=96&u=b4185d072cb4be6b6f4c621ce72cedea408168b3&v=4",
+   "localizacao": "Amares - Braga",
+   "seguidores": 8,
+   "contribuicoes": 268,
+   "cidade": "braga"
+  },
+  {
    "login": "helderrrg",
    "nome": "Hélder Gomes",
    "avatar": "https://avatars.githubusercontent.com/u/116376171?s=96&u=5bb8c93ec203510fb8b597336b52381fd8987702&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 57,
-   "contribuicoes": 29,
+   "contribuicoes": 23,
    "cidade": "braga"
   },
   {
@@ -2645,7 +2636,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/64481411?s=96&u=70d22dc4f087a1ce98fc4f930e99284411663e07&v=4",
    "localizacao": "Portugal - Porto",
    "seguidores": 62,
-   "contribuicoes": 275,
+   "contribuicoes": 271,
    "cidade": "porto"
   },
   {
@@ -2653,8 +2644,8 @@
    "nome": "Henrique Fernandes",
    "avatar": "https://avatars.githubusercontent.com/u/85371550?s=96&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 99,
-   "contribuicoes": 1132,
+   "seguidores": 101,
+   "contribuicoes": 1136,
    "cidade": "porto"
   },
   {
@@ -2662,7 +2653,7 @@
    "nome": "Henriqueta Sampaio",
    "avatar": "https://avatars.githubusercontent.com/u/88088099?s=96&u=2a6aa3b02004b2ef38d82332d5fa7661371e209a&v=4",
    "localizacao": "Lisboa, Portugal",
-   "seguidores": 204,
+   "seguidores": 203,
    "contribuicoes": 0,
    "cidade": "lisboa"
   },
@@ -2671,7 +2662,7 @@
    "nome": "Hilton Tavares",
    "avatar": "https://avatars.githubusercontent.com/u/94800821?s=96&u=54daf68479bab1469469dc39abda1fac3d323496&v=4",
    "localizacao": "Coimbra, Portugal",
-   "seguidores": 143,
+   "seguidores": 142,
    "contribuicoes": 0,
    "cidade": "coimbra"
   },
@@ -2681,7 +2672,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/15621959?s=96&u=6afcea74410b2332ddc21044b10bb77582f45b59&v=4",
    "localizacao": "Lisbon",
    "seguidores": 40,
-   "contribuicoes": 4797,
+   "contribuicoes": 4736,
    "cidade": "lisboa"
   },
   {
@@ -2699,7 +2690,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1252710?s=96&u=2a9e5c263ee6de1fff278fbe7cfa72870bb7ee76&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 9,
-   "contribuicoes": 283,
+   "contribuicoes": 280,
    "cidade": "braga"
   },
   {
@@ -2707,18 +2698,9 @@
    "nome": "lisbon",
    "avatar": "https://avatars.githubusercontent.com/u/16432726?s=96&u=81ed46a65f9b3d11fbd7bfb7761198a0114b97f4&v=4",
    "localizacao": "lisbon portugal",
-   "seguidores": 905,
+   "seguidores": 903,
    "contribuicoes": 0,
    "cidade": "lisboa"
-  },
-  {
-   "login": "httpirsh",
-   "nome": "Íris Sousa",
-   "avatar": "https://avatars.githubusercontent.com/u/129116840?s=96&u=4876373c305e8e2f535ae437db96b51404fb0149&v=4",
-   "localizacao": "Coimbra, Portugal",
-   "seguidores": 9,
-   "contribuicoes": 237,
-   "cidade": "coimbra"
   },
   {
    "login": "Hugo0",
@@ -2726,7 +2708,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/12943235?s=96&u=2ad0ecf53323416d34d764bda6474ab1ce4dc9b1&v=4",
    "localizacao": "Lisbon",
    "seguidores": 74,
-   "contribuicoes": 5246,
+   "contribuicoes": 5398,
    "cidade": "lisboa"
   },
   {
@@ -2734,8 +2716,8 @@
    "nome": "Hugo Dias",
    "avatar": "https://avatars.githubusercontent.com/u/314190?s=96&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 244,
-   "contribuicoes": 2540,
+   "seguidores": 243,
+   "contribuicoes": 2713,
    "cidade": "porto"
   },
   {
@@ -2743,7 +2725,7 @@
    "nome": "Hugo Peixoto",
    "avatar": "https://avatars.githubusercontent.com/u/111554?s=96&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 157,
+   "seguidores": 156,
    "contribuicoes": 7,
    "cidade": "porto"
   },
@@ -2771,7 +2753,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/703551?s=96&u=74d96ff1ea982d726c1c4af7c463885aafe79bd6&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 45,
-   "contribuicoes": 1342,
+   "contribuicoes": 1346,
    "cidade": "lisboa"
   },
   {
@@ -2779,7 +2761,7 @@
    "nome": "Bruno Santos",
    "avatar": "https://avatars.githubusercontent.com/u/261524032?s=96&u=e47a8c0df9ff13e9e0c960579667f6c10fb9f8d3&v=4",
    "localizacao": "Braga, Portugal",
-   "seguidores": 19,
+   "seguidores": 17,
    "contribuicoes": 805,
    "cidade": "braga"
   },
@@ -2788,8 +2770,8 @@
    "nome": "Francisco Cabrita",
    "avatar": "https://avatars.githubusercontent.com/u/16199?s=96&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 169,
-   "contribuicoes": 39,
+   "seguidores": 167,
+   "contribuicoes": 38,
    "cidade": "porto"
   },
   {
@@ -2798,7 +2780,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/59748373?s=96&u=00aef41cc9efcb40e055cb2a92d3e091358a626d&v=4",
    "localizacao": "Sertã <-> Coimbra",
    "seguidores": 30,
-   "contribuicoes": 179,
+   "contribuicoes": 172,
    "cidade": "coimbra"
   },
   {
@@ -2806,8 +2788,8 @@
    "nome": "riaan de beer🦀",
    "avatar": "https://avatars.githubusercontent.com/u/255699974?s=96&u=62efa68a3e41f433b1d612e38024c173d9041cbe&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 292,
-   "contribuicoes": 12477,
+   "seguidores": 293,
+   "contribuicoes": 13873,
    "cidade": "porto"
   },
   {
@@ -2824,8 +2806,8 @@
    "nome": "Diogo Nogueira",
    "avatar": "https://avatars.githubusercontent.com/u/89457639?s=96&u=28825fcb90d82fbb3365b12379c6daaed1d28c3a&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 48,
-   "contribuicoes": 381,
+   "seguidores": 47,
+   "contribuicoes": 378,
    "cidade": "porto"
   },
   {
@@ -2834,7 +2816,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/23007041?s=96&u=7f3a0c3eb44856fe421132efb9be93d578070fdf&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 74,
-   "contribuicoes": 1506,
+   "contribuicoes": 1518,
    "cidade": "porto"
   },
   {
@@ -2842,7 +2824,7 @@
    "nome": "Iuri Gonçalves",
    "avatar": "https://avatars.githubusercontent.com/u/186301126?s=96&u=a05eea80b7df587832fd52b140301142c50e4873&v=4",
    "localizacao": "Portugal,Braga",
-   "seguidores": 9,
+   "seguidores": 8,
    "contribuicoes": 245,
    "cidade": "braga"
   },
@@ -2851,8 +2833,8 @@
    "nome": "Iury Krieger",
    "avatar": "https://avatars.githubusercontent.com/u/14093516?s=96&u=9eadb1e7fe3f431c79306d80308ff47e0c1c8a4d&v=4",
    "localizacao": "Porto, PT",
-   "seguidores": 64,
-   "contribuicoes": 491,
+   "seguidores": 63,
+   "contribuicoes": 494,
    "cidade": "porto"
   },
   {
@@ -2860,8 +2842,8 @@
    "nome": "Ivan Kalachikov",
    "avatar": "https://avatars.githubusercontent.com/u/18286430?s=96&u=b84c4a0b38efc2da1e7b81a880961bfb69b0dfae&v=4",
    "localizacao": "Coimbra, Portugal",
-   "seguidores": 2,
-   "contribuicoes": 956,
+   "seguidores": 3,
+   "contribuicoes": 1042,
    "cidade": "coimbra"
   },
   {
@@ -2870,7 +2852,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/108223142?s=96&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 10,
-   "contribuicoes": 526,
+   "contribuicoes": 544,
    "cidade": "braga"
   },
   {
@@ -2878,8 +2860,8 @@
    "nome": "Isabel Tootill",
    "avatar": "https://avatars.githubusercontent.com/u/161877114?s=96&u=6ba42e9eab870ac4719dab37fa9c2371801b8639&v=4",
    "localizacao": "Porto",
-   "seguidores": 46,
-   "contribuicoes": 427,
+   "seguidores": 47,
+   "contribuicoes": 419,
    "cidade": "porto"
   },
   {
@@ -2887,7 +2869,7 @@
    "nome": "Jaelson Santos",
    "avatar": "https://avatars.githubusercontent.com/u/167633213?s=96&u=65301a595e52e0bc4cc168a67805d0d02f0e9720&v=4",
    "localizacao": "Coimbra - Portugal",
-   "seguidores": 24,
+   "seguidores": 23,
    "contribuicoes": 258,
    "cidade": "coimbra"
   },
@@ -2896,8 +2878,8 @@
    "nome": "João Gomes Marques",
    "avatar": "https://avatars.githubusercontent.com/u/32335502?s=96&u=b27e6a3707dc4f90a7fda3264b57edc46f12d74b&v=4",
    "localizacao": "Coimbra",
-   "seguidores": 34,
-   "contribuicoes": 5161,
+   "seguidores": 32,
+   "contribuicoes": 6221,
    "cidade": "coimbra"
   },
   {
@@ -2906,7 +2888,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/442637?s=96&u=7c2a87507b50070c071b25bd811b7cdf3d7cb6e4&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 113,
-   "contribuicoes": 427,
+   "contribuicoes": 431,
    "cidade": "coimbra"
   },
   {
@@ -2914,8 +2896,8 @@
    "nome": "JarbasAI",
    "avatar": "https://avatars.githubusercontent.com/u/33701864?s=96&u=91f0c9f0ee2c4df114f5eed98fe31d8ef6a69fbc&v=4",
    "localizacao": "Portugal",
-   "seguidores": 345,
-   "contribuicoes": 34435,
+   "seguidores": 346,
+   "contribuicoes": 35624,
    "cidade": "outra"
   },
   {
@@ -2924,7 +2906,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/176984?s=96&u=20efa9d6657e50f0ca68ea9a57774b2a0eb07398&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 262,
-   "contribuicoes": 520,
+   "contribuicoes": 497,
    "cidade": "lisboa"
   },
   {
@@ -2932,8 +2914,8 @@
    "nome": "Joel Calado",
    "avatar": "https://avatars.githubusercontent.com/u/26873?s=96&u=19e1014238a192f9113fe01b44d652e33a98b22b&v=4",
    "localizacao": "Portugal",
-   "seguidores": 78,
-   "contribuicoes": 2665,
+   "seguidores": 79,
+   "contribuicoes": 2666,
    "cidade": "outra"
   },
   {
@@ -2959,7 +2941,7 @@
    "nome": "João Correia",
    "avatar": "https://avatars.githubusercontent.com/u/25712793?s=96&u=bb096f5a6b650d0b9913756691629aeac5475b99&v=4",
    "localizacao": "Braga, Portugal",
-   "seguidores": 36,
+   "seguidores": 35,
    "contribuicoes": 592,
    "cidade": "braga"
   },
@@ -2969,7 +2951,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1187242?s=96&u=5aec4129201d2516653cec6f031e23a36cac8bc1&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 63,
-   "contribuicoes": 198,
+   "contribuicoes": 194,
    "cidade": "braga"
   },
   {
@@ -2977,7 +2959,7 @@
    "nome": "João Dionísio",
    "avatar": "https://avatars.githubusercontent.com/u/51718942?s=96&u=cf5b8ab82d489cd3803e39e7e0d582882cd4c60b&v=4",
    "localizacao": "Coimbra",
-   "seguidores": 24,
+   "seguidores": 25,
    "contribuicoes": 15,
    "cidade": "coimbra"
   },
@@ -3005,7 +2987,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/76965647?s=96&u=4834f49439857ee13c39fe124e3610caf355e00e&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 3,
-   "contribuicoes": 684,
+   "contribuicoes": 707,
    "cidade": "coimbra"
   },
   {
@@ -3023,7 +3005,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/7282984?s=96&u=5d33f810bdf92c2dd089e8a238fd4a80955975d3&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 124,
-   "contribuicoes": 2572,
+   "contribuicoes": 3004,
    "cidade": "lisboa"
   },
   {
@@ -3076,8 +3058,8 @@
    "nome": "Joaquim",
    "avatar": "https://avatars.githubusercontent.com/u/537321?s=96&u=0510c73b3855fca9175ee7cf65fa4035458f49b1&v=4",
    "localizacao": "Faro, Portugal",
-   "seguidores": 98,
-   "contribuicoes": 2008,
+   "seguidores": 97,
+   "contribuicoes": 2040,
    "cidade": "outra"
   },
   {
@@ -3085,8 +3067,8 @@
    "nome": "João Magalhães",
    "avatar": "https://avatars.githubusercontent.com/u/25441?s=96&u=44b7cde85f2066de6b5cd9d213cc1ce44b697188&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 147,
-   "contribuicoes": 3431,
+   "seguidores": 146,
+   "contribuicoes": 3488,
    "cidade": "porto"
   },
   {
@@ -3095,7 +3077,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/20134207?s=96&u=31de39608590484fdbbc8df7db5c2d4569dd1737&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 28,
-   "contribuicoes": 801,
+   "contribuicoes": 814,
    "cidade": "coimbra"
   },
   {
@@ -3121,7 +3103,7 @@
    "nome": "João Conde",
    "avatar": "https://avatars.githubusercontent.com/u/16060539?s=96&u=689d1125d115f5d758549c48baef9d123956739c&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 118,
+   "seguidores": 117,
    "contribuicoes": 13,
    "cidade": "porto"
   },
@@ -3131,7 +3113,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/10943992?s=96&u=a5cc74cb234e1d5c51743a8eb636804bab558771&v=4",
    "localizacao": "Lisbon, PT",
    "seguidores": 60,
-   "contribuicoes": 4965,
+   "contribuicoes": 4842,
    "cidade": "lisboa"
   },
   {
@@ -3140,7 +3122,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/5724365?s=96&u=0f567482ae6563fbb5483ea559830fe7876652f0&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 89,
-   "contribuicoes": 662,
+   "contribuicoes": 664,
    "cidade": "porto"
   },
   {
@@ -3148,8 +3130,8 @@
    "nome": "João Nuno Carvalho",
    "avatar": "https://avatars.githubusercontent.com/u/6319988?s=96&v=4",
    "localizacao": "Portugal - Lisbon",
-   "seguidores": 298,
-   "contribuicoes": 189,
+   "seguidores": 300,
+   "contribuicoes": 187,
    "cidade": "lisboa"
   },
   {
@@ -3157,8 +3139,8 @@
    "nome": "João David Silva",
    "avatar": "https://avatars.githubusercontent.com/u/7389336?s=96&u=8ccaa827ac4e5d2cc85510071526040f70e42979&v=4",
    "localizacao": "Lisboa, Portugal",
-   "seguidores": 16,
-   "contribuicoes": 2021,
+   "seguidores": 17,
+   "contribuicoes": 2012,
    "cidade": "lisboa"
   },
   {
@@ -3166,8 +3148,8 @@
    "nome": "João Lobo",
    "avatar": "https://avatars.githubusercontent.com/u/30907944?s=96&u=dcada3edc5e704d1eaed73796e462394633421c3&v=4",
    "localizacao": "Braga, Portugal",
-   "seguidores": 96,
-   "contribuicoes": 85,
+   "seguidores": 98,
+   "contribuicoes": 87,
    "cidade": "braga"
   },
   {
@@ -3194,7 +3176,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/609782?s=96&u=940e66d4c94ad5b6cae5880ad52d7d0bbe91c129&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 66,
-   "contribuicoes": 307,
+   "contribuicoes": 311,
    "cidade": "porto"
   },
   {
@@ -3265,8 +3247,8 @@
    "nome": "João Dias",
    "avatar": "https://avatars.githubusercontent.com/u/4864031?s=96&u=c0a463e4d2acd480c5880e8ed5c113ca9a2ddd4d&v=4",
    "localizacao": "Portugal",
-   "seguidores": 763,
-   "contribuicoes": 28,
+   "seguidores": 764,
+   "contribuicoes": 27,
    "cidade": "outra"
   },
   {
@@ -3283,8 +3265,8 @@
    "nome": "João Palmeiro",
    "avatar": "https://avatars.githubusercontent.com/u/17132927?s=96&u=5c255dcc3c26713d9f913b1b0821b20b3fea1a9f&v=4",
    "localizacao": "Lisboa, Portugal",
-   "seguidores": 122,
-   "contribuicoes": 1307,
+   "seguidores": 121,
+   "contribuicoes": 1315,
    "cidade": "lisboa"
   },
   {
@@ -3293,7 +3275,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/154543736?s=96&u=f3529394a52aa042dbaf9498693c710dc111bf56&v=4",
    "localizacao": "Braga",
    "seguidores": 12,
-   "contribuicoes": 269,
+   "contribuicoes": 244,
    "cidade": "braga"
   },
   {
@@ -3337,8 +3319,8 @@
    "nome": "João Sousa Andrade",
    "avatar": "https://avatars.githubusercontent.com/u/659718?s=96&u=75693f15c82d9dc93ba9bb7d1c6b45b1a753d27f&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 47,
-   "contribuicoes": 2025,
+   "seguidores": 46,
+   "contribuicoes": 2058,
    "cidade": "lisboa"
   },
   {
@@ -3365,7 +3347,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/200215511?s=96&u=c8dfae968ef94c0b055acf6937e55081753de814&v=4",
    "localizacao": "Coimbra",
    "seguidores": 2,
-   "contribuicoes": 499,
+   "contribuicoes": 506,
    "cidade": "coimbra"
   },
   {
@@ -3373,8 +3355,8 @@
    "nome": "João Távora",
    "avatar": "https://avatars.githubusercontent.com/u/387011?s=96&v=4",
    "localizacao": "Portugal",
-   "seguidores": 773,
-   "contribuicoes": 701,
+   "seguidores": 777,
+   "contribuicoes": 658,
    "cidade": "outra"
   },
   {
@@ -3382,8 +3364,8 @@
    "nome": "João Dias",
    "avatar": "https://avatars.githubusercontent.com/u/2223881?s=96&u=309daca265251842b56edf5fb99d522490eac640&v=4",
    "localizacao": "Coimbra, Portugal",
-   "seguidores": 22,
-   "contribuicoes": 208,
+   "seguidores": 23,
+   "contribuicoes": 209,
    "cidade": "coimbra"
   },
   {
@@ -3392,7 +3374,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/8648976?s=96&u=dd94d6cbea82c284b86c974118331cb4532b29b5&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 38,
-   "contribuicoes": 1164,
+   "contribuicoes": 1202,
    "cidade": "lisboa"
   },
   {
@@ -3401,7 +3383,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/13982569?s=96&u=a9b8ce0bb794074c89b7d2f08bab125efc25d46d&v=4",
    "localizacao": "Macao, China and Coimbra, Portugal",
    "seguidores": 7,
-   "contribuicoes": 967,
+   "contribuicoes": 979,
    "cidade": "coimbra"
   },
   {
@@ -3427,7 +3409,7 @@
    "nome": "Jonas Schmedtmann",
    "avatar": "https://avatars.githubusercontent.com/u/18718850?s=96&u=50cbca280870e8794e7fdf2ecc8d5b2ba913ceaa&v=4",
    "localizacao": "Faro, Portugal",
-   "seguidores": 29108,
+   "seguidores": 29112,
    "contribuicoes": 0,
    "cidade": "outra"
   },
@@ -3437,7 +3419,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/6400000?s=96&u=94decd4d35463d03baea982d640e3e017ee00638&v=4",
    "localizacao": "Lisbon",
    "seguidores": 115,
-   "contribuicoes": 1500,
+   "contribuicoes": 1501,
    "cidade": "lisboa"
   },
   {
@@ -3455,7 +3437,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/281446?s=96&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 81,
-   "contribuicoes": 82,
+   "contribuicoes": 85,
    "cidade": "braga"
   },
   {
@@ -3463,8 +3445,8 @@
    "nome": "Jorge A. Torres",
    "avatar": "https://avatars.githubusercontent.com/u/184724?s=96&u=04d9507fd3e519c04c272ab4e3c6f70566b1ab92&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 62,
-   "contribuicoes": 685,
+   "seguidores": 61,
+   "contribuicoes": 690,
    "cidade": "porto"
   },
   {
@@ -3472,7 +3454,7 @@
    "nome": "Jorge Leitao",
    "avatar": "https://avatars.githubusercontent.com/u/2772607?s=96&u=6ba4aa5ded7b492043ba76f3f900e3b4cc102b57&v=4",
    "localizacao": "Lisboa, Portugal",
-   "seguidores": 655,
+   "seguidores": 654,
    "contribuicoes": 391,
    "cidade": "lisboa"
   },
@@ -3482,7 +3464,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/411500?s=96&u=0e76bc5c89dd821194a3523837cd704e374bd2ed&v=4",
    "localizacao": "Coimbra",
    "seguidores": 7,
-   "contribuicoes": 236,
+   "contribuicoes": 237,
    "cidade": "coimbra"
   },
   {
@@ -3500,7 +3482,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/288866?s=96&u=8b00e8a1444f05ac28baeb86842abcc728d8272a&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 41,
-   "contribuicoes": 1552,
+   "contribuicoes": 1123,
    "cidade": "porto"
   },
   {
@@ -3509,7 +3491,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/5178376?s=96&u=3ab2ab9cb82ce9f5f54316a9f96e315ff9d60e54&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 96,
-   "contribuicoes": 356,
+   "contribuicoes": 361,
    "cidade": "braga"
   },
   {
@@ -3518,7 +3500,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/36403066?s=96&u=c26015bf565b9ddad844580a6c6a76529e8fd6a7&v=4",
    "localizacao": "Braga, Portugal ",
    "seguidores": 87,
-   "contribuicoes": 47,
+   "contribuicoes": 45,
    "cidade": "braga"
   },
   {
@@ -3536,7 +3518,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/41003724?s=96&u=756e609a696165b17cfe3421e3e9adb159a259f3&v=4",
    "localizacao": "Lisbon",
    "seguidores": 149,
-   "contribuicoes": 1824,
+   "contribuicoes": 2248,
    "cidade": "lisboa"
   },
   {
@@ -3545,7 +3527,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/4947008?s=96&v=4",
    "localizacao": "Braga",
    "seguidores": 64,
-   "contribuicoes": 72,
+   "contribuicoes": 73,
    "cidade": "braga"
   },
   {
@@ -3553,8 +3535,8 @@
    "nome": "Jose RF Junior",
    "avatar": "https://avatars.githubusercontent.com/u/488409?s=96&u=607810b614dc1d4d6b52ab8c3777629f6c4fd03e&v=4",
    "localizacao": "Portugal",
-   "seguidores": 300,
-   "contribuicoes": 4331,
+   "seguidores": 302,
+   "contribuicoes": 4330,
    "cidade": "outra"
   },
   {
@@ -3563,7 +3545,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/169985376?s=96&u=aa5e7ee4fae679bbf732fc0724c464a06eadf18c&v=4",
    "localizacao": "Lisbon-Portugal",
    "seguidores": 35,
-   "contribuicoes": 1693,
+   "contribuicoes": 1714,
    "cidade": "lisboa"
   },
   {
@@ -3571,7 +3553,7 @@
    "nome": "João Oliveira",
    "avatar": "https://avatars.githubusercontent.com/u/38820667?s=96&u=1fc25feefbc66df300522a402ec36abe2a7b92ee&v=4",
    "localizacao": "Portugal",
-   "seguidores": 503,
+   "seguidores": 502,
    "contribuicoes": 957,
    "cidade": "outra"
   },
@@ -3580,7 +3562,7 @@
    "nome": "João Vilas-Boas Coreia",
    "avatar": "https://avatars.githubusercontent.com/u/95988463?s=96&u=1b685d511f252dde33f5f6a670d7a5724f7c5d8f&v=4",
    "localizacao": "Portugal",
-   "seguidores": 728,
+   "seguidores": 727,
    "contribuicoes": 181,
    "cidade": "outra"
   },
@@ -3589,8 +3571,8 @@
    "nome": "João Oliveira",
    "avatar": "https://avatars.githubusercontent.com/u/9970066?s=96&u=2c68993777192456e0648eabc4148989ff0f777b&v=4",
    "localizacao": "Coimbra, Portugal",
-   "seguidores": 15,
-   "contribuicoes": 173,
+   "seguidores": 14,
+   "contribuicoes": 323,
    "cidade": "coimbra"
   },
   {
@@ -3598,7 +3580,7 @@
    "nome": "João Paulo Cercal",
    "avatar": "https://avatars.githubusercontent.com/u/366345?s=96&u=0db2630798a9ff4b199103015956e050e31bda74&v=4",
    "localizacao": "Coimbra",
-   "seguidores": 86,
+   "seguidores": 85,
    "contribuicoes": 563,
    "cidade": "coimbra"
   },
@@ -3607,8 +3589,8 @@
    "nome": "JP Dias",
    "avatar": "https://avatars.githubusercontent.com/u/3944845?s=96&u=3b5f7f1b969fd09626930603c9cffa3dd39f6019&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 271,
-   "contribuicoes": 405,
+   "seguidores": 270,
+   "contribuicoes": 407,
    "cidade": "porto"
   },
   {
@@ -3626,7 +3608,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/21346716?s=96&u=0a791ae6352764f1b0c11938a9b9ff2b1e3f419f&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 75,
-   "contribuicoes": 3225,
+   "contribuicoes": 3337,
    "cidade": "porto"
   },
   {
@@ -3634,8 +3616,8 @@
    "nome": "Jorge Pereira",
    "avatar": "https://avatars.githubusercontent.com/u/829478?s=96&u=99dc6bd1031ae5bc014808e3d4a8bf908b9f5729&v=4",
    "localizacao": "Braga, Portugal",
-   "seguidores": 55,
-   "contribuicoes": 1231,
+   "seguidores": 54,
+   "contribuicoes": 1232,
    "cidade": "braga"
   },
   {
@@ -3644,7 +3626,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/69313019?s=96&u=ea7a49be15e53e8c3ff9cd736589f93962296f96&v=4",
    "localizacao": " Coimbra, Portugal ",
    "seguidores": 7,
-   "contribuicoes": 1696,
+   "contribuicoes": 1541,
    "cidade": "coimbra"
   },
   {
@@ -3653,7 +3635,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/94169007?s=96&u=89a0e3942bcddbfaf04e40be5ef057e3d222f920&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 102,
-   "contribuicoes": 34,
+   "contribuicoes": 36,
    "cidade": "braga"
   },
   {
@@ -3661,7 +3643,7 @@
    "nome": "Juliane Marubayashi",
    "avatar": "https://avatars.githubusercontent.com/u/33182421?s=96&u=7060ef03d9d4ea9358a08292863636edb639cdac&v=4",
    "localizacao": "Portugal - Porto",
-   "seguidores": 204,
+   "seguidores": 205,
    "contribuicoes": 23,
    "cidade": "porto"
   },
@@ -3671,7 +3653,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/94986369?s=96&u=ad736173fa1fcc095dcc05fe53da33c097866deb&v=4",
    "localizacao": "Porto,Portugal",
    "seguidores": 70,
-   "contribuicoes": 513,
+   "contribuicoes": 487,
    "cidade": "porto"
   },
   {
@@ -3688,7 +3670,7 @@
    "nome": "Kaio Silveira",
    "avatar": "https://avatars.githubusercontent.com/u/20289884?s=96&u=4ace3e8cf1a5e64e4a72176f7aabd278f9a1fc88&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 278,
+   "seguidores": 276,
    "contribuicoes": 92,
    "cidade": "lisboa"
   },
@@ -3697,8 +3679,8 @@
    "nome": "kaká cordovil",
    "avatar": "https://avatars.githubusercontent.com/u/45371975?s=96&u=ffed45c022db78c4d16de32690fa43c9acc60d4e&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 163,
-   "contribuicoes": 82,
+   "seguidores": 164,
+   "contribuicoes": 83,
    "cidade": "porto"
   },
   {
@@ -3706,7 +3688,7 @@
    "nome": "Pedro Oliveira",
    "avatar": "https://avatars.githubusercontent.com/u/560921?s=96&u=70635efbb093cac39edb8ca0da4c126136aaf027&v=4",
    "localizacao": "Portugal",
-   "seguidores": 467,
+   "seguidores": 468,
    "contribuicoes": 0,
    "cidade": "outra"
   },
@@ -3716,7 +3698,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/17925403?s=96&u=39ff179b3345ebf3f9f9c4415b1b496b2520b517&v=4",
    "localizacao": "Coimbra",
    "seguidores": 4,
-   "contribuicoes": 1344,
+   "contribuicoes": 1353,
    "cidade": "coimbra"
   },
   {
@@ -3724,26 +3706,17 @@
    "nome": "Clément",
    "avatar": "https://avatars.githubusercontent.com/u/231748?s=96&u=b2ceee7c41dc231399bff37e23757a801ac92f05&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 323,
-   "contribuicoes": 1086,
+   "seguidores": 324,
+   "contribuicoes": 1060,
    "cidade": "lisboa"
-  },
-  {
-   "login": "kiko-g",
-   "nome": "Francisco Gonçalves",
-   "avatar": "https://avatars.githubusercontent.com/u/40745490?s=96&u=bb0b8de896fb4810bc20efdfba0ee4d8706f799c&v=4",
-   "localizacao": "Porto, Portugal",
-   "seguidores": 39,
-   "contribuicoes": 600,
-   "cidade": "porto"
   },
   {
    "login": "kikoveiga",
    "nome": "Francisco Veiga",
    "avatar": "https://avatars.githubusercontent.com/u/93687043?s=96&u=f8f737cd0a13aab9c096650b8be0c73125882241&v=4",
    "localizacao": "Lisboa, Portugal",
-   "seguidores": 49,
-   "contribuicoes": 1174,
+   "seguidores": 50,
+   "contribuicoes": 1201,
    "cidade": "lisboa"
   },
   {
@@ -3752,7 +3725,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/944205?s=96&u=32586fbc788ae7420e20b5d44b2e56c9416e5b98&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 109,
-   "contribuicoes": 30,
+   "contribuicoes": 39,
    "cidade": "porto"
   },
   {
@@ -3760,8 +3733,8 @@
    "nome": "Guilherme Silva",
    "avatar": "https://avatars.githubusercontent.com/u/44136083?s=96&u=55481a825dcbe4cf8b49e2398dd9a0ee5d4b7978&v=4",
    "localizacao": "Coimbra, Portugal",
-   "seguidores": 31,
-   "contribuicoes": 340,
+   "seguidores": 29,
+   "contribuicoes": 339,
    "cidade": "coimbra"
   },
   {
@@ -3778,8 +3751,8 @@
    "nome": "Matthias Kretschmann",
    "avatar": "https://avatars.githubusercontent.com/u/90316?s=96&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 344,
-   "contribuicoes": 60,
+   "seguidores": 345,
+   "contribuicoes": 63,
    "cidade": "lisboa"
   },
   {
@@ -3788,7 +3761,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/45215699?s=96&u=951563fa5ad464c7e0e25fbad134e15c55a7191d&v=4",
    "localizacao": "Braga (Portugal)",
    "seguidores": 18,
-   "contribuicoes": 271,
+   "contribuicoes": 267,
    "cidade": "braga"
   },
   {
@@ -3797,7 +3770,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/25960?s=96&u=cc0fdad37101330110f3b84825a4d47d28154e62&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 39,
-   "contribuicoes": 50,
+   "contribuicoes": 58,
    "cidade": "coimbra"
   },
   {
@@ -3806,7 +3779,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/3187659?s=96&u=d915e973e50894028f3c76f6cdfef8322d38ed04&v=4",
    "localizacao": "Coimbra, PT",
    "seguidores": 20,
-   "contribuicoes": 152,
+   "contribuicoes": 153,
    "cidade": "coimbra"
   },
   {
@@ -3824,7 +3797,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/44007026?s=96&u=0a1479a36531aa73505578a22c70e4782e079358&v=4",
    "localizacao": "Braga",
    "seguidores": 77,
-   "contribuicoes": 75,
+   "contribuicoes": 73,
    "cidade": "braga"
   },
   {
@@ -3851,7 +3824,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/483744?s=96&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 20,
-   "contribuicoes": 145,
+   "contribuicoes": 147,
    "cidade": "coimbra"
   },
   {
@@ -3860,7 +3833,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/4295173?s=96&u=2127d033110788ac049a457d36f6275ac9bee9ab&v=4",
    "localizacao": "Portugal",
    "seguidores": 171,
-   "contribuicoes": 3117,
+   "contribuicoes": 3089,
    "cidade": "outra"
   },
   {
@@ -3869,7 +3842,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/6307347?s=96&u=6c4e05768bd90eca8f9b78dc3bdd6f831fb86214&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 73,
-   "contribuicoes": 13,
+   "contribuicoes": 17,
    "cidade": "braga"
   },
   {
@@ -3877,8 +3850,8 @@
    "nome": "Levi Figueira",
    "avatar": "https://avatars.githubusercontent.com/u/1605?s=96&u=809eb219ef106ab8953479537ae41d545fe8ac85&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 82,
-   "contribuicoes": 1690,
+   "seguidores": 80,
+   "contribuicoes": 1717,
    "cidade": "porto"
   },
   {
@@ -3887,7 +3860,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/969146?s=96&u=14a70a47282a004e3d34614186f403f455de0b2e&v=4",
    "localizacao": "Portugal - Coimbra",
    "seguidores": 46,
-   "contribuicoes": 304,
+   "contribuicoes": 308,
    "cidade": "coimbra"
   },
   {
@@ -3896,7 +3869,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/16153737?s=96&u=42e240d9936b2a5cad03e0bf1e7240e2e99beb13&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 1,
-   "contribuicoes": 1041,
+   "contribuicoes": 2176,
    "cidade": "coimbra"
   },
   {
@@ -3904,16 +3877,25 @@
    "nome": "sky line",
    "avatar": "https://avatars.githubusercontent.com/u/32512284?s=96&u=3013a7ec48499b48e0ff66ec958b3abd39dbf0e6&v=4",
    "localizacao": "lisbon pt",
-   "seguidores": 764,
+   "seguidores": 762,
    "contribuicoes": 0,
    "cidade": "lisboa"
+  },
+  {
+   "login": "LinoxVaz",
+   "nome": "Luis Vaz",
+   "avatar": "https://avatars.githubusercontent.com/u/133516944?s=96&u=42b4478efacc67cc2dcd1c8a9fcdca3323868101&v=4",
+   "localizacao": "Coimbra",
+   "seguidores": 1,
+   "contribuicoes": 135,
+   "cidade": "coimbra"
   },
   {
    "login": "listochkin",
    "nome": "Andrei Listochkin (Андрей Листочкин)",
    "avatar": "https://avatars.githubusercontent.com/u/405222?s=96&u=4042daac3dd846977bf3bf23c504ade77dd7a2de&v=4",
    "localizacao": "Castelo Branco, Portugal",
-   "seguidores": 514,
+   "seguidores": 513,
    "contribuicoes": 41,
    "cidade": "outra"
   },
@@ -3940,7 +3922,7 @@
    "nome": "Louise de Sadeleer",
    "avatar": "https://avatars.githubusercontent.com/u/54376811?s=96&u=8e6d76adc36920163828c8bdf89c446b7a315bd1&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 270,
+   "seguidores": 298,
    "contribuicoes": 100,
    "cidade": "lisboa"
   },
@@ -3949,8 +3931,8 @@
    "nome": "Gonçalo L. Fernandes",
    "avatar": "https://avatars.githubusercontent.com/u/166409926?s=96&u=54296c73e4d0e152ef29b7735898d1b6f848330c&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 135,
-   "contribuicoes": 336,
+   "seguidores": 137,
+   "contribuicoes": 338,
    "cidade": "porto"
   },
   {
@@ -3959,7 +3941,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/86796669?s=96&u=c7d086447efc537abf5ada357e247e9872d5c172&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 16,
-   "contribuicoes": 264,
+   "contribuicoes": 246,
    "cidade": "coimbra"
   },
   {
@@ -3976,7 +3958,7 @@
    "nome": "Lucas Napomucena",
    "avatar": "https://avatars.githubusercontent.com/u/51701018?s=96&u=d72f52a46524f94026c321dc3bea547cfa27e685&v=4",
    "localizacao": "Porto - Portugal",
-   "seguidores": 147,
+   "seguidores": 145,
    "contribuicoes": 19,
    "cidade": "porto"
   },
@@ -3995,7 +3977,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/44677774?s=96&u=6353c76ddc9dabd8f289c5f6efc993624362ca89&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 55,
-   "contribuicoes": 1168,
+   "contribuicoes": 1173,
    "cidade": "lisboa"
   },
   {
@@ -4003,8 +3985,8 @@
    "nome": "Lucas Vilas-Bôas",
    "avatar": "https://avatars.githubusercontent.com/u/77353979?s=96&u=1f8fbbcb112d4a6897dfc8afd669c6023f361982&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 184,
-   "contribuicoes": 9,
+   "seguidores": 185,
+   "contribuicoes": 24,
    "cidade": "porto"
   },
   {
@@ -4022,7 +4004,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/631728?s=96&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 28,
-   "contribuicoes": 201,
+   "contribuicoes": 198,
    "cidade": "braga"
   },
   {
@@ -4031,7 +4013,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/127343009?s=96&u=3500f94f6640d40797f2bc150a562491a61a0a31&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 14,
-   "contribuicoes": 399,
+   "contribuicoes": 387,
    "cidade": "braga"
   },
   {
@@ -4040,7 +4022,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/166255885?s=96&u=2a942af15924f21ba085e73cb0f63d1f8b48a016&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 11,
-   "contribuicoes": 431,
+   "contribuicoes": 423,
    "cidade": "braga"
   },
   {
@@ -4049,7 +4031,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1752808?s=96&u=4c645f75687e3e2c80502a631c4e7970ac2b55c8&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 115,
-   "contribuicoes": 796,
+   "contribuicoes": 849,
    "cidade": "porto"
   },
   {
@@ -4057,8 +4039,8 @@
    "nome": "Luís Simões-Cunha",
    "avatar": "https://avatars.githubusercontent.com/u/93707203?s=96&u=21c100afd22ea45be061fad73f228ec67a8c7aee&v=4",
    "localizacao": "Coimbra",
-   "seguidores": 9,
-   "contribuicoes": 388,
+   "seguidores": 10,
+   "contribuicoes": 398,
    "cidade": "coimbra"
   },
   {
@@ -4067,7 +4049,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/41518136?s=96&u=123147ee4f1bf6a72f5c0147339f586bdb3e6257&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 1,
-   "contribuicoes": 449,
+   "contribuicoes": 280,
    "cidade": "coimbra"
   },
   {
@@ -4094,7 +4076,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/20297133?s=96&u=8dbf87a222aaeb96768024d9cdf0609f50257f6b&v=4",
    "localizacao": "Coimbra",
    "seguidores": 3,
-   "contribuicoes": 357,
+   "contribuicoes": 371,
    "cidade": "coimbra"
   },
   {
@@ -4103,7 +4085,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/2896675?s=96&u=0b75ca5def5ee1c2e1d495bf717f0c7780fe0ed7&v=4",
    "localizacao": "Porto/Portugal",
    "seguidores": 43,
-   "contribuicoes": 275,
+   "contribuicoes": 291,
    "cidade": "porto"
   },
   {
@@ -4112,7 +4094,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/73436445?s=96&u=66c2161fabd7ce6cdd38ab64702af1412632d4bb&v=4",
    "localizacao": "Portugal",
    "seguidores": 175,
-   "contribuicoes": 2534,
+   "contribuicoes": 2934,
    "cidade": "outra"
   },
   {
@@ -4120,8 +4102,8 @@
    "nome": "Nini",
    "avatar": "https://avatars.githubusercontent.com/u/93404037?s=96&u=b81c0585d2ba80cc293b27a9433eb21d7cbbf817&v=4",
    "localizacao": "Parque Coimbra/Móstoles/Madrid/España",
-   "seguidores": 16,
-   "contribuicoes": 1359,
+   "seguidores": 15,
+   "contribuicoes": 1370,
    "cidade": "coimbra"
   },
   {
@@ -4129,8 +4111,8 @@
    "nome": "Miguel Piedrafita",
    "avatar": "https://avatars.githubusercontent.com/u/23558090?s=96&u=8033dca78038cf5ea97779318407f3408d181430&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 3516,
-   "contribuicoes": 563,
+   "seguidores": 3515,
+   "contribuicoes": 583,
    "cidade": "lisboa"
   },
   {
@@ -4138,8 +4120,8 @@
    "nome": "Bruno Macabeus",
    "avatar": "https://avatars.githubusercontent.com/u/9501115?s=96&u=3c44d2e5369c730d5fb8e765aa22a67a443c716e&v=4",
    "localizacao": "Ourém / Portugal",
-   "seguidores": 718,
-   "contribuicoes": 3047,
+   "seguidores": 721,
+   "contribuicoes": 3070,
    "cidade": "outra"
   },
   {
@@ -4147,7 +4129,7 @@
    "nome": "Maciej Hirsz",
    "avatar": "https://avatars.githubusercontent.com/u/1096222?s=96&u=a2fd05290bb20bd480324b08956465cb7e7facc6&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 458,
+   "seguidores": 457,
    "contribuicoes": 0,
    "cidade": "porto"
   },
@@ -4157,7 +4139,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/47073067?s=96&v=4",
    "localizacao": "Coimbra - Porto",
    "seguidores": 15,
-   "contribuicoes": 274,
+   "contribuicoes": 326,
    "cidade": "porto"
   },
   {
@@ -4165,8 +4147,8 @@
    "nome": "Madarco",
    "avatar": "https://avatars.githubusercontent.com/u/866755?s=96&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 31,
-   "contribuicoes": 3278,
+   "seguidores": 32,
+   "contribuicoes": 3577,
    "cidade": "lisboa"
   },
   {
@@ -4183,7 +4165,7 @@
    "nome": "Maria Rey",
    "avatar": "https://avatars.githubusercontent.com/u/36973939?s=96&u=0c447abc95a88b423fe48360e8e27899f3aaae03&v=4",
    "localizacao": "Lisboa, Portugal",
-   "seguidores": 343,
+   "seguidores": 344,
    "contribuicoes": 2,
    "cidade": "lisboa"
   },
@@ -4193,7 +4175,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/44292962?s=96&u=fbc95d4abd401f97885eec3745ba231221175434&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 39,
-   "contribuicoes": 37,
+   "contribuicoes": 39,
    "cidade": "coimbra"
   },
   {
@@ -4211,8 +4193,17 @@
    "avatar": "https://avatars.githubusercontent.com/u/144535?s=96&v=4",
    "localizacao": "Lisbon",
    "seguidores": 241,
-   "contribuicoes": 1141,
+   "contribuicoes": 1272,
    "cidade": "lisboa"
+  },
+  {
+   "login": "marcioalthmann",
+   "nome": "Márcio Fábio Althmann",
+   "avatar": "https://avatars.githubusercontent.com/u/477990?s=96&v=4",
+   "localizacao": "Porto",
+   "seguidores": 107,
+   "contribuicoes": 0,
+   "cidade": "porto"
   },
   {
    "login": "marcooliveira",
@@ -4229,7 +4220,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/16294901?s=96&u=c52f16b6424d2a492928dd849b12fda4706b71e3&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 43,
-   "contribuicoes": 642,
+   "contribuicoes": 640,
    "cidade": "porto"
   },
   {
@@ -4237,8 +4228,8 @@
    "nome": "Maria Adriana",
    "avatar": "https://avatars.githubusercontent.com/u/97130795?s=96&u=527ccbdf4c52c2ffdee0de6e1393f026ddcf71e7&v=4",
    "localizacao": "Coimbra, Portugal",
-   "seguidores": 18,
-   "contribuicoes": 373,
+   "seguidores": 17,
+   "contribuicoes": 378,
    "cidade": "coimbra"
   },
   {
@@ -4256,7 +4247,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/4289045?s=96&u=56c61180d3b60b1aaec4ae86c3d9ee3e665351cb&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 34,
-   "contribuicoes": 520,
+   "contribuicoes": 540,
    "cidade": "coimbra"
   },
   {
@@ -4282,7 +4273,7 @@
    "nome": "Martinho Aragão",
    "avatar": "https://avatars.githubusercontent.com/u/7093119?s=96&u=3b0aeeb204ca3706a4aad089008afe690f2cd778&v=4",
    "localizacao": "Braga",
-   "seguidores": 80,
+   "seguidores": 79,
    "contribuicoes": 0,
    "cidade": "braga"
   },
@@ -4300,8 +4291,8 @@
    "nome": "Alex Kladov",
    "avatar": "https://avatars.githubusercontent.com/u/1711539?s=96&u=92ad5cf2b0d76b663257d75d2d2ad7ca56ecdc84&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 7269,
-   "contribuicoes": 851,
+   "seguidores": 7305,
+   "contribuicoes": 807,
    "cidade": "lisboa"
   },
   {
@@ -4309,7 +4300,7 @@
    "nome": "Matt Delac",
    "avatar": "https://avatars.githubusercontent.com/u/234575?s=96&u=29860584de4305b26c76e024c68770199167dce9&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 2959,
+   "seguidores": 2961,
    "contribuicoes": 134,
    "cidade": "lisboa"
   },
@@ -4336,7 +4327,7 @@
    "nome": "Gkoran Stoilkovits",
    "avatar": "https://avatars.githubusercontent.com/u/13717208?s=96&v=4",
    "localizacao": "Porto Heli, GREECE",
-   "seguidores": 383,
+   "seguidores": 382,
    "contribuicoes": 0,
    "cidade": "porto"
   },
@@ -4345,8 +4336,8 @@
    "nome": "Mayckol Rezende",
    "avatar": "https://avatars.githubusercontent.com/u/43302737?s=96&u=4f29145df9a78dadd9b1237d1b9bd6a7c803abba&v=4",
    "localizacao": "Braga, Portugal",
-   "seguidores": 9,
-   "contribuicoes": 422,
+   "seguidores": 10,
+   "contribuicoes": 425,
    "cidade": "braga"
   },
   {
@@ -4354,7 +4345,7 @@
    "nome": "Maycon Mesquita",
    "avatar": "https://avatars.githubusercontent.com/u/46308804?s=96&u=e06ac123e121b53d7eafc9199fb2a70422052fe0&v=4",
    "localizacao": "Portugal",
-   "seguidores": 633,
+   "seguidores": 632,
    "contribuicoes": 6,
    "cidade": "outra"
   },
@@ -4364,7 +4355,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/55558312?s=96&u=472d078f1750392c26f6ad14de60afda9355c407&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 69,
-   "contribuicoes": 12,
+   "contribuicoes": 8,
    "cidade": "braga"
   },
   {
@@ -4373,7 +4364,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/109546254?s=96&u=2bd02933af5adbebcc867279099cf8329d62b7a1&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 24,
-   "contribuicoes": 200,
+   "contribuicoes": 189,
    "cidade": "coimbra"
   },
   {
@@ -4382,7 +4373,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/121453818?s=96&u=7fb11510ea54f108c02f1fe020f36849a088be36&v=4",
    "localizacao": "Portugal, Coimbra",
    "seguidores": 3,
-   "contribuicoes": 137,
+   "contribuicoes": 133,
    "cidade": "coimbra"
   },
   {
@@ -4390,7 +4381,7 @@
    "nome": "mide-fre",
    "avatar": "https://avatars.githubusercontent.com/u/70178046?s=96&u=aa9febb16de9b11c079fa8832351d4f93ffdb045&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 71,
+   "seguidores": 72,
    "contribuicoes": 280,
    "cidade": "porto"
   },
@@ -4400,7 +4391,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/10220064?s=96&u=3a6043310acf6f42f3a98e211edbd969963e2345&v=4",
    "localizacao": "Oporto, Portugal",
    "seguidores": 51,
-   "contribuicoes": 1073,
+   "contribuicoes": 1071,
    "cidade": "porto"
   },
   {
@@ -4427,7 +4418,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/233812?s=96&u=e9811098a0855095d2d5b2f2c05a902b42093844&v=4",
    "localizacao": "Coimbra",
    "seguidores": 6,
-   "contribuicoes": 124,
+   "contribuicoes": 130,
    "cidade": "coimbra"
   },
   {
@@ -4436,7 +4427,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/5553483?s=96&u=bcdef0e1d63da11859e08dd81bb8eb48593b9739&v=4",
    "localizacao": "Lisbon",
    "seguidores": 178,
-   "contribuicoes": 1206,
+   "contribuicoes": 1508,
    "cidade": "lisboa"
   },
   {
@@ -4454,7 +4445,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/133495772?s=96&u=1f8c366768ce55cae3963f488335ef1c539e23da&v=4",
    "localizacao": "Coimbra",
    "seguidores": 4,
-   "contribuicoes": 497,
+   "contribuicoes": 546,
    "cidade": "coimbra"
   },
   {
@@ -4463,7 +4454,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/85745515?s=96&u=d407c85756c5f37abd3f7f9e001e86d7f18d4dca&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 86,
-   "contribuicoes": 546,
+   "contribuicoes": 565,
    "cidade": "porto"
   },
   {
@@ -4490,7 +4481,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/73142905?s=96&u=5b6f4e4cc252c6899a82fed2d80bf2fe08ab57d8&v=4",
    "localizacao": "Fafe, Braga, Portugal",
    "seguidores": 7,
-   "contribuicoes": 1215,
+   "contribuicoes": 1550,
    "cidade": "braga"
   },
   {
@@ -4499,7 +4490,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/122038209?s=96&u=70b4da810c9d7e5164ca6015128feb2d1925c6c7&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 6,
-   "contribuicoes": 426,
+   "contribuicoes": 434,
    "cidade": "braga"
   },
   {
@@ -4508,7 +4499,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/3854939?s=96&u=9de9f0698bf6bf032bc2e45fbc8bd0d637cc92fc&v=4",
    "localizacao": "Braga",
    "seguidores": 59,
-   "contribuicoes": 108,
+   "contribuicoes": 109,
    "cidade": "braga"
   },
   {
@@ -4526,7 +4517,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/18242988?s=96&u=02e1b8440e40d632021eff7a76184aa5f817bb7d&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 12,
-   "contribuicoes": 200,
+   "contribuicoes": 210,
    "cidade": "braga"
   },
   {
@@ -4534,8 +4525,8 @@
    "nome": "Luís Amílcar Tavares",
    "avatar": "https://avatars.githubusercontent.com/u/3151021?s=96&u=fbed97d25ab2c05597845ed00d632feb50753882&v=4",
    "localizacao": "Braga, Portugal",
-   "seguidores": 30,
-   "contribuicoes": 218,
+   "seguidores": 29,
+   "contribuicoes": 261,
    "cidade": "braga"
   },
   {
@@ -4544,7 +4535,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/121761493?s=96&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 3,
-   "contribuicoes": 188,
+   "contribuicoes": 193,
    "cidade": "braga"
   },
   {
@@ -4552,17 +4543,8 @@
    "nome": "Tiago Costa",
    "avatar": "https://avatars.githubusercontent.com/u/4440734?s=96&u=c1092d0ae0414fb903b607e15bb1a648f269c7fb&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 104,
-   "contribuicoes": 552,
-   "cidade": "porto"
-  },
-  {
-   "login": "mmiguelo",
-   "nome": "Marco Miguelote",
-   "avatar": "https://avatars.githubusercontent.com/u/154000666?s=96&u=aa84d808be22fda71e4a70e2b9e58de17d098367&v=4",
-   "localizacao": "Porto, Portugal",
-   "seguidores": 54,
-   "contribuicoes": 265,
+   "seguidores": 103,
+   "contribuicoes": 538,
    "cidade": "porto"
   },
   {
@@ -4588,8 +4570,8 @@
    "nome": "Maksym Hlukhovtsov",
    "avatar": "https://avatars.githubusercontent.com/u/1177472?s=96&u=8b21c72b5e4d34defdccf1f1f898df29e4d999c1&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 27,
-   "contribuicoes": 1131,
+   "seguidores": 28,
+   "contribuicoes": 1157,
    "cidade": "lisboa"
   },
   {
@@ -4597,9 +4579,18 @@
    "nome": "nelson jr mota",
    "avatar": "https://avatars.githubusercontent.com/u/118323821?s=96&u=2ab0c944c5a69421959aae21bcc5e6804ee65f0b&v=4",
    "localizacao": "Portugal,Lisbon",
-   "seguidores": 9487,
-   "contribuicoes": 5561,
+   "seguidores": 9502,
+   "contribuicoes": 5577,
    "cidade": "lisboa"
+  },
+  {
+   "login": "mpadinhabrandao",
+   "nome": "Márcio Padinha Brandão",
+   "avatar": "https://avatars.githubusercontent.com/u/7913404?s=96&u=8de7d8f5ff4136877770509f9d2db2188f281d7f&v=4",
+   "localizacao": "Braga",
+   "seguidores": 4,
+   "contribuicoes": 250,
+   "cidade": "braga"
   },
   {
    "login": "mpmont",
@@ -4616,7 +4607,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/182520319?s=96&u=6acac6c4571baccc98dc60a9bade101c590678ba&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 11,
-   "contribuicoes": 359,
+   "contribuicoes": 360,
    "cidade": "braga"
   },
   {
@@ -4625,7 +4616,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/31572262?s=96&u=0dc24ba35c9a901687ce920b29a14bcc25e31db2&v=4",
    "localizacao": "Guimarães, Braga - Portugal",
    "seguidores": 6,
-   "contribuicoes": 406,
+   "contribuicoes": 389,
    "cidade": "braga"
   },
   {
@@ -4634,7 +4625,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/25549745?s=96&u=c8eecf8b7dc7d5bb0dd150bdadd61886635c16cf&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 70,
-   "contribuicoes": 593,
+   "contribuicoes": 555,
    "cidade": "porto"
   },
   {
@@ -4642,8 +4633,8 @@
    "nome": "Max",
    "avatar": "https://avatars.githubusercontent.com/u/14476356?s=96&u=70e8c4a181f24e6635dbdda883071b577884512b&v=4",
    "localizacao": "Portugal",
-   "seguidores": 511,
-   "contribuicoes": 516,
+   "seguidores": 510,
+   "contribuicoes": 538,
    "cidade": "outra"
   },
   {
@@ -4661,7 +4652,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/283819?s=96&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 238,
-   "contribuicoes": 1298,
+   "contribuicoes": 1271,
    "cidade": "braga"
   },
   {
@@ -4669,8 +4660,8 @@
    "nome": "Natan Lotério",
    "avatar": "https://avatars.githubusercontent.com/u/2896563?s=96&u=2c6f210d7b8ce6af4343c3811a26852c7ce10561&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 29,
-   "contribuicoes": 2070,
+   "seguidores": 30,
+   "contribuicoes": 2262,
    "cidade": "lisboa"
   },
   {
@@ -4678,8 +4669,8 @@
    "nome": "Nate Geier",
    "avatar": "https://avatars.githubusercontent.com/u/838839?s=96&u=f8c888f7984d9698ac4a7146fea4041aa1a0a1fe&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 82,
-   "contribuicoes": 4769,
+   "seguidores": 81,
+   "contribuicoes": 4966,
    "cidade": "lisboa"
   },
   {
@@ -4688,7 +4679,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/5637550?s=96&u=e8759543570a70d1998c1e9b68e7d27a73509f21&v=4",
    "localizacao": "Lisboa, Portugal",
    "seguidores": 200,
-   "contribuicoes": 785,
+   "contribuicoes": 799,
    "cidade": "lisboa"
   },
   {
@@ -4696,8 +4687,8 @@
    "nome": null,
    "avatar": "https://avatars.githubusercontent.com/u/4016200?s=96&u=a5a1a652108d88b672ca43480cf9477253e63113&v=4",
    "localizacao": "oporto",
-   "seguidores": 9,
-   "contribuicoes": 420,
+   "seguidores": 11,
+   "contribuicoes": 418,
    "cidade": "porto"
   },
   {
@@ -4706,7 +4697,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/194400?s=96&u=405fb897c18f414ea8c4f4f2613fbef605855f02&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 3429,
-   "contribuicoes": 3738,
+   "contribuicoes": 3720,
    "cidade": "braga"
   },
   {
@@ -4715,7 +4706,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/910242?s=96&u=fc4f95c521aa03a7e69bd47e1755c6131b4ef3ba&v=4",
    "localizacao": "Portugal",
    "seguidores": 64,
-   "contribuicoes": 4357,
+   "contribuicoes": 3987,
    "cidade": "outra"
   },
   {
@@ -4723,8 +4714,8 @@
    "nome": "Nico Flaig",
    "avatar": "https://avatars.githubusercontent.com/u/38436224?s=96&u=5862a2c2438b5c9c48be6e908b07203d1b6d045d&v=4",
    "localizacao": "Portugal",
-   "seguidores": 134,
-   "contribuicoes": 3406,
+   "seguidores": 133,
+   "contribuicoes": 3650,
    "cidade": "outra"
   },
   {
@@ -4733,7 +4724,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/96273964?s=96&u=e8415c9a4a586f2afc64cdec63263627722e1561&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 2,
-   "contribuicoes": 186,
+   "contribuicoes": 177,
    "cidade": "coimbra"
   },
   {
@@ -4741,8 +4732,8 @@
    "nome": "Nick Bobrowski",
    "avatar": "https://avatars.githubusercontent.com/u/39348559?s=96&u=730be8f1ef21a79daf7da855ab6e071e104fcf90&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 67,
-   "contribuicoes": 2292,
+   "seguidores": 66,
+   "contribuicoes": 2300,
    "cidade": "lisboa"
   },
   {
@@ -4750,8 +4741,8 @@
    "nome": "Nicolas Takashi",
    "avatar": "https://avatars.githubusercontent.com/u/8205546?s=96&u=2b4a3d822be2c1ce59a52bdc69bb128ec1eb0fff&v=4",
    "localizacao": "Braga - Portugal",
-   "seguidores": 215,
-   "contribuicoes": 1479,
+   "seguidores": 213,
+   "contribuicoes": 1550,
    "cidade": "braga"
   },
   {
@@ -4759,8 +4750,8 @@
    "nome": "Nikolai Ryzhikov",
    "avatar": "https://avatars.githubusercontent.com/u/32066?s=96&v=4",
    "localizacao": "Portugal, Lisboa",
-   "seguidores": 442,
-   "contribuicoes": 2840,
+   "seguidores": 441,
+   "contribuicoes": 2878,
    "cidade": "lisboa"
   },
   {
@@ -4769,7 +4760,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/5814780?s=96&u=e8c67080fd57ceb962cad6f8797e40dd85ecbf31&v=4",
    "localizacao": "Coimbra",
    "seguidores": 25,
-   "contribuicoes": 379,
+   "contribuicoes": 376,
    "cidade": "coimbra"
   },
   {
@@ -4778,7 +4769,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/46088089?s=96&u=2747c41b8a4224643f9b43075c5b7e76afa103dc&v=4",
    "localizacao": "Lisboa-Portugal",
    "seguidores": 26,
-   "contribuicoes": 2859,
+   "contribuicoes": 2861,
    "cidade": "lisboa"
   },
   {
@@ -4796,7 +4787,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/3803196?s=96&u=55e9b2cfab1bd82d7150728998b3867147739c26&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 211,
-   "contribuicoes": 3650,
+   "contribuicoes": 3645,
    "cidade": "lisboa"
   },
   {
@@ -4804,8 +4795,8 @@
    "nome": "Nuno Sousa",
    "avatar": "https://avatars.githubusercontent.com/u/92085?s=96&u=07bd57ef4f0ec21ce1b3edd1d620bb2f2f852b32&v=4",
    "localizacao": "Braga, Portugal",
-   "seguidores": 107,
-   "contribuicoes": 137,
+   "seguidores": 106,
+   "contribuicoes": 142,
    "cidade": "braga"
   },
   {
@@ -4822,18 +4813,18 @@
    "nome": "nunomaduro",
    "avatar": "https://avatars.githubusercontent.com/u/5457236?s=96&u=a9b18ba8f2235155d82b44c554b6be4c20dce091&v=4",
    "localizacao": "Portugal",
-   "seguidores": 9515,
-   "contribuicoes": 3376,
+   "seguidores": 9546,
+   "contribuicoes": 3366,
    "cidade": "outra"
   },
   {
-   "login": "NunoPontes",
-   "nome": "Nuno Pontes",
-   "avatar": "https://avatars.githubusercontent.com/u/14003120?s=96&u=524cd539472e31f0a3e7b717bf2d6d4ad596536e&v=4",
-   "localizacao": "Coimbra",
-   "seguidores": 24,
-   "contribuicoes": 16,
-   "cidade": "coimbra"
+   "login": "nunoplopes",
+   "nome": "Nuno Lopes",
+   "avatar": "https://avatars.githubusercontent.com/u/2998477?s=96&v=4",
+   "localizacao": "Lisbon, Portugal",
+   "seguidores": 184,
+   "contribuicoes": 738,
+   "cidade": "lisboa"
   },
   {
    "login": "nunorpj",
@@ -4850,7 +4841,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/58921861?s=96&u=4d950134e330ad52a01d669646c2722937ec7a41&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 4,
-   "contribuicoes": 1293,
+   "contribuicoes": 1308,
    "cidade": "coimbra"
   },
   {
@@ -4867,8 +4858,8 @@
    "nome": "Olivier Winter",
    "avatar": "https://avatars.githubusercontent.com/u/15081095?s=96&u=bd38317159287da1b6917fbd809bf74e3ad13ec7&v=4",
    "localizacao": "Lisboa, Portugal",
-   "seguidores": 27,
-   "contribuicoes": 1175,
+   "seguidores": 28,
+   "contribuicoes": 1202,
    "cidade": "lisboa"
   },
   {
@@ -4877,7 +4868,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/6345052?s=96&u=2f1cb6d45a877ccbf617997103b2f84d2568b6c8&v=4",
    "localizacao": "Lisboa",
    "seguidores": 94,
-   "contribuicoes": 3716,
+   "contribuicoes": 3637,
    "cidade": "lisboa"
   },
   {
@@ -4894,7 +4885,7 @@
    "nome": "Diogo Sousa",
    "avatar": "https://avatars.githubusercontent.com/u/4107683?s=96&v=4",
    "localizacao": "Lisboa",
-   "seguidores": 214,
+   "seguidores": 215,
    "contribuicoes": 233,
    "cidade": "lisboa"
   },
@@ -4904,7 +4895,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/863011?s=96&u=f9b3a5b52966cdd014b400415c179dfbf7ebc7e7&v=4",
    "localizacao": "Portugal",
    "seguidores": 1324,
-   "contribuicoes": 9967,
+   "contribuicoes": 10242,
    "cidade": "outra"
   },
   {
@@ -4913,7 +4904,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/242173694?s=96&u=dc3398c3bd74ff98ff43365ac7369b86fc716d8b&v=4",
    "localizacao": "Porto - Portugal",
    "seguidores": 43,
-   "contribuicoes": 458,
+   "contribuicoes": 438,
    "cidade": "porto"
   },
   {
@@ -4931,7 +4922,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/803954?s=96&u=1a22dfc8c4525a14735920bc529dec514771e20b&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 77,
-   "contribuicoes": 507,
+   "contribuicoes": 492,
    "cidade": "coimbra"
   },
   {
@@ -4944,21 +4935,12 @@
    "cidade": "lisboa"
   },
   {
-   "login": "PascalPixel",
-   "nome": "Pascal Pixel",
-   "avatar": "https://avatars.githubusercontent.com/u/3094044?s=96&u=97025951eb2edcaf8932afa0c5061957fa382542&v=4",
-   "localizacao": "Lisbon, Portugal",
-   "seguidores": 212,
-   "contribuicoes": 22086,
-   "cidade": "lisboa"
-  },
-  {
    "login": "Patoinks",
    "nome": "Martim Moreira",
    "avatar": "https://avatars.githubusercontent.com/u/98058202?s=96&u=747ad38cfa178b644c04185d7e6273b23ad6c481&v=4",
    "localizacao": "Braga",
    "seguidores": 3,
-   "contribuicoes": 349,
+   "contribuicoes": 340,
    "cidade": "braga"
   },
   {
@@ -4975,8 +4957,8 @@
    "nome": "Paulo Dias",
    "avatar": "https://avatars.githubusercontent.com/u/44772900?s=96&u=53cecdd499769ee19e6a40916c87d9802dbe18e9&v=4",
    "localizacao": "Oporto, Portugal",
-   "seguidores": 53,
-   "contribuicoes": 1877,
+   "seguidores": 54,
+   "contribuicoes": 1843,
    "cidade": "porto"
   },
   {
@@ -4993,8 +4975,8 @@
    "nome": "Paul",
    "avatar": "https://avatars.githubusercontent.com/u/24817172?s=96&u=5418430e53c7123f37f7894624beda10712479ca&v=4",
    "localizacao": "Porto",
-   "seguidores": 44,
-   "contribuicoes": 464,
+   "seguidores": 45,
+   "contribuicoes": 465,
    "cidade": "porto"
   },
   {
@@ -5003,7 +4985,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/116603584?s=96&u=1fe6bfddfb9a9931ae4e83676ba82e8935140c3b&v=4",
    "localizacao": "Coimbra",
    "seguidores": 7,
-   "contribuicoes": 265,
+   "contribuicoes": 255,
    "cidade": "coimbra"
   },
   {
@@ -5021,7 +5003,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/109802203?s=96&u=b75a40109cb108434394b6bda0e4f648797eb40a&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 100,
-   "contribuicoes": 107,
+   "contribuicoes": 104,
    "cidade": "braga"
   },
   {
@@ -5029,8 +5011,8 @@
    "nome": "Pedro Lunet",
    "avatar": "https://avatars.githubusercontent.com/u/118676706?s=96&u=c5bc26540a60c02cf2560186bb0ad471309acb62&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 57,
-   "contribuicoes": 2213,
+   "seguidores": 58,
+   "contribuicoes": 2316,
    "cidade": "lisboa"
   },
   {
@@ -5038,7 +5020,7 @@
    "nome": "Pedro Nogueira",
    "avatar": "https://avatars.githubusercontent.com/u/57453260?s=96&u=a316088754357be4ca7f46470ddee4f3feafc059&v=4",
    "localizacao": "Portugal",
-   "seguidores": 1069,
+   "seguidores": 1070,
    "contribuicoes": 23,
    "cidade": "outra"
   },
@@ -5048,7 +5030,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/116123050?s=96&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 7,
-   "contribuicoes": 272,
+   "contribuicoes": 263,
    "cidade": "braga"
   },
   {
@@ -5066,7 +5048,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/237442?s=96&u=be3be0716f4f0a8f506b5bb928b2db2515827864&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 23,
-   "contribuicoes": 693,
+   "contribuicoes": 701,
    "cidade": "braga"
   },
   {
@@ -5075,7 +5057,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/13814744?s=96&u=97e7c8ac3f3f25c6c9a58af7d9c9cdf464833105&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 49,
-   "contribuicoes": 877,
+   "contribuicoes": 912,
    "cidade": "porto"
   },
   {
@@ -5092,7 +5074,7 @@
    "nome": "Pedro Rocha",
    "avatar": "https://avatars.githubusercontent.com/u/206682?s=96&u=7e31390807129d4fd05f8dbcc5b0c0c50ef228a1&v=4",
    "localizacao": "Lisboa, Portugal",
-   "seguidores": 22,
+   "seguidores": 23,
    "contribuicoes": 3337,
    "cidade": "lisboa"
   },
@@ -5102,7 +5084,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/2737?s=96&u=45c5d19767eec3a3e5d2283b9b025ba164ebb3ce&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 100,
-   "contribuicoes": 5,
+   "contribuicoes": 6,
    "cidade": "coimbra"
   },
   {
@@ -5120,7 +5102,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/184448158?s=96&u=4838010d607c996beabec95665377c928f471d01&v=4",
    "localizacao": "Viana do Castelo / Braga , Portugal",
    "seguidores": 15,
-   "contribuicoes": 269,
+   "contribuicoes": 270,
    "cidade": "braga"
   },
   {
@@ -5128,8 +5110,8 @@
    "nome": "Pedro Castro",
    "avatar": "https://avatars.githubusercontent.com/u/106095810?s=96&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 60,
-   "contribuicoes": 3852,
+   "seguidores": 61,
+   "contribuicoes": 3758,
    "cidade": "porto"
   },
   {
@@ -5147,7 +5129,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/47910?s=96&u=15f01b65841f1aaeaaf2df82c0496660f5ac14a0&v=4",
    "localizacao": "Portugal",
    "seguidores": 1061,
-   "contribuicoes": 1109,
+   "contribuicoes": 1099,
    "cidade": "outra"
   },
   {
@@ -5165,7 +5147,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/70387940?s=96&u=afd7cac58954f2c840ddfb17ba584b850bf2c789&v=4",
    "localizacao": "Coimbra",
    "seguidores": 3,
-   "contribuicoes": 368,
+   "contribuicoes": 355,
    "cidade": "coimbra"
   },
   {
@@ -5183,7 +5165,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/44281?s=96&u=19789513178700ad73a6cf535a40fbbfdc1ad615&v=4",
    "localizacao": "Portugal",
    "seguidores": 820,
-   "contribuicoes": 86907,
+   "contribuicoes": 87625,
    "cidade": "outra"
   },
   {
@@ -5191,8 +5173,8 @@
    "nome": "Pires",
    "avatar": "https://avatars.githubusercontent.com/u/1752631?s=96&u=98f10ff4a1f1b70d96185f33e8349b3105527659&v=4",
    "localizacao": "Portugal",
-   "seguidores": 739,
-   "contribuicoes": 257,
+   "seguidores": 740,
+   "contribuicoes": 251,
    "cidade": "outra"
   },
   {
@@ -5210,7 +5192,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/9627?s=96&u=88f9fe57dcad7362d5db33575a3d4932746ada5e&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 125,
-   "contribuicoes": 513,
+   "contribuicoes": 521,
    "cidade": "porto"
   },
   {
@@ -5218,8 +5200,8 @@
    "nome": "Paulo Moura",
    "avatar": "https://avatars.githubusercontent.com/u/294478?s=96&v=4",
    "localizacao": "Portugal",
-   "seguidores": 121,
-   "contribuicoes": 2238,
+   "seguidores": 120,
+   "contribuicoes": 2266,
    "cidade": "outra"
   },
   {
@@ -5236,14 +5218,14 @@
    "nome": "Alberto Ponces",
    "avatar": "https://avatars.githubusercontent.com/u/4687488?s=96&u=3cff1eb355ba66db565fc259fa079969bcea43eb&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 537,
-   "contribuicoes": 149,
+   "seguidores": 538,
+   "contribuicoes": 158,
    "cidade": "porto"
   },
   {
    "login": "porqueeuprogramo",
    "nome": "porqueeuprogramo",
-   "avatar": "https://avatars.githubusercontent.com/u/87786106?s=96&u=dc48adfc1a894bd663c6b079c9530e43470c3b81&v=4",
+   "avatar": "https://avatars.githubusercontent.com/u/87786106?s=96&u=dc19b5a667688db1f3bf1519d9683a3532259830&v=4",
    "localizacao": "Porto",
    "seguidores": 464,
    "contribuicoes": 10,
@@ -5264,7 +5246,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/87492086?s=96&u=40f21e1e8690a87db04465be817ca0ab5ff53098&v=4",
    "localizacao": "Lisboa, Portugal",
    "seguidores": 28,
-   "contribuicoes": 1863,
+   "contribuicoes": 2257,
    "cidade": "lisboa"
   },
   {
@@ -5273,13 +5255,13 @@
    "avatar": "https://avatars.githubusercontent.com/u/239563362?s=96&u=e2468e13ea4c9605e902651069959294090acefb&v=4",
    "localizacao": "Coimbra",
    "seguidores": 4,
-   "contribuicoes": 245,
+   "contribuicoes": 250,
    "cidade": "coimbra"
   },
   {
    "login": "psanrosa13",
    "nome": "Paula Santana",
-   "avatar": "https://avatars.githubusercontent.com/u/21271121?s=96&u=9b90b9a093673c73301241dd7ea0abf269941431&v=4",
+   "avatar": "https://avatars.githubusercontent.com/u/21271121?s=96&u=5e27994f5f016d85707868482c68a4d82c5c8bc4&v=4",
    "localizacao": "Lisbon, PT",
    "seguidores": 276,
    "contribuicoes": 0,
@@ -5308,8 +5290,8 @@
    "nome": "Andre",
    "avatar": "https://avatars.githubusercontent.com/u/28810331?s=96&u=5f46d85747b93e8d9d37f8c5682e4af4026fcc22&v=4",
    "localizacao": "Paris / Lisbon",
-   "seguidores": 322,
-   "contribuicoes": 769,
+   "seguidores": 321,
+   "contribuicoes": 775,
    "cidade": "lisboa"
   },
   {
@@ -5317,8 +5299,8 @@
    "nome": "Diogo Rebelo",
    "avatar": "https://avatars.githubusercontent.com/u/61949643?s=96&u=852c96fe59d23e5467198606066b913dc8a8626a&v=4",
    "localizacao": "Braga, Portugal",
-   "seguidores": 84,
-   "contribuicoes": 1,
+   "seguidores": 83,
+   "contribuicoes": 5,
    "cidade": "braga"
   },
   {
@@ -5335,7 +5317,7 @@
    "nome": "pedro ubuntu",
    "avatar": "https://avatars.githubusercontent.com/u/23490060?s=96&u=206a5bae4117809b75f06dd2052d1948b928361b&v=4",
    "localizacao": "Lisbon - portugal",
-   "seguidores": 2278,
+   "seguidores": 2281,
    "contribuicoes": 503,
    "cidade": "lisboa"
   },
@@ -5344,8 +5326,8 @@
    "nome": "Roberto Cortez",
    "avatar": "https://avatars.githubusercontent.com/u/5796305?s=96&u=5cc3e8b723bc4ca332e45cf344d1898da0ad956f&v=4",
    "localizacao": "Coimbra, Portugal",
-   "seguidores": 367,
-   "contribuicoes": 1310,
+   "seguidores": 366,
+   "contribuicoes": 1346,
    "cidade": "coimbra"
   },
   {
@@ -5353,8 +5335,8 @@
    "nome": "Rafael Diniz",
    "avatar": "https://avatars.githubusercontent.com/u/69954?s=96&u=1fdd6d1057c48126fd55a0213e6bc2651fcf1cf3&v=4",
    "localizacao": "Lisboa",
-   "seguidores": 88,
-   "contribuicoes": 2935,
+   "seguidores": 86,
+   "contribuicoes": 3093,
    "cidade": "lisboa"
   },
   {
@@ -5371,8 +5353,8 @@
    "nome": "Rafael Almeida",
    "avatar": "https://avatars.githubusercontent.com/u/7630784?s=96&u=ebe3ef967910dc61efcef2b433c89210739d29ea&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 118,
-   "contribuicoes": 26,
+   "seguidores": 117,
+   "contribuicoes": 24,
    "cidade": "porto"
   },
   {
@@ -5389,7 +5371,7 @@
    "nome": "Rafael Galleani",
    "avatar": "https://avatars.githubusercontent.com/u/13635704?s=96&u=329e80fdeaa4b9288415cc2ec075fad463ddbea9&v=4",
    "localizacao": "Portugal",
-   "seguidores": 810,
+   "seguidores": 811,
    "contribuicoes": 12,
    "cidade": "outra"
   },
@@ -5399,7 +5381,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/29443508?s=96&u=533c727284e50098ad297411b514f3586443601b&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 30,
-   "contribuicoes": 19,
+   "contribuicoes": 15,
    "cidade": "coimbra"
   },
   {
@@ -5412,21 +5394,12 @@
    "cidade": "braga"
   },
   {
-   "login": "Ramyad20",
-   "nome": "Ramyad Raadi",
-   "avatar": "https://avatars.githubusercontent.com/u/56471076?s=96&u=54235b43827f7a2ed5c40473576c085916b41f63&v=4",
-   "localizacao": "Coimbra",
-   "seguidores": 10,
-   "contribuicoes": 116,
-   "cidade": "coimbra"
-  },
-  {
    "login": "rapzo",
    "nome": "Rui Lima",
    "avatar": "https://avatars.githubusercontent.com/u/147788?s=96&v=4",
    "localizacao": "Braga, Portugal",
-   "seguidores": 73,
-   "contribuicoes": 7,
+   "seguidores": 72,
+   "contribuicoes": 6,
    "cidade": "braga"
   },
   {
@@ -5434,7 +5407,7 @@
    "nome": "Raquel Michelon",
    "avatar": "https://avatars.githubusercontent.com/u/69147526?s=96&u=0c9a573c7541a5cf87d88137bfdde1f143d7e7fa&v=4",
    "localizacao": "Coimbra, Portugal",
-   "seguidores": 40,
+   "seguidores": 39,
    "contribuicoes": 0,
    "cidade": "coimbra"
   },
@@ -5444,7 +5417,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/121637489?s=96&u=29985bd560dbe6eebe931b5739a585ede1a761c7&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 3,
-   "contribuicoes": 153,
+   "contribuicoes": 152,
    "cidade": "coimbra"
   },
   {
@@ -5453,7 +5426,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/95978402?s=96&u=f23cfadf2a0de6998fe94dcb686cc466bcf7abc3&v=4",
    "localizacao": "Portugal, Braga",
    "seguidores": 13,
-   "contribuicoes": 292,
+   "contribuicoes": 318,
    "cidade": "braga"
   },
   {
@@ -5461,8 +5434,8 @@
    "nome": "Rui Carmo",
    "avatar": "https://avatars.githubusercontent.com/u/392683?s=96&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 719,
-   "contribuicoes": 26660,
+   "seguidores": 721,
+   "contribuicoes": 29582,
    "cidade": "lisboa"
   },
   {
@@ -5470,8 +5443,8 @@
    "nome": "Renato Duarte",
    "avatar": "https://avatars.githubusercontent.com/u/6058141?s=96&u=7dd3c6849a5a2066593816e705e024ab00b81fd6&v=4",
    "localizacao": "Coimbra, Portugal",
-   "seguidores": 34,
-   "contribuicoes": 272,
+   "seguidores": 33,
+   "contribuicoes": 274,
    "cidade": "coimbra"
   },
   {
@@ -5497,7 +5470,7 @@
    "nome": "Matheus dos Reis de Jesus",
    "avatar": "https://avatars.githubusercontent.com/u/23380987?s=96&u=917129faa29a347669ac22dfbfcb3b55291a9321&v=4",
    "localizacao": "🇵🇹 Portugal",
-   "seguidores": 510,
+   "seguidores": 508,
    "contribuicoes": 10,
    "cidade": "outra"
   },
@@ -5507,7 +5480,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/11340267?s=96&u=0167761fb419d3e147ae88e464b7f60c61c67e2d&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 45,
-   "contribuicoes": 395,
+   "contribuicoes": 399,
    "cidade": "braga"
   },
   {
@@ -5515,8 +5488,8 @@
    "nome": "Renan",
    "avatar": "https://avatars.githubusercontent.com/u/6718144?s=96&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 917,
-   "contribuicoes": 50,
+   "seguidores": 916,
+   "contribuicoes": 66,
    "cidade": "porto"
   },
   {
@@ -5524,7 +5497,7 @@
    "nome": "Renato de Leão",
    "avatar": "https://avatars.githubusercontent.com/u/5116633?s=96&u=931885f175f23b64f228c4e04207d60e9ee38839&v=4",
    "localizacao": "Coimbra, Portugal",
-   "seguidores": 32,
+   "seguidores": 31,
    "contribuicoes": 25,
    "cidade": "coimbra"
   },
@@ -5542,8 +5515,8 @@
    "nome": "Rodrigo Costa",
    "avatar": "https://avatars.githubusercontent.com/u/57047212?s=96&u=68a64ac6caecf6c3e793745ad908a291118a634e&v=4",
    "localizacao": "Barcelos - Braga ",
-   "seguidores": 94,
-   "contribuicoes": 176,
+   "seguidores": 93,
+   "contribuicoes": 179,
    "cidade": "braga"
   },
   {
@@ -5561,7 +5534,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/96476?s=96&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 92,
-   "contribuicoes": 487,
+   "contribuicoes": 489,
    "cidade": "porto"
   },
   {
@@ -5570,7 +5543,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/43356?s=96&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 310,
-   "contribuicoes": 4524,
+   "contribuicoes": 4559,
    "cidade": "lisboa"
   },
   {
@@ -5578,8 +5551,8 @@
    "nome": "Diogo Ribeiro",
    "avatar": "https://avatars.githubusercontent.com/u/32687881?s=96&u=63e6dbc59e6ceb71d3e31dc2fedebb00960134ae&v=4",
    "localizacao": "Braga, Portugal",
-   "seguidores": 44,
-   "contribuicoes": 373,
+   "seguidores": 45,
+   "contribuicoes": 379,
    "cidade": "braga"
   },
   {
@@ -5588,7 +5561,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/182244040?s=96&u=3a30e6a3953b243e5679a193ed6125255711b38b&v=4",
    "localizacao": "Lisboa",
    "seguidores": 54,
-   "contribuicoes": 1395,
+   "contribuicoes": 1432,
    "cidade": "lisboa"
   },
   {
@@ -5597,7 +5570,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/4249828?s=96&u=a87e87a8afc689458846a47815a64110e6bdef61&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 12,
-   "contribuicoes": 128,
+   "contribuicoes": 131,
    "cidade": "coimbra"
   },
   {
@@ -5606,7 +5579,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1737575?s=96&u=7b188041d60a555d9e815ad3d74f08e32280e4c5&v=4",
    "localizacao": "Lisbon Portugal",
    "seguidores": 33,
-   "contribuicoes": 8345,
+   "contribuicoes": 8556,
    "cidade": "lisboa"
   },
   {
@@ -5623,8 +5596,8 @@
    "nome": "Henrique Faria",
    "avatar": "https://avatars.githubusercontent.com/u/46444941?s=96&u=e3911b0e1ecefcb056200b0fe957e2214e51dcd9&v=4",
    "localizacao": "Porto",
-   "seguidores": 75,
-   "contribuicoes": 587,
+   "seguidores": 73,
+   "contribuicoes": 626,
    "cidade": "porto"
   },
   {
@@ -5633,7 +5606,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/7038354?s=96&u=a0dace5bcc35c6c8b17a51a95f4fa36797126304&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 3,
-   "contribuicoes": 222,
+   "contribuicoes": 229,
    "cidade": "coimbra"
   },
   {
@@ -5642,7 +5615,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/44589228?s=96&u=d1dc5795b70f3ae392e26f0d7715353cd806c365&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 286,
-   "contribuicoes": 9,
+   "contribuicoes": 7,
    "cidade": "braga"
   },
   {
@@ -5664,6 +5637,15 @@
    "cidade": "braga"
   },
   {
+   "login": "RitaPeixoto",
+   "nome": "Rita Peixoto",
+   "avatar": "https://avatars.githubusercontent.com/u/49045951?s=96&u=78d19702a48f053791e1930813dd3311f79c1513&v=4",
+   "localizacao": "Porto, Portugal",
+   "seguidores": 43,
+   "contribuicoes": 383,
+   "cidade": "porto"
+  },
+  {
    "login": "rizo",
    "nome": "Rizo",
    "avatar": "https://avatars.githubusercontent.com/u/308413?s=96&u=8458ff79b4960e150747402567626778707bb360&v=4",
@@ -5673,12 +5655,21 @@
    "cidade": "porto"
   },
   {
+   "login": "rjblopes",
+   "nome": "Ricardo Lopes",
+   "avatar": "https://avatars.githubusercontent.com/u/21315237?s=96&u=cfe412e25f85482a6ef5c2d7a78a913511bd7590&v=4",
+   "localizacao": "Braga, Portugal",
+   "seguidores": 7,
+   "contribuicoes": 262,
+   "cidade": "braga"
+  },
+  {
    "login": "rjperes",
    "nome": "Ricardo Peres",
    "avatar": "https://avatars.githubusercontent.com/u/159433?s=96&u=1a6332ca98f24f5a2ba9ff8921592f907367518a&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 145,
-   "contribuicoes": 95,
+   "contribuicoes": 96,
    "cidade": "coimbra"
   },
   {
@@ -5686,8 +5677,8 @@
    "nome": "Ricardo Vitorino",
    "avatar": "https://avatars.githubusercontent.com/u/2514072?s=96&u=f6e98092e1e0ee42b1fe274a6c9c4f505b9ddffa&v=4",
    "localizacao": "Coimbra, Portugal",
-   "seguidores": 65,
-   "contribuicoes": 38,
+   "seguidores": 64,
+   "contribuicoes": 30,
    "cidade": "coimbra"
   },
   {
@@ -5704,8 +5695,8 @@
    "nome": "Bruno Rocha",
    "avatar": "https://avatars.githubusercontent.com/u/458654?s=96&u=efa3b748f27fa3f3ac6bc6b0d16cc9221b44670b&v=4",
    "localizacao": "Viana do Castelo, Portugal",
-   "seguidores": 4709,
-   "contribuicoes": 699,
+   "seguidores": 4710,
+   "contribuicoes": 692,
    "cidade": "outra"
   },
   {
@@ -5714,7 +5705,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/23458442?s=96&u=04fa5966782b411ec9a69d415001d13f90766e27&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 115,
-   "contribuicoes": 2473,
+   "contribuicoes": 2739,
    "cidade": "lisboa"
   },
   {
@@ -5723,7 +5714,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/77681625?s=96&u=e69e77c91bbc0f86cae024dc6c080ba4700b68ca&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 41,
-   "contribuicoes": 9678,
+   "contribuicoes": 10275,
    "cidade": "porto"
   },
   {
@@ -5732,7 +5723,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/145488582?s=96&u=4335daef20935bb974dc27f7a859adfa56805502&v=4",
    "localizacao": "Braga",
    "seguidores": 9,
-   "contribuicoes": 826,
+   "contribuicoes": 810,
    "cidade": "braga"
   },
   {
@@ -5749,8 +5740,8 @@
    "nome": "Rodrigo Inácio",
    "avatar": "https://avatars.githubusercontent.com/u/16602151?s=96&u=d46601d07b1e8a891ac36e64567e074276cbd53e&v=4",
    "localizacao": "Braga, Portugal",
-   "seguidores": 7,
-   "contribuicoes": 514,
+   "seguidores": 8,
+   "contribuicoes": 546,
    "cidade": "braga"
   },
   {
@@ -5758,8 +5749,8 @@
    "nome": "Rogério Vicente",
    "avatar": "https://avatars.githubusercontent.com/u/38240?s=96&u=16ed753c5edc3ce274d2b586a49114960c3f5966&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 302,
-   "contribuicoes": 292,
+   "seguidores": 303,
+   "contribuicoes": 296,
    "cidade": "lisboa"
   },
   {
@@ -5767,8 +5758,8 @@
    "nome": "roll",
    "avatar": "https://avatars.githubusercontent.com/u/557395?s=96&u=94c29469f25519de133823c440665f91902d7b53&v=4",
    "localizacao": "Loulé, Faro, Portugal",
-   "seguidores": 185,
-   "contribuicoes": 2104,
+   "seguidores": 183,
+   "contribuicoes": 2108,
    "cidade": "outra"
   },
   {
@@ -5777,7 +5768,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/22591718?s=96&u=d57777f5648ad2019454d34be7a6089e3d67dd9d&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 24,
-   "contribuicoes": 1899,
+   "contribuicoes": 1915,
    "cidade": "coimbra"
   },
   {
@@ -5795,7 +5786,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/147398154?s=96&u=265793507849773afa15d7056552cd3aec53e4a5&v=4",
    "localizacao": "Braga",
    "seguidores": 6,
-   "contribuicoes": 266,
+   "contribuicoes": 254,
    "cidade": "braga"
   },
   {
@@ -5803,17 +5794,26 @@
    "nome": "Rui Quintino",
    "avatar": "https://avatars.githubusercontent.com/u/10835742?s=96&u=1dfe4f2dbce09e5c2452c830a70e1b0562b95e81&v=4",
    "localizacao": "Porto",
-   "seguidores": 44,
-   "contribuicoes": 804,
+   "seguidores": 46,
+   "contribuicoes": 808,
    "cidade": "porto"
+  },
+  {
+   "login": "RRua",
+   "nome": "Rui Rua",
+   "avatar": "https://avatars.githubusercontent.com/u/11341624?s=96&u=036af660757f63237f8a861eb00d52f1fdde124c&v=4",
+   "localizacao": "Braga, Portugal / Abu Dhabi, UAE",
+   "seguidores": 19,
+   "contribuicoes": 216,
+   "cidade": "braga"
   },
   {
    "login": "rtfpessoa",
    "nome": "Rodrigo Fernandes",
    "avatar": "https://avatars.githubusercontent.com/u/902384?s=96&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 228,
-   "contribuicoes": 585,
+   "seguidores": 227,
+   "contribuicoes": 649,
    "cidade": "lisboa"
   },
   {
@@ -5821,8 +5821,8 @@
    "nome": "Ruben",
    "avatar": "https://avatars.githubusercontent.com/u/8454267?s=96&u=41a1b550182d5e3d82ea1e62550bb063579e81d6&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 1286,
-   "contribuicoes": 7842,
+   "seguidores": 1287,
+   "contribuicoes": 7999,
    "cidade": "lisboa"
   },
   {
@@ -5831,7 +5831,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/8901722?s=96&u=2269fb564f1ff6ba22a4ec40a2220aa66642fe71&v=4",
    "localizacao": "Lisbon",
    "seguidores": 59,
-   "contribuicoes": 2879,
+   "contribuicoes": 2854,
    "cidade": "lisboa"
   },
   {
@@ -5839,7 +5839,7 @@
    "nome": "Ruben Teixeira",
    "avatar": "https://avatars.githubusercontent.com/u/102286541?s=96&u=6569b8f093bb49365016aa0bc92b3111e2d9f01d&v=4",
    "localizacao": "Barreiro, Portugal",
-   "seguidores": 703,
+   "seguidores": 702,
    "contribuicoes": 0,
    "cidade": "outra"
   },
@@ -5848,7 +5848,7 @@
    "nome": "Rui Freitas",
    "avatar": "https://avatars.githubusercontent.com/u/46780?s=96&u=b9596bb18c98b53ecd2e62900f5342c4023e310c&v=4",
    "localizacao": "Braga",
-   "seguidores": 48,
+   "seguidores": 47,
    "contribuicoes": 6,
    "cidade": "braga"
   },
@@ -5857,8 +5857,8 @@
    "nome": "Rui Lopes",
    "avatar": "https://avatars.githubusercontent.com/u/76881129?s=96&u=5a621303b9ddaeffef1c21269870abe14831a748&v=4",
    "localizacao": "Braga, Portugal",
-   "seguidores": 158,
-   "contribuicoes": 206,
+   "seguidores": 159,
+   "contribuicoes": 211,
    "cidade": "braga"
   },
   {
@@ -5867,7 +5867,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/11280323?s=96&u=2ba95bbc7ffbe52d0df9dfc039e357ef13bcd738&v=4",
    "localizacao": "Braga",
    "seguidores": 120,
-   "contribuicoes": 24,
+   "contribuicoes": 28,
    "cidade": "braga"
   },
   {
@@ -5884,8 +5884,8 @@
    "nome": "Rui Romano",
    "avatar": "https://avatars.githubusercontent.com/u/10808715?s=96&u=b3a7da862a9410c2d3a816e6ec89bfd83a08f3a2&v=4",
    "localizacao": "Portugal",
-   "seguidores": 531,
-   "contribuicoes": 485,
+   "seguidores": 533,
+   "contribuicoes": 481,
    "cidade": "outra"
   },
   {
@@ -5893,8 +5893,8 @@
    "nome": "Rui Santos",
    "avatar": "https://avatars.githubusercontent.com/u/6280520?s=96&u=bfba7e79a90675c93d82ebb5fb8fbb501500fa4c&v=4",
    "localizacao": "Portugal",
-   "seguidores": 992,
-   "contribuicoes": 108,
+   "seguidores": 993,
+   "contribuicoes": 110,
    "cidade": "outra"
   },
   {
@@ -5903,7 +5903,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/300048?s=96&v=4",
    "localizacao": "Portugal, Lisboa",
    "seguidores": 156,
-   "contribuicoes": 4242,
+   "contribuicoes": 4405,
    "cidade": "lisboa"
   },
   {
@@ -5916,12 +5916,21 @@
    "cidade": "coimbra"
   },
   {
+   "login": "samueltorres",
+   "nome": "Samuel Torres",
+   "avatar": "https://avatars.githubusercontent.com/u/2923779?s=96&u=db39ab9009e2cb17e2db8310231a2906c0dd7009&v=4",
+   "localizacao": "Porto, Portugal",
+   "seguidores": 71,
+   "contribuicoes": 911,
+   "cidade": "porto"
+  },
+  {
    "login": "samyuh",
    "nome": "Samuel",
    "avatar": "https://avatars.githubusercontent.com/u/45127751?s=96&u=f25f72d6aea532da51b745b5684e7fc1c5099224&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 126,
-   "contribuicoes": 19,
+   "contribuicoes": 20,
    "cidade": "porto"
   },
   {
@@ -5929,8 +5938,8 @@
    "nome": "Sandrina Pereira",
    "avatar": "https://avatars.githubusercontent.com/u/14869087?s=96&u=2d3e668cc0546487e96d8df2242526886184f5c3&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 269,
-   "contribuicoes": 33,
+   "seguidores": 268,
+   "contribuicoes": 32,
    "cidade": "porto"
   },
   {
@@ -5965,8 +5974,8 @@
    "nome": "Sara Freitas",
    "avatar": "https://avatars.githubusercontent.com/u/105666041?s=96&u=63e4deec96e0aa9e8bd87167f6dd5bf17993993d&v=4",
    "localizacao": "Porto",
-   "seguidores": 454,
-   "contribuicoes": 703,
+   "seguidores": 485,
+   "contribuicoes": 702,
    "cidade": "porto"
   },
   {
@@ -5975,7 +5984,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1017236?s=96&u=f8a51fb4ac5a5e807bf9a17a2375aad87efa979b&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 508,
-   "contribuicoes": 70,
+   "contribuicoes": 144,
    "cidade": "porto"
   },
   {
@@ -5992,9 +6001,18 @@
    "nome": "Sérgio Santos",
    "avatar": "https://avatars.githubusercontent.com/u/106415?s=96&u=521527920dfe2edbd6d9a8e44ef07c7692e976d4&v=4",
    "localizacao": "Coimbra, Portugal",
-   "seguidores": 115,
+   "seguidores": 114,
    "contribuicoes": 942,
    "cidade": "coimbra"
+  },
+  {
+   "login": "searadacunha",
+   "nome": "benjamindacunha",
+   "avatar": "https://avatars.githubusercontent.com/u/224324153?s=96&u=2cd9f7151492375bd53a757fdaa7e0f02741360e&v=4",
+   "localizacao": "Miami Beach / Cascais, Portugal",
+   "seguidores": 527,
+   "contribuicoes": 1636,
+   "cidade": "outra"
   },
   {
    "login": "segurancadpm",
@@ -6011,7 +6029,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/539588?s=96&u=d141fc1273702bbba95e59672cf26bb9e8f6ff71&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 159,
-   "contribuicoes": 3244,
+   "contribuicoes": 3369,
    "cidade": "lisboa"
   },
   {
@@ -6020,7 +6038,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/651601?s=96&v=4",
    "localizacao": "Lisbon",
    "seguidores": 59,
-   "contribuicoes": 3271,
+   "contribuicoes": 3305,
    "cidade": "lisboa"
   },
   {
@@ -6028,7 +6046,7 @@
    "nome": "Sara Golemon",
    "avatar": "https://avatars.githubusercontent.com/u/812538?s=96&u=f0d0781b9e5d1913369ac17b4f2de0c092b1dcff&v=4",
    "localizacao": "Lisboa, Portugal",
-   "seguidores": 1458,
+   "seguidores": 1461,
    "contribuicoes": 19,
    "cidade": "lisboa"
   },
@@ -6038,7 +6056,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/409615?s=96&u=43ec7b81e2811926be767923742dd628946613fc&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 273,
-   "contribuicoes": 145,
+   "contribuicoes": 152,
    "cidade": "lisboa"
   },
   {
@@ -6047,7 +6065,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/309108?s=96&u=f5f9a151f4cfd6031930eedef4a80a4bbd647cf0&v=4",
    "localizacao": "Lisbon",
    "seguidores": 501,
-   "contribuicoes": 1873,
+   "contribuicoes": 1888,
    "cidade": "lisboa"
   },
   {
@@ -6055,7 +6073,7 @@
    "nome": "Tiago",
    "avatar": "https://avatars.githubusercontent.com/u/20475266?s=96&u=28768f353e0b1d21237e3d280d5802fdd6995e52&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 1215,
+   "seguidores": 1216,
    "contribuicoes": 59,
    "cidade": "lisboa"
   },
@@ -6065,7 +6083,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/117586175?s=96&u=5642d75a492218007b5fbe0938ffb3a85681ed7a&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 53,
-   "contribuicoes": 1089,
+   "contribuicoes": 1069,
    "cidade": "porto"
   },
   {
@@ -6078,20 +6096,11 @@
    "cidade": "braga"
   },
   {
-   "login": "simaosica",
-   "nome": "Simão Costa",
-   "avatar": "https://avatars.githubusercontent.com/u/73351841?s=96&u=022d338337fb16ac29c9e87869b41d7cd467b5d3&v=4",
-   "localizacao": "Braga, Portugal",
-   "seguidores": 18,
-   "contribuicoes": 188,
-   "cidade": "braga"
-  },
-  {
    "login": "SimCoderYoutube",
    "nome": "SimCoder",
    "avatar": "https://avatars.githubusercontent.com/u/30011307?s=96&u=72cc8b1c50acd84ad2105642162665fd6ebe2553&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 1834,
+   "seguidores": 1836,
    "contribuicoes": 0,
    "cidade": "porto"
   },
@@ -6100,7 +6109,7 @@
    "nome": "Stephane Maarek",
    "avatar": "https://avatars.githubusercontent.com/u/20851561?s=96&u=2c5ae84e95c34769586df4850e0868cf717e42ef&v=4",
    "localizacao": "Lisbon + moving around the world",
-   "seguidores": 10898,
+   "seguidores": 10910,
    "contribuicoes": 1,
    "cidade": "lisboa"
   },
@@ -6109,8 +6118,8 @@
    "nome": "Hugo Marta",
    "avatar": "https://avatars.githubusercontent.com/u/150078628?s=96&u=2a1fc34a9602bf0ec091d455290901a048fe4f57&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 71,
-   "contribuicoes": 338,
+   "seguidores": 72,
+   "contribuicoes": 314,
    "cidade": "porto"
   },
   {
@@ -6118,7 +6127,7 @@
    "nome": "Diogo Pascoal",
    "avatar": "https://avatars.githubusercontent.com/u/28486181?s=96&u=a5f8d864f2c47869a80a9c5aeace0c969e589651&v=4",
    "localizacao": "Coimbra, Portugal",
-   "seguidores": 44,
+   "seguidores": 42,
    "contribuicoes": 25,
    "cidade": "coimbra"
   },
@@ -6127,18 +6136,9 @@
    "nome": "José Costa",
    "avatar": "https://avatars.githubusercontent.com/u/59342780?s=96&u=1b0bb233efd20b93a6d754e699ff70f0b0b39f61&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 96,
-   "contribuicoes": 635,
+   "seguidores": 97,
+   "contribuicoes": 627,
    "cidade": "porto"
-  },
-  {
-   "login": "sjooaaoo",
-   "nome": "João Santos",
-   "avatar": "https://avatars.githubusercontent.com/u/124452172?s=96&v=4",
-   "localizacao": "Coimbra",
-   "seguidores": 6,
-   "contribuicoes": 136,
-   "cidade": "coimbra"
   },
   {
    "login": "sneves-git",
@@ -6154,8 +6154,8 @@
    "nome": "snipe",
    "avatar": "https://avatars.githubusercontent.com/u/197404?s=96&u=3a3faa7eb52d0ccb5d757cab2633677328bbffb2&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 2010,
-   "contribuicoes": 5417,
+   "seguidores": 2009,
+   "contribuicoes": 5700,
    "cidade": "lisboa"
   },
   {
@@ -6172,7 +6172,7 @@
    "nome": "Jhonata Gonçalves",
    "avatar": "https://avatars.githubusercontent.com/u/75684404?s=96&u=9c6d0b0136b628c05734475bfc9b762d82479337&v=4",
    "localizacao": "Porto",
-   "seguidores": 152,
+   "seguidores": 153,
    "contribuicoes": 119,
    "cidade": "porto"
   },
@@ -6200,7 +6200,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/815871?s=96&u=db810b9562ec93279711ff419458d93201a5d6de&v=4",
    "localizacao": "Braga - Portugal",
    "seguidores": 60,
-   "contribuicoes": 3679,
+   "contribuicoes": 3775,
    "cidade": "braga"
   },
   {
@@ -6208,7 +6208,7 @@
    "nome": "David Steckler",
    "avatar": "https://avatars.githubusercontent.com/u/28759965?s=96&u=dfcf7edbe3c760714af7047707995046edcaf1f6&v=4",
    "localizacao": "Barcelos, Braga ",
-   "seguidores": 123,
+   "seguidores": 118,
    "contribuicoes": 105,
    "cidade": "braga"
   },
@@ -6217,8 +6217,8 @@
    "nome": "Steven Roose",
    "avatar": "https://avatars.githubusercontent.com/u/853468?s=96&u=a3dd33c33d876e5054cf3d6794b3d8c6584c9bc0&v=4",
    "localizacao": "Portugal",
-   "seguidores": 497,
-   "contribuicoes": 893,
+   "seguidores": 496,
+   "contribuicoes": 879,
    "cidade": "outra"
   },
   {
@@ -6227,7 +6227,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/25110651?s=96&u=b9f16a28b7a14443b11bcbc6bf23121486832be2&v=4",
    "localizacao": "Coimbra - Portugal",
    "seguidores": 19,
-   "contribuicoes": 197,
+   "contribuicoes": 201,
    "cidade": "coimbra"
   },
   {
@@ -6235,8 +6235,8 @@
    "nome": null,
    "avatar": "https://avatars.githubusercontent.com/u/47645560?s=96&u=168295bc8a0323134b057599668c550980a16c1b&v=4",
    "localizacao": "Lisboa, from Italy",
-   "seguidores": 453,
-   "contribuicoes": 50,
+   "seguidores": 454,
+   "contribuicoes": 49,
    "cidade": "lisboa"
   },
   {
@@ -6244,8 +6244,8 @@
    "nome": "Andrii Trybynenko",
    "avatar": "https://avatars.githubusercontent.com/u/956869?s=96&u=f0a167e3d30ef63104e6a16d5064cc08112a7bed&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 184,
-   "contribuicoes": 68,
+   "seguidores": 182,
+   "contribuicoes": 73,
    "cidade": "lisboa"
   },
   {
@@ -6253,8 +6253,8 @@
    "nome": "Yuri Tkachenko",
    "avatar": "https://avatars.githubusercontent.com/u/265510?s=96&u=b59411861e210f3d93c7ea8b22dedff42c94def3&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 94,
-   "contribuicoes": 2581,
+   "seguidores": 95,
+   "contribuicoes": 2566,
    "cidade": "porto"
   },
   {
@@ -6263,7 +6263,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/2601988?s=96&u=715fadf9ddcbe4403a785192fca8b9bd147cbda3&v=4",
    "localizacao": "Portugal",
    "seguidores": 693,
-   "contribuicoes": 40,
+   "contribuicoes": 39,
    "cidade": "outra"
   },
   {
@@ -6272,7 +6272,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/148392047?s=96&u=b83518cacee8a697295dcb622fe14e343f52594d&v=4",
    "localizacao": "Braga",
    "seguidores": 17,
-   "contribuicoes": 217,
+   "contribuicoes": 230,
    "cidade": "braga"
   },
   {
@@ -6281,7 +6281,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/779949?s=96&u=0532a27c993a949645a2cdf345737a53e27a1ad0&v=4",
    "localizacao": "Lisbon, Portugal",
    "seguidores": 80,
-   "contribuicoes": 1092,
+   "contribuicoes": 1093,
    "cidade": "lisboa"
   },
   {
@@ -6298,8 +6298,8 @@
    "nome": "RFlx",
    "avatar": "https://avatars.githubusercontent.com/u/39107166?s=96&u=d7a7e9cadb9e2426317b9ab5056f7abba5481465&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 42,
-   "contribuicoes": 1407,
+   "seguidores": 43,
+   "contribuicoes": 1408,
    "cidade": "lisboa"
   },
   {
@@ -6308,7 +6308,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/22403766?s=96&u=d72822b5c4d208509445eeeac39307b2983c93aa&v=4",
    "localizacao": "Cascais, Portugal",
    "seguidores": 77,
-   "contribuicoes": 3774,
+   "contribuicoes": 3779,
    "cidade": "outra"
   },
   {
@@ -6325,7 +6325,7 @@
    "nome": "Teshome Deressa",
    "avatar": "https://avatars.githubusercontent.com/u/172534297?s=96&u=d27b14f5009e8d56b1d87ea837ee12e09107ce9a&v=4",
    "localizacao": "Coimbra, Portugal",
-   "seguidores": 7,
+   "seguidores": 5,
    "contribuicoes": 305,
    "cidade": "coimbra"
   },
@@ -6335,7 +6335,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/29524323?s=96&u=443d85b880ed0c508522df44306fdb2615a16eae&v=4",
    "localizacao": "Porto",
    "seguidores": 44,
-   "contribuicoes": 327,
+   "contribuicoes": 298,
    "cidade": "porto"
   },
   {
@@ -6343,8 +6343,8 @@
    "nome": "Thomas G. Lopes",
    "avatar": "https://avatars.githubusercontent.com/u/26071571?s=96&u=6052de3c39089bfbf6f90dd007b64a6b5ce536ed&v=4",
    "localizacao": "Portugal",
-   "seguidores": 532,
-   "contribuicoes": 125,
+   "seguidores": 530,
+   "contribuicoes": 108,
    "cidade": "outra"
   },
   {
@@ -6352,8 +6352,8 @@
    "nome": "Thomas Marchand",
    "avatar": "https://avatars.githubusercontent.com/u/41830259?s=96&u=f56e5ff505f810fbb9e818cc43527579be7ed616&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 633,
-   "contribuicoes": 26641,
+   "seguidores": 648,
+   "contribuicoes": 27647,
    "cidade": "lisboa"
   },
   {
@@ -6370,8 +6370,8 @@
    "nome": "Tha.Les",
    "avatar": "https://avatars.githubusercontent.com/u/31625914?s=96&u=8766ec885a4108f68e9b53bcf7e0c8bfc67e59f7&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 47,
-   "contribuicoes": 1427,
+   "seguidores": 48,
+   "contribuicoes": 1503,
    "cidade": "lisboa"
   },
   {
@@ -6379,7 +6379,7 @@
    "nome": "Etiandro André",
    "avatar": "https://avatars.githubusercontent.com/u/34523577?s=96&u=427121d58636cbbe8c3ff8e9f10cead415288b5e&v=4",
    "localizacao": "Coimbra",
-   "seguidores": 11,
+   "seguidores": 10,
    "contribuicoes": 313,
    "cidade": "coimbra"
   },
@@ -6389,7 +6389,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/53405284?s=96&u=097f86f12a3ac9aa2ecdce2dfa03c9c3dfc8ff8b&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 132,
-   "contribuicoes": 58,
+   "contribuicoes": 54,
    "cidade": "porto"
   },
   {
@@ -6398,7 +6398,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/102710499?s=96&u=f19cf811812beb08241231da159741d17bc16e14&v=4",
    "localizacao": "Porto",
    "seguidores": 63,
-   "contribuicoes": 568,
+   "contribuicoes": 556,
    "cidade": "porto"
   },
   {
@@ -6415,8 +6415,8 @@
    "nome": "Marcelo Pires",
    "avatar": "https://avatars.githubusercontent.com/u/916501?s=96&u=1d12d3c0218d9d5950246d142dfd33c3e09e3f9a&v=4",
    "localizacao": "Lisbon, PT",
-   "seguidores": 79,
-   "contribuicoes": 20485,
+   "seguidores": 77,
+   "contribuicoes": 21615,
    "cidade": "lisboa"
   },
   {
@@ -6425,7 +6425,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/26878038?s=96&u=3a6c8f7dd5bd36d1e20301a97dbdc63418dd0ac4&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 80,
-   "contribuicoes": 758,
+   "contribuicoes": 771,
    "cidade": "porto"
   },
   {
@@ -6433,7 +6433,7 @@
    "nome": "Thiago H S Ramos",
    "avatar": "https://avatars.githubusercontent.com/u/5400187?s=96&u=b2c229dd1eb063b57e6e419d1edfd0c2aafc2d01&v=4",
    "localizacao": "Coimbra",
-   "seguidores": 62,
+   "seguidores": 63,
    "contribuicoes": 223,
    "cidade": "coimbra"
   },
@@ -6443,7 +6443,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/36158766?s=96&u=a978a67c9591833f1c5b87e77ba879ef6a91e352&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 47,
-   "contribuicoes": 895,
+   "contribuicoes": 891,
    "cidade": "braga"
   },
   {
@@ -6451,7 +6451,7 @@
    "nome": "Thiffany",
    "avatar": "https://avatars.githubusercontent.com/u/68111951?s=96&u=2e502784cbe3440250aec7ef3610b7f64a75b2a3&v=4",
    "localizacao": "Coimbra, Portugal",
-   "seguidores": 28,
+   "seguidores": 29,
    "contribuicoes": 107,
    "cidade": "coimbra"
   },
@@ -6461,7 +6461,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/104148995?s=96&u=121ee498ecc0ffc00c7baac7de5842255e13d146&v=4",
    "localizacao": "Sintra, Lisboa",
    "seguidores": 6,
-   "contribuicoes": 2749,
+   "contribuicoes": 2783,
    "cidade": "lisboa"
   },
   {
@@ -6470,7 +6470,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/114108170?s=96&u=71d144974a0b9ca466ae75a1f8e74febf4199c3f&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 10,
-   "contribuicoes": 866,
+   "contribuicoes": 876,
    "cidade": "coimbra"
   },
   {
@@ -6488,7 +6488,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1064832?s=96&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 49,
-   "contribuicoes": 7,
+   "contribuicoes": 9,
    "cidade": "coimbra"
   },
   {
@@ -6497,16 +6497,16 @@
    "avatar": "https://avatars.githubusercontent.com/u/1177726?s=96&v=4",
    "localizacao": "Porto, Portugal",
    "seguidores": 45,
-   "contribuicoes": 264,
+   "contribuicoes": 268,
    "cidade": "porto"
   },
   {
    "login": "TiagoPaiva4",
    "nome": "Tiago Paiva",
-   "avatar": "https://avatars.githubusercontent.com/u/89934376?s=96&v=4",
+   "avatar": "https://avatars.githubusercontent.com/u/89934376?s=96&u=25b16bd3c693077c8f2434975fa62389ef731c75&v=4",
    "localizacao": "Coimbra",
    "seguidores": 7,
-   "contribuicoes": 293,
+   "contribuicoes": 282,
    "cidade": "coimbra"
   },
   {
@@ -6523,8 +6523,8 @@
    "nome": "Tim Sutton",
    "avatar": "https://avatars.githubusercontent.com/u/178003?s=96&u=7de7d52900af83c43539409c46e147411d59042a&v=4",
    "localizacao": "Portugal",
-   "seguidores": 313,
-   "contribuicoes": 3905,
+   "seguidores": 312,
+   "contribuicoes": 3959,
    "cidade": "outra"
   },
   {
@@ -6532,8 +6532,8 @@
    "nome": "Tomás Sucena Lopes",
    "avatar": "https://avatars.githubusercontent.com/u/93825634?s=96&u=614ee7d186ae80304108881b15bda1a7343f9736&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 54,
-   "contribuicoes": 321,
+   "seguidores": 55,
+   "contribuicoes": 311,
    "cidade": "porto"
   },
   {
@@ -6541,7 +6541,7 @@
    "nome": "Tomás Correia Marques",
    "avatar": "https://avatars.githubusercontent.com/u/6323928?s=96&u=dbabb285674a852cc897c98a044557da7231563f&v=4",
    "localizacao": "Coimbra, PT",
-   "seguidores": 28,
+   "seguidores": 27,
    "contribuicoes": 11,
    "cidade": "coimbra"
   },
@@ -6550,8 +6550,8 @@
    "nome": "António Pedro Malheiro (TóPê)",
    "avatar": "https://avatars.githubusercontent.com/u/74301735?s=96&u=c79387bc040336e51dc54a2bef85d8ef5bee6dfd&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 86,
-   "contribuicoes": 1334,
+   "seguidores": 79,
+   "contribuicoes": 1335,
    "cidade": "lisboa"
   },
   {
@@ -6568,8 +6568,8 @@
    "nome": "João Matos",
    "avatar": "https://avatars.githubusercontent.com/u/602268?s=96&u=1e9f89aee265de05df6c55eede19c41576eacd69&v=4",
    "localizacao": "Portugal",
-   "seguidores": 127,
-   "contribuicoes": 14150,
+   "seguidores": 125,
+   "contribuicoes": 15124,
    "cidade": "outra"
   },
   {
@@ -6587,7 +6587,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/47666341?s=96&u=b3ca63df6bccbb8f59ef67b527d9d9ffd87faa9c&v=4",
    "localizacao": "Portugal, Porto",
    "seguidores": 84,
-   "contribuicoes": 1032,
+   "contribuicoes": 1083,
    "cidade": "porto"
   },
   {
@@ -6622,8 +6622,8 @@
    "nome": "Ulisses Ferreira",
    "avatar": "https://avatars.githubusercontent.com/u/15613644?s=96&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 45,
-   "contribuicoes": 1271,
+   "seguidores": 44,
+   "contribuicoes": 1300,
    "cidade": "lisboa"
   },
   {
@@ -6631,8 +6631,8 @@
    "nome": "Umberto Griffo",
    "avatar": "https://avatars.githubusercontent.com/u/1609440?s=96&u=6b9763fb33e4c345ba4c64e74dd430ddf62decd0&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 201,
-   "contribuicoes": 87,
+   "seguidores": 200,
+   "contribuicoes": 92,
    "cidade": "lisboa"
   },
   {
@@ -6641,7 +6641,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/126313096?s=96&u=c3a1f4dd287b9a42562cc84903d9c26aaeaf1d53&v=4",
    "localizacao": "Portugal, Braga",
    "seguidores": 10,
-   "contribuicoes": 579,
+   "contribuicoes": 625,
    "cidade": "braga"
   },
   {
@@ -6649,7 +6649,7 @@
    "nome": "Vania Silva",
    "avatar": "https://avatars.githubusercontent.com/u/18647019?s=96&u=2d2c410db414ea8fcb530aa453ca4865e8bfad55&v=4",
    "localizacao": "Esposende, Braga",
-   "seguidores": 57,
+   "seguidores": 56,
    "contribuicoes": 0,
    "cidade": "braga"
   },
@@ -6658,17 +6658,26 @@
    "nome": "Dmytro Onypko",
    "avatar": "https://avatars.githubusercontent.com/u/3934971?s=96&u=0db596fa08cd0bf6f952a37eb9745b46f1546d00&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 35,
-   "contribuicoes": 2964,
+   "seguidores": 37,
+   "contribuicoes": 2940,
    "cidade": "lisboa"
+  },
+  {
+   "login": "vasco-branco06",
+   "nome": "Vasco Branco",
+   "avatar": "https://avatars.githubusercontent.com/u/306218001?s=96&u=06312e9142dca29ddbbdd87bb77e2e597c3b722c&v=4",
+   "localizacao": "Porto, Portugal",
+   "seguidores": 44,
+   "contribuicoes": 371,
+   "cidade": "porto"
   },
   {
    "login": "vasturiano",
    "nome": "Vasco Asturiano",
    "avatar": "https://avatars.githubusercontent.com/u/6784226?s=96&u=36b61db7588e94f64ae8b11a7ba8091149b9eff0&v=4",
    "localizacao": "Lisbon, Portugal",
-   "seguidores": 2338,
-   "contribuicoes": 445,
+   "seguidores": 2341,
+   "contribuicoes": 497,
    "cidade": "lisboa"
   },
   {
@@ -6676,7 +6685,7 @@
    "nome": "Vasco Lavos",
    "avatar": "https://avatars.githubusercontent.com/u/1794735?s=96&u=455858fd4c7d7a470e2a871a2add479c7f0401c0&v=4",
    "localizacao": "Portugal",
-   "seguidores": 870,
+   "seguidores": 871,
    "contribuicoes": 46,
    "cidade": "outra"
   },
@@ -6686,7 +6695,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/184655474?s=96&u=d0726c2b2f79289bae617c17dc2048833b56c70a&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 2,
-   "contribuicoes": 139,
+   "contribuicoes": 136,
    "cidade": "coimbra"
   },
   {
@@ -6695,7 +6704,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/329694?s=96&u=c8f484de4d1864f495fdc9500a4a16412a38071c&v=4",
    "localizacao": "Portugal",
    "seguidores": 164,
-   "contribuicoes": 2445,
+   "contribuicoes": 2590,
    "cidade": "outra"
   },
   {
@@ -6703,8 +6712,8 @@
    "nome": "Vitor Lelis",
    "avatar": "https://avatars.githubusercontent.com/u/60986377?s=96&u=2ea52623f334683ba09924a2bc2b746965213cc6&v=4",
    "localizacao": "Braga, Portugal",
-   "seguidores": 67,
-   "contribuicoes": 136,
+   "seguidores": 68,
+   "contribuicoes": 131,
    "cidade": "braga"
   },
   {
@@ -6722,7 +6731,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/145031278?s=96&u=3f9fb9eea234fc1e1e7b50d2ff811cb6bb655d96&v=4",
    "localizacao": "Porto (Portugal)",
    "seguidores": 55,
-   "contribuicoes": 440,
+   "contribuicoes": 433,
    "cidade": "porto"
   },
   {
@@ -6731,7 +6740,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/39340243?s=96&u=6b5012e788cb6e7e3986857408bf4772c2210c5e&v=4",
    "localizacao": "Porto • Portugal",
    "seguidores": 118,
-   "contribuicoes": 269,
+   "contribuicoes": 267,
    "cidade": "porto"
   },
   {
@@ -6739,7 +6748,7 @@
    "nome": "Humberto Gomes",
    "avatar": "https://avatars.githubusercontent.com/u/50591320?s=96&u=076d061c168f921de89ee488c4ba7592037614d7&v=4",
    "localizacao": "Braga, Portugal",
-   "seguidores": 121,
+   "seguidores": 122,
    "contribuicoes": 428,
    "cidade": "braga"
   },
@@ -6749,7 +6758,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/478237?s=96&u=81dc1cac8ca49186ccf50e8e8058b18d751227f8&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 483,
-   "contribuicoes": 447,
+   "contribuicoes": 439,
    "cidade": "braga"
   },
   {
@@ -6757,7 +6766,7 @@
    "nome": "Walter Cruz",
    "avatar": "https://avatars.githubusercontent.com/u/98412662?s=96&u=f4af0c4459f0fc48096a1573a84294f2c7d1141b&v=4",
    "localizacao": "Porto, Portugal",
-   "seguidores": 267,
+   "seguidores": 268,
    "contribuicoes": 0,
    "cidade": "porto"
   },
@@ -6766,7 +6775,7 @@
    "nome": "Wanderson Dutra",
    "avatar": "https://avatars.githubusercontent.com/u/74315664?s=96&u=414ea40496f3c60bf0b2a41623fe366fc7d8c8cd&v=4",
    "localizacao": "Lisboa",
-   "seguidores": 694,
+   "seguidores": 695,
    "contribuicoes": 0,
    "cidade": "lisboa"
   },
@@ -6776,7 +6785,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1130872?s=96&u=3677015f1077854e278ff32284b96735ae64e692&v=4",
    "localizacao": "Azores, Portugal",
    "seguidores": 1219,
-   "contribuicoes": 1428,
+   "contribuicoes": 1507,
    "cidade": "outra"
   },
   {
@@ -6793,8 +6802,8 @@
    "nome": "Wenceslau Neto",
    "avatar": "https://avatars.githubusercontent.com/u/286967?s=96&u=f1de5c1bc256c69ac5971f9f9ee85d3526975c9f&v=4",
    "localizacao": "Porto - Portugal ",
-   "seguidores": 342,
-   "contribuicoes": 53,
+   "seguidores": 335,
+   "contribuicoes": 58,
    "cidade": "porto"
   },
   {
@@ -6802,8 +6811,8 @@
    "nome": "Wendell Adriel",
    "avatar": "https://avatars.githubusercontent.com/u/11641518?s=96&u=49ddd7ceee24ff1dfd54f04e56dbec3f8093e9c2&v=4",
    "localizacao": "Portugal",
-   "seguidores": 782,
-   "contribuicoes": 1728,
+   "seguidores": 783,
+   "contribuicoes": 1745,
    "cidade": "outra"
   },
   {
@@ -6812,7 +6821,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/119131920?s=96&u=8e1f39a0e839c55fd51d4b8b9660519c5a8daccb&v=4",
    "localizacao": "Braga",
    "seguidores": 4,
-   "contribuicoes": 328,
+   "contribuicoes": 327,
    "cidade": "braga"
   },
   {
@@ -6821,7 +6830,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/3519109?s=96&u=b6504faa8475d85134f5ab3fc60e5ac82408a475&v=4",
    "localizacao": "Braga, Portugal",
    "seguidores": 41,
-   "contribuicoes": 673,
+   "contribuicoes": 696,
    "cidade": "braga"
   },
   {
@@ -6829,7 +6838,7 @@
    "nome": "ꜰʀᴀɴᴄɪꜱᴄᴏ ᴄᴀʀᴠᴀʟʜᴏ",
    "avatar": "https://avatars.githubusercontent.com/u/247057646?s=96&u=ad7b531a9f92b1bb11bf205d3c513f6cbb85a07d&v=4",
    "localizacao": "Portugal | Braga",
-   "seguidores": 65,
+   "seguidores": 61,
    "contribuicoes": 152,
    "cidade": "braga"
   },
@@ -6847,8 +6856,8 @@
    "nome": "Ivan Petrychenko",
    "avatar": "https://avatars.githubusercontent.com/u/40147621?s=96&u=d927c3b0b28b6d2b93cc761cf0f9db3fd07f5ddb&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 915,
-   "contribuicoes": 88,
+   "seguidores": 914,
+   "contribuicoes": 89,
    "cidade": "lisboa"
   },
   {
@@ -6856,7 +6865,7 @@
    "nome": "yarieldis",
    "avatar": "https://avatars.githubusercontent.com/u/2753404?s=96&u=312bb727901a04272c05201c336b1088e51e208d&v=4",
    "localizacao": "Braga",
-   "seguidores": 10,
+   "seguidores": 11,
    "contribuicoes": 189,
    "cidade": "braga"
   },
@@ -6865,7 +6874,7 @@
    "nome": "Ben Jones",
    "avatar": "https://avatars.githubusercontent.com/u/1703155?s=96&v=4",
    "localizacao": "Lisbon / Berlin / London",
-   "seguidores": 314,
+   "seguidores": 313,
    "contribuicoes": 14,
    "cidade": "lisboa"
   },
@@ -6884,7 +6893,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/63919176?s=96&u=293535667ea0b0f0c3fe89ab65a8790112cac22f&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 3,
-   "contribuicoes": 578,
+   "contribuicoes": 568,
    "cidade": "coimbra"
   },
   {
@@ -6920,7 +6929,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/450535?s=96&u=ae8f37a46cf6f43fa58adfeec545b960fdffe20b&v=4",
    "localizacao": "Coimbra, Portugal",
    "seguidores": 92,
-   "contribuicoes": 138,
+   "contribuicoes": 139,
    "cidade": "coimbra"
   },
   {
@@ -6929,7 +6938,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/167918958?s=96&u=60e6869a00b721970f774743d3d73940069a9155&v=4",
    "localizacao": "Coimbra",
    "seguidores": 4,
-   "contribuicoes": 283,
+   "contribuicoes": 177,
    "cidade": "coimbra"
   },
   {
@@ -6964,8 +6973,8 @@
    "nome": "zkcryptweb",
    "avatar": "https://avatars.githubusercontent.com/u/94915518?s=96&u=e2128199c269ecef0fd5c93cf3973064541e559f&v=4",
    "localizacao": "Lisbon",
-   "seguidores": 1216,
-   "contribuicoes": 455,
+   "seguidores": 1219,
+   "contribuicoes": 452,
    "cidade": "lisboa"
   },
   {
@@ -6974,7 +6983,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1125631?s=96&v=4",
    "localizacao": "Lisbon",
    "seguidores": 27,
-   "contribuicoes": 1083,
+   "contribuicoes": 1090,
    "cidade": "lisboa"
   }
  ],
@@ -6982,104 +6991,104 @@
   "pais": {
    "contribuicoes": [
     "pirapira",
-    "Correia-jpv",
     "JarbasAl",
+    "Correia-jpv",
     "DiogoRibeiro7",
     "rcarmo",
     "Th0rgal",
-    "PascalPixel",
     "thesyncim",
     "daniel3303",
     "tritao",
+    "infinityabundance",
     "FACorreiaa",
     "adolfousier",
-    "infinityabundance",
-    "otaviojava",
     "rodrgds",
+    "otaviojava",
     "ricardoparro",
     "rubenmarcus",
     "tsouza",
     "azevedodiogo",
-    "acidiney",
     "gustavovalverde",
-    "motanelson",
+    "acidiney",
+    "jagmarques",
     "snipe",
+    "motanelson",
     "art-shen",
     "Hugo0",
-    "jagmarques",
     "dannyhw",
     "carlosflorencio",
-    "joao-vasconcelos",
-    "hitchho",
     "nategeier",
+    "joao-vasconcelos",
     "jvpts11",
+    "hitchho",
     "Jorl17",
     "rgl",
-    "neteinstein",
-    "JoseRFJuniorLLMs",
     "s0undt3ch",
+    "JoseRFJuniorLLMs",
+    "neteinstein",
     "akadjoker",
     "timlinux",
-    "peucastro",
     "tenequm",
-    "nelsonic",
-    "oliota",
     "srtab",
-    "nunocoracao",
     "almeidx",
-    "adamchainz",
-    "joamag",
+    "peucastro",
+    "dennisfsilva",
+    "nelsonic",
     "nflaig",
-    "nunomaduro",
-    "pedrorocha-net",
+    "nunocoracao",
+    "oliota",
     "madarco",
+    "joamag",
+    "adamchainz",
+    "semihalev",
+    "nunomaduro",
+    "jrnxf",
+    "pedrorocha-net",
     "SergioEstevao",
     "SantiagoDevRel",
-    "semihalev",
-    "jrnxf",
-    "ElianeOliota",
+    "buggins",
+    "rafael2k",
     "leandrodamascena",
+    "ElianeOliota",
     "macabeus",
+    "JGalego",
     "0xferit",
     "vaporif",
-    "rafael2k",
-    "RubenSousaDinis",
-    "nublson",
+    "LyeZinho",
     "niquola",
+    "nublson",
+    "RubenSousaDinis",
     "thomastabs",
+    "rodloboz",
+    "hugomrdias",
     "jcalado",
     "alexcastrodev",
-    "tamtamchik",
-    "brunoamaral",
-    "JGalego",
-    "hugomrdias",
-    "LyeZinho",
-    "dennisfsilva",
-    "rodloboz",
     "vgeorge",
-    "Elfo404",
-    "andrefs",
-    "filipecabaco",
-    "buggins",
+    "brunoamaral",
     "BrunoAndreDias",
-    "nicko-ai",
+    "tamtamchik",
+    "Elfo404",
+    "gmatosferreira",
+    "filipecabaco",
+    "andrefs",
     "DanielFran",
+    "PedroLunet",
+    "nicko-ai",
     "jcfs",
     "pmoura",
-    "Diogo-Serra",
-    "PedroLunet",
+    "natanloterio",
+    "PrinceSalatyell",
+    "josemvcerqueira",
+    "gbl08ma",
     "EmersonSabino34",
-    "gmatosferreira",
+    "lgpy",
+    "Diogo-Serra",
     "bgcngm",
     "roll",
-    "natanloterio",
-    "goncalossilva",
-    "CesarNog",
-    "dcversus",
-    "diogotcorreia",
-    "joaosa",
-    "joaodavidsilva",
     "dariogriffo",
+    "goncalossilva",
+    "joaosa",
+    "CesarNog",
     "joa-quim"
    ],
    "seguidores": [
@@ -7096,7 +7105,6 @@
     "m1guelpf",
     "nelsonic",
     "mattdelacdev",
-    "brunocasanova",
     "vasturiano",
     "filhodanuvem",
     "r00t-3xp10it",
@@ -7107,8 +7115,8 @@
     "SimCoderYoutube",
     "gdbinit",
     "sgolemon",
-    "dpgaspar",
     "guithepc",
+    "dpgaspar",
     "otaviojava",
     "rubenmarcus",
     "wbnns",
@@ -7117,8 +7125,8 @@
     "Pedromdsn",
     "pgte",
     "brocaar",
-    "diogocarrola",
     "pedrouid",
+    "diogocarrola",
     "elizabetdev",
     "franciscofranco",
     "RuiSantosdotme",
@@ -7133,26 +7141,26 @@
     "rafegal",
     "WendellAdriel",
     "joaotavora",
-    "linesky",
     "joaomgcd",
+    "linesky",
     "pires",
     "jovbcorreia",
     "fidalgodev",
-    "rcarmo",
     "macabeus",
+    "rcarmo",
     "andrew--r",
     "rubsxyz",
     "Wandersondu",
     "tapmorales",
     "FMCalisto",
-    "Fytex",
     "dhanishgajjar",
-    "DiogoRibeiro7",
+    "Fytex",
     "dvgodoy",
+    "DiogoRibeiro7",
     "jorgecarleitao",
+    "Th0rgal",
     "0xacb",
     "mayconmesquita",
-    "Th0rgal",
     "FanJups",
     "codebuil",
     "daniel3303",
@@ -7162,26 +7170,27 @@
     "EDGI9",
     "21Johnn",
     "ponces",
-    "TGlide",
     "RuiRomano",
+    "TGlide",
+    "searadacunha",
     "listochkin",
     "mxssl",
     "reisdev",
     "satazor",
     "filipi86",
-    "jotavare",
     "isabelcosta",
+    "jotavare",
     "shayanb",
     "Correia-jpv",
     "stevenroose",
     "FFY00",
+    "SaraFreitas-dev",
     "alcueca",
     "waldyrious",
     "kanytu",
     "porqueeuprogramo",
-    "maciejhirsz",
     "gsferreira",
-    "SaraFreitas-dev",
+    "maciejhirsz",
     "sw33tLie"
    ]
   },
@@ -7189,104 +7198,104 @@
    "contribuicoes": [
     "rcarmo",
     "Th0rgal",
-    "PascalPixel",
     "thesyncim",
     "daniel3303",
     "ricardoparro",
     "rubenmarcus",
     "tsouza",
     "gustavovalverde",
-    "motanelson",
     "snipe",
+    "motanelson",
     "art-shen",
     "Hugo0",
     "carlosflorencio",
+    "nategeier",
     "joao-vasconcelos",
     "hitchho",
-    "nategeier",
     "rgl",
     "s0undt3ch",
-    "oliota",
     "nunocoracao",
-    "adamchainz",
-    "pedrorocha-net",
+    "oliota",
     "madarco",
-    "SergioEstevao",
+    "adamchainz",
     "semihalev",
+    "pedrorocha-net",
+    "SergioEstevao",
+    "rafael2k",
     "ElianeOliota",
+    "JGalego",
     "0xferit",
     "vaporif",
-    "rafael2k",
-    "RubenSousaDinis",
-    "nublson",
     "niquola",
+    "nublson",
+    "RubenSousaDinis",
     "thomastabs",
-    "brunoamaral",
-    "JGalego",
     "rodloboz",
+    "brunoamaral",
     "Elfo404",
+    "gmatosferreira",
     "filipecabaco",
+    "PedroLunet",
     "nicko-ai",
     "jcfs",
-    "Diogo-Serra",
-    "PedroLunet",
-    "EmersonSabino34",
-    "gmatosferreira",
-    "bgcngm",
     "natanloterio",
-    "dcversus",
-    "diogotcorreia",
-    "joaosa",
-    "joaodavidsilva",
-    "FabioPinheiro",
-    "andreaTP",
-    "shayanb",
     "PrinceSalatyell",
     "josemvcerqueira",
+    "EmersonSabino34",
+    "Diogo-Serra",
+    "bgcngm",
+    "joaosa",
+    "diogotcorreia",
+    "dcversus",
+    "andreaTP",
+    "joaodavidsilva",
     "GigaHierz",
+    "FabioPinheiro",
+    "shayanb",
     "alcides",
-    "enterprise46722",
     "JoseSoares01",
-    "psd-coder",
     "CoolAssPuppy",
+    "andrebras",
+    "psd-coder",
     "g8a9",
     "andirsun",
+    "microchipgnu",
+    "thcp",
     "afsc19",
     "jonnyparris",
     "balegas",
-    "thcp",
-    "temospena",
     "ricardoferreirax",
-    "G4brym",
+    "temospena",
     "elliothimmelfarb",
+    "blasrodri",
+    "G4brym",
+    "carjorvaz",
     "ilyador",
     "topemalheiro",
-    "blasrodri",
-    "joaopalmeiro",
     "dreispt",
-    "g-andrade",
-    "Bunn",
-    "guilherme-andrade",
+    "joaopalmeiro",
     "ulissesferreira",
-    "microchipgnu",
+    "g-andrade",
+    "guilherme-andrade",
+    "MarcelloDuarte",
+    "Bunn",
     "gundisalwa",
+    "joaovitoriasilva",
     "oliche",
     "kikoveiga",
-    "lucic71",
-    "joaovitoriasilva",
-    "marmade",
-    "flaviomartins",
-    "MarcelloDuarte",
-    "andrebras",
-    "mordamax",
-    "egorkhmelev",
     "abronan",
+    "lucic71",
+    "marmade",
+    "mordamax",
+    "flaviomartins",
+    "egorkhmelev",
+    "cpruijsen",
     "flixlix",
     "Tavernari",
-    "kigiri",
     "zone-live",
+    "fabiogiolito",
     "filipeom",
-    "dickhardt"
+    "kigiri"
    ],
    "seguidores": [
     "simplesteph",
@@ -7301,8 +7310,8 @@
     "r00t-3xp10it",
     "snipe",
     "sgolemon",
-    "dpgaspar",
     "guithepc",
+    "dpgaspar",
     "rubenmarcus",
     "zkcryptweb",
     "sikozonpc",
@@ -7338,32 +7347,32 @@
     "alcides",
     "kremalicious",
     "malerey",
-    "enivaldoqueiroz",
-    "kigiri",
-    "pulgamecanica",
     "celso",
+    "kigiri",
     "diogotcorreia",
+    "enivaldoqueiroz",
+    "pulgamecanica",
     "brunomikoski",
     "yogiben",
     "rgl",
     "rogeriopvl",
     "joaocarvalhoopen",
+    "louisedesadeleer",
     "gustavovalverde",
+    "EnkrateiaLucca",
     "kaiosilveira",
     "psanrosa13",
-    "EnkrateiaLucca",
     "sgomes",
-    "louisedesadeleer",
-    "all-an",
     "jbergstroem",
+    "all-an",
     "codacy-badger",
     "afonsopc",
     "pedrorijo91",
     "MarcelloDuarte",
     "cyco130",
-    "rtfpessoa",
     "abronan",
     "romashamin",
+    "rtfpessoa",
     "bernorieder",
     "gnunicorn",
     "PamelaRondina",
@@ -7371,23 +7380,23 @@
     "a-bentofreire",
     "Bunn",
     "orium",
-    "gottagetgit",
-    "PascalPixel",
     "G4brym",
+    "gottagetgit",
     "nunocoracao",
     "ThamaraHessel",
     "henriqueta-sampaio",
     "carlosflorencio",
-    "umbertogriffo",
     "ncruces",
+    "umbertogriffo",
     "fabiosantoscode",
     "filipecabaco",
-    "enterprise46722",
     "joaopaulolndev",
     "southgate",
     "dcsg",
     "emilebosch",
     "ftonato",
+    "nunoplopes",
+    "amdj15",
     "tamer1an"
    ]
   },
@@ -7401,102 +7410,101 @@
     "peucastro",
     "joamag",
     "jrnxf",
-    "tamtamchik",
-    "hugomrdias",
-    "andrefs",
     "buggins",
-    "goncalossilva",
+    "hugomrdias",
+    "tamtamchik",
+    "andrefs",
     "dariogriffo",
+    "goncalossilva",
     "choraria",
     "bdmendes",
-    "paulojmdias",
     "Denionline",
+    "paulojmdias",
     "levifig",
-    "joseairosa",
     "italoalmeida0",
+    "FernandoMiguel",
     "fpmirabile",
     "andresilva",
     "HenriqueSFernandes",
     "dcastro",
-    "simaopsbarbosa",
-    "MessiasLima",
-    "tskxz",
+    "joseairosa",
     "duartecaldascardoso",
+    "tskxz",
     "avainfo",
+    "MessiasLima",
+    "simaopsbarbosa",
     "Fabio-A-Sa",
     "dpasukhi",
-    "FernandoMiguel",
     "dani-77",
     "pedronfigueiredo",
+    "samueltorres",
+    "fabox-os",
+    "luisalima",
     "Benevanio",
     "rquintino",
-    "luisalima",
     "thiagobrez",
-    "diogogomesaraujo",
-    "emmesphere",
     "SaraFreitas-dev",
-    "fabox-os",
+    "emmesphere",
     "jorgeatorres",
     "joaobispo",
     "frm",
     "marcosstefani",
     "Sirze01",
-    "kiko-g",
-    "murillowelsi",
+    "rickmff",
+    "diogogomesaraujo",
     "icpmtech",
     "berTrindade",
-    "rickmff",
-    "therappha",
-    "mistic",
     "migsilva89",
-    "Juskocode",
+    "therappha",
+    "murillowelsi",
+    "mistic",
     "pkoch",
     "felipehillebrand-ops",
     "iurykrieger",
     "rfgamaral",
+    "Juskocode",
     "paulsp94",
+    "Albertoocosta",
     "pablovqueiroz",
     "vivaccar",
-    "Albertoocosta",
     "izzytoot",
     "nelohenriq",
     "jpdias",
     "larocquel",
     "Daniela-Padilha",
+    "RitaPeixoto",
     "isneru",
+    "birth1mark",
+    "vasco-branco06",
     "aquelemiguel",
     "fao89",
     "DanielFonsecaa",
     "DFilipeS",
-    "SirAlabar",
     "ltarkker",
-    "birth1mark",
-    "tesserato",
-    "tomas-sucena",
+    "mAd-5864",
+    "SirAlabar",
     "GabrielNunes12",
-    "segurancadpm",
     "joaofgoncalves",
+    "tomas-sucena",
+    "segurancadpm",
     "andremartingo",
     "Ca-moes",
+    "tesserato",
     "xRuiAlves",
     "decioferreira",
     "ubmit",
+    "lvendrame",
     "mdfpva",
     "Hellom-World",
-    "lvendrame",
-    "CLMartello",
-    "mAd-5864",
-    "Vmvs007",
-    "mmiguelo",
     "tiagonoronha",
+    "Vmvs007",
     "ticklemynausea",
-    "brunomachadors",
     "danielsp45",
+    "brunomachadors",
     "Fyzu"
    ],
    "seguidores": [
     "cusspvz",
-    "brunocasanova",
     "gabrielpconceicao",
     "emilwallner",
     "SimCoderYoutube",
@@ -7505,10 +7513,10 @@
     "ponces",
     "satazor",
     "Correia-jpv",
-    "porqueeuprogramo",
-    "maciejhirsz",
-    "gsferreira",
     "SaraFreitas-dev",
+    "porqueeuprogramo",
+    "gsferreira",
+    "maciejhirsz",
     "pedrommcarrasco",
     "danieljvsa",
     "bastos88",
@@ -7530,8 +7538,8 @@
     "hugomrdias",
     "douglasramalho",
     "BrunoBernardino",
-    "rconstanzo",
     "antonio-pedro99",
+    "rconstanzo",
     "Jumaruba",
     "Nuno-Jesus",
     "goncalossilva",
@@ -7551,38 +7559,38 @@
     "SopadeGalinha",
     "xRuiAlves",
     "joamag",
-    "lucasnapomucena",
     "buggins",
+    "lucasnapomucena",
     "franciscoamado",
     "wellingtonjhn",
-    "anacsv",
     "bdmendes",
-    "duartecaldascardoso",
-    "rafaelverger",
+    "anacsv",
     "ltarkker",
+    "rafaelverger",
+    "duartecaldascardoso",
     "pintsized",
+    "CBaquero",
     "thePeras",
     "Benevanio",
-    "CBaquero",
     "golangis",
     "samyuh",
+    "felipek",
     "hjdesigner",
     "joaopereirawd",
     "pkoch",
     "DanielFonsecaa",
-    "felipek",
     "matildeopbravo",
     "dariogriffo",
     "lucashungaro",
     "ziliolu",
     "alvesjtiago",
     "snowhp",
-    "joao-conde",
-    "rafaelcpalmeida",
     "Vmvs007",
-    "joaoreis16",
-    "BrunoGeorgevich",
     "CasalMiriam",
+    "joao-conde",
+    "joaoreis16",
+    "rafaelcpalmeida",
+    "BrunoGeorgevich",
     "christophermoura",
     "luisalima",
     "vitormeriat",
@@ -7594,111 +7602,112 @@
     "gwealm",
     "kintoandar",
     "MarkosComK",
-    "choraria"
+    "choraria",
+    "marcioalthmann"
    ]
   },
   "braga": {
    "contribuicoes": [
     "azevedodiogo",
     "jvpts11",
-    "nelsonic",
     "srtab",
     "dennisfsilva",
+    "nelsonic",
     "BrunoAndreDias",
+    "Miguelii",
     "nicolastakashi",
     "naps62",
     "jrpereira",
-    "Miguelii",
     "a104437ana",
     "thiagovasconcellos",
     "rodrigoaraujo9",
     "imbrunosantoos",
-    "bolt12",
     "ambs",
+    "bolt12",
     "pedromsilvapt",
     "xavierpinho",
     "Franciscoborges2002",
-    "jcorreia11",
     "urchifox",
+    "jcorreia11",
     "Luismpso",
     "jfranciscosousa",
     "jessicabaptistello",
     "AlexDobrushskiy",
+    "rodrinac",
     "IVSOP",
     "artursalgado",
-    "rodrinac",
     "daviduartecf",
     "waldyrious",
-    "esdrassantos06",
     "ianalvess",
-    "luis7788",
-    "voidbert",
     "migueloliveira6",
+    "voidbert",
+    "esdrassantos06",
     "mayckol",
+    "luis7788",
     "Diogoesteves11",
     "AndreCerqueira",
+    "reisportela",
     "Muniz1994",
     "luis25franca",
-    "reisportela",
-    "mopanc",
     "ribeiropdiogo",
-    "Curio5813",
-    "mtsguerra",
+    "mopanc",
+    "Guiguerreiro39",
     "josecm",
-    "Patoinks",
+    "mtsguerra",
     "AndreNogueira",
-    "BjornFJohansson",
+    "Patoinks",
+    "Curio5813",
     "whynotsanty",
-    "cunhamauro",
+    "RBraga01",
+    "BjornFJohansson",
     "TurnGui",
     "jl-martins",
     "mafaldasampaiomoura-cmyk",
-    "RBraga01",
-    "Guiguerreiro39",
-    "hmiguim",
     "cx-artur-ribeiro",
+    "cunhamauro",
     "carolinavdias",
+    "hmiguim",
     "brunnolou",
     "Jinjas",
     "DavideSilva",
-    "pedromeruge",
-    "kyar1s",
+    "cactuskid",
     "flaviorg",
-    "joaopaulobatistaazevedo",
     "pereiravp",
-    "rootkitdan",
+    "hallllow29",
+    "kyar1s",
+    "pedromeruge",
+    "rjblopes",
+    "mikusher",
     "joaop21",
+    "rootkitdan",
     "150TENET",
+    "mpadinhabrandao",
     "iurig21",
+    "joaopaulobatistaazevedo",
     "ramigs",
     "diogo-costa-silva",
-    "Edegare",
+    "taveira60",
     "Digazz19",
     "Eduard0Rocha",
     "JoaoGuedes01",
-    "AnyTng",
     "filipe3x",
-    "mikusher",
-    "taveira60",
+    "Edegare",
+    "domingosdeeulariadumba",
+    "RRua",
     "flaviaraujo",
     "lassisg",
-    "danielRep",
-    "diogocsilva12",
-    "domingosdeeulariadumba",
     "ruilopesm",
-    "felipejn",
-    "luis100",
     "MikeDM16",
+    "diogocsilva12",
+    "felipejn",
+    "danielRep",
+    "AnyTng",
+    "luis100",
     "JD557",
-    "DinisRosa",
-    "yarieldis",
     "Minigonga",
-    "simaosica",
     "camilagksantos",
-    "fabiocosta191",
-    "Ballordin",
-    "Diogo-Rodriigues",
-    "djcouto"
+    "yarieldis",
+    "Ballordin"
    ],
    "seguidores": [
     "nelsonic",
@@ -7714,10 +7723,10 @@
     "brunnolou",
     "bolt12",
     "gabrielpoca",
-    "stecklerdav",
-    "Curio5813",
     "voidbert",
+    "Curio5813",
     "ruimgbarros",
+    "stecklerdav",
     "feliciofilipe",
     "aribeiro-cris",
     "maurobaraldi",
@@ -7743,32 +7752,32 @@
     "laraujo7",
     "zesilva63",
     "faelpatrick",
-    "antoniobrandao",
     "leviathanch",
+    "antoniobrandao",
     "rapzo",
     "SimaoQuintela",
     "joao-cleal",
     "paulossousa29",
-    "MayorX500",
     "diogogmatos",
+    "MayorX500",
     "luispedrovieira30",
     "Pacifico53",
-    "puyol105",
     "VitorLelis",
-    "BjornFJohansson",
+    "puyol105",
     "MFJess",
     "zbastos",
-    "xic0z",
     "AfonsoMartins26",
+    "BjornFJohansson",
     "joselcvarela",
     "JoseNunoOliveira",
     "jcapels",
     "JD557",
     "mopanc",
-    "andrefgneves",
+    "xic0z",
     "filipeguimaraes",
     "srtab",
     "83Deadlock",
+    "andrefgneves",
     "erichkist",
     "jfranciscosousa",
     "miguelpinto98",
@@ -7776,19 +7785,19 @@
     "rmdmachado",
     "goncalotomas",
     "helderrrg",
-    "vaniarey",
     "158bubbles",
     "80Hefner",
     "jgrocha",
     "teixeiramarcia",
+    "vaniarey",
     "zer0-5",
-    "jrpereira",
     "miguelsolino",
+    "jrpereira",
+    "27Nizzo",
     "flaviaraujo",
     "goncaloacteixeira",
-    "ritacamacho",
-    "27Nizzo",
     "azevedodiogo",
+    "ritacamacho",
     "barbier",
     "danielcarvalhopt",
     "diemesleno",
@@ -7797,9 +7806,9 @@
     "A82516",
     "gabrielasfc",
     "Lucena02",
-    "ruifreitas",
     "cruz-f",
     "EnzoVieira",
+    "ruifreitas",
     "thiagovasconcellos"
    ]
   },
@@ -7807,17 +7816,17 @@
    "contribuicoes": [
     "adolfousier",
     "jagmarques",
+    "lgpy",
     "RomarQ",
     "juliareboucasleite",
     "lz20r",
     "khwx",
     "radcortez",
     "octaviofilipepereira",
-    "lgpy",
-    "MiguelFernandes9",
+    "ivan-kalachikov",
     "joaquimrcarvalho",
     "amyodov",
-    "ivan-kalachikov",
+    "MiguelFernandes9",
     "sdsantos",
     "tiagofaraujo",
     "joanagmaia",
@@ -7826,85 +7835,85 @@
     "jfcmartins",
     "zalodias",
     "jpcercal",
-    "brunobat",
-    "mariobalca",
-    "pakerwreah",
-    "joaosoaresesilva",
     "migasantunes",
-    "luisfmsonegrao",
-    "Joaodss",
-    "CarlossOliveira",
+    "mariobalca",
+    "brunobat",
+    "joaosoaresesilva",
+    "pakerwreah",
     "Jaliborc",
+    "Joaodss",
     "pprimor",
-    "joaoleal",
+    "CarlossOliveira",
     "luiscunhacsc",
-    "6135",
-    "noegodinho",
+    "joaoleal",
     "mariadriana-deemaze",
-    "phi19",
+    "noegodinho",
     "luizgabriellf",
+    "phi19",
+    "6135",
     "Kiurads",
     "joaoLouceiro",
     "diogor0d",
+    "jpboliv",
     "TheooAndre",
+    "lfac-pt",
     "MesutUluag",
     "teshomederessa",
     "DynamicPhysicsLab",
-    "lfac-pt",
     "andrecj93",
     "adorilson",
     "TiagoPaiva4",
-    "zelario",
+    "luisfmsonegrao",
     "rcfduarte",
-    "Pedr0S22",
-    "luanacarolinareis",
     "JaelsonS",
+    "Pedr0S22",
     "MiguelGrilo",
-    "estevaoabreu",
     "psampaioc",
-    "httpirsh",
+    "luanacarolinareis",
+    "estevaoabreu",
     "jorgesousa",
+    "risantos",
     "oleksandry24",
-    "BAKROOT",
     "MAPdC",
     "thiagohsr",
     "mariaiffonseca",
-    "risantos",
-    "akcelgraca",
     "JoaoTMDias",
+    "akcelgraca",
+    "BAKROOT",
     "diogo-luz",
-    "DaviGama08",
-    "mcabralpinto",
     "Superar",
     "tiagomendes04",
     "jopedroliveira",
+    "mcabralpinto",
     "bielpeclat",
     "nibau-ramos",
-    "inesmarcal",
+    "zelario",
+    "billy-esteves",
     "carolina8104",
     "joaosantoss12",
-    "jpboliv",
+    "inesmarcal",
     "cheiinho",
     "Cybonic",
     "JohnyPeters",
-    "raquelmrsantos",
-    "AJPreto",
     "lalmachado",
+    "AJPreto",
+    "raquelmrsantos",
     "davidcanas",
     "joaomanaia",
-    "joelsansana",
     "lcavadas",
+    "joelsansana",
     "nandodani",
-    "ventgui28",
     "zehsilva",
+    "ventgui28",
+    "LinoxVaz",
     "McDoritos",
-    "sjooaaoo",
     "cemremete",
+    "ricardomar",
     "ze-dinis",
     "castroxdev",
-    "ricardomar",
     "mglraimundo",
-    "Ramyad20"
+    "ClaudioFritzen",
+    "fbatista"
    ],
    "seguidores": [
     "radcortez",
@@ -7929,84 +7938,84 @@
     "pakerwreah",
     "brecke",
     "rjvitorino",
-    "bffcorreia",
     "thiagohsr",
-    "fxvnder",
+    "bffcorreia",
     "alvieboy",
+    "fxvnder",
     "danielcardoso",
     "joaomartiniano",
     "tiagomnh",
     "tserra",
     "jlbribeiro",
     "lfac-pt",
-    "sirNugg3ts",
     "aframires",
     "ClaudioFritzen",
+    "sirNugg3ts",
     "ZackPlauche",
     "jpgbarbosa",
-    "RaquelMichelon",
     "laginha",
     "manelfideles",
+    "RaquelMichelon",
     "AlexandreTapadinhas",
-    "antoniolucascr",
     "ggraca",
     "SamuelCarinhas",
     "brNX",
     "davidcanas",
     "RafaelAlves93",
     "Squalexy",
+    "antoniolucascr",
     "nunorpj",
     "joaosilva21",
     "luis-rei97",
     "Rita00",
     "cabralpinto",
-    "jagmarques",
     "joaodiogocosta",
     "mariobalca",
-    "rcfduarte",
     "therealAlex23",
     "paulo-cortesao",
+    "rcfduarte",
     "RodriguesGabriel",
     "DMeneses01",
     "fbatista",
+    "jagmarques",
     "joao-carnide",
     "renatodeleao",
-    "Kiurads",
     "anamateus",
+    "cazevedo",
     "davidbsp",
     "inesmarcal",
     "pmsoares",
     "ralmachado",
-    "cazevedo",
     "dbgfribeiro",
     "joaor",
+    "Kiurads",
     "renatojmsantos",
+    "thiffany33",
     "joanagmaia",
     "pjaneiro",
-    "thiffany33",
-    "tomasmcm",
     "ansisec",
     "cmfonseca",
     "gustavolobo",
+    "tomasmcm",
     "disbeat",
     "jopedroliveira",
     "locci",
     "teresalazar13",
+    "bcaceiro",
     "danielazevedo",
     "giocondo91",
+    "jdrdionisio",
     "noegodinho",
     "rfer",
-    "bcaceiro",
     "diniscm",
-    "JaelsonS",
-    "jdrdionisio",
     "mcabralpinto",
     "Migalvao",
-    "NunoPontes",
     "PugtgYosuky",
     "RomarQ",
     "sneves-git",
-    "dfsobreira"
+    "dfsobreira",
+    "JaelsonS",
+    "JoaoTMDias"
    ]
   }
  }

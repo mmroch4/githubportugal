@@ -1,63 +1,63 @@
 {
- "geradoEm": "2026-11-23T16:13:41.713Z",
- "pessoas": 5109,
- "ativas": 3361,
- "contribuicoes": 1202168,
- "seguidores": 398428,
+ "geradoEm": "2026-11-30T17:23:22.528Z",
+ "pessoas": 5115,
+ "ativas": 3374,
+ "contribuicoes": 1211588,
+ "seguidores": 396313,
  "cidades": {
   "lisboa": 2003,
   "braga": 996,
   "coimbra": 989,
-  "porto": 631,
-  "outra": 490
+  "porto": 633,
+  "outra": 494
  },
  "linguagens": {
   "JavaScript": 759,
-  "Python": 711,
+  "Python": 713,
   "TypeScript": 467,
-  "Java": 388,
-  "C": 317,
-  "HTML": 308,
-  "Jupyter Notebook": 186,
+  "Java": 389,
+  "C": 321,
+  "HTML": 303,
+  "Jupyter Notebook": 188,
   "C#": 171,
   "C++": 149,
-  "PHP": 133,
-  "Go": 104,
-  "Ruby": 98,
-  "Shell": 95,
+  "PHP": 134,
+  "Go": 103,
+  "Ruby": 97,
+  "Shell": 94,
   "CSS": 89,
-  "Kotlin": 77,
-  "Rust": 64,
-  "Swift": 53,
+  "Kotlin": 78,
+  "Rust": 66,
+  "Swift": 54,
   "TeX": 33,
   "Dart": 30,
-  "R": 23,
+  "R": 22,
   "Elixir": 21,
   "Lua": 21,
   "Vue": 21,
-  "Haskell": 17,
+  "Haskell": 18,
   "MATLAB": 16,
   "PowerShell": 14,
   "Scala": 14,
   "Objective-C": 14,
   "Makefile": 12,
-  "Dockerfile": 11,
-  "HCL": 11,
+  "HCL": 12,
+  "Dockerfile": 10,
   "Svelte": 8,
   "Roff": 8,
   "Nix": 8,
+  "Solidity": 7,
   "SCSS": 7,
-  "Solidity": 6,
   "Erlang": 6,
   "Processing": 6,
   "Emacs Lisp": 5,
   "Perl": 5,
   "Astro": 5,
   "CoffeeScript": 5,
+  "Assembly": 5,
   "OCaml": 4,
   "Clojure": 4,
   "GDScript": 4,
-  "Assembly": 4,
   "Zig": 3,
   "Julia": 3,
   "PLpgSQL": 3,
@@ -67,10 +67,9 @@
   "Common Lisp": 2,
   "RobotFramework": 2,
   "Gleam": 2,
-  "Groovy": 2,
   "Batchfile": 2,
+  "Groovy": 2,
   "TSQL": 2,
-  "Vala": 2,
   "ABAP": 2,
   "Haxe": 2,
   "Fortran": 2,
@@ -83,10 +82,11 @@
   "Yacc": 2,
   "PLSQL": 2,
   "GLSL": 1,
-  "OpenSCAD": 1,
   "Logtalk": 1,
+  "OpenSCAD": 1,
   "Pascal": 1,
   "PureScript": 1,
+  "Vala": 1,
   "Racket": 1,
   "Zephir": 1,
   "ActionScript": 1,
@@ -101,8 +101,8 @@
   "Stata": 1,
   "Elm": 1,
   "XSLT": 1,
-  "Dafny": 1,
   "Linear Programming": 1,
+  "Dafny": 1,
   "BitBake": 1,
   "AGS Script": 1,
   "Coq": 1,
@@ -112,8 +112,8 @@
   "COBOL": 1,
   "ShaderLab": 1,
   "SourcePawn": 1,
-  "Promela": 1,
   "xBase": 1,
+  "Promela": 1,
   "Mustache": 1,
   "EJS": 1,
   "ASP": 1,
@@ -123,32 +123,32 @@
   {
    "minimo": 0,
    "maximo": 0,
-   "pessoas": 1748
+   "pessoas": 1741
   },
   {
    "minimo": 1,
    "maximo": 99,
-   "pessoas": 2164
+   "pessoas": 2160
   },
   {
    "minimo": 100,
    "maximo": 499,
-   "pessoas": 787
+   "pessoas": 801
   },
   {
    "minimo": 500,
    "maximo": 999,
-   "pessoas": 184
+   "pessoas": 182
   },
   {
    "minimo": 1000,
    "maximo": 2999,
-   "pessoas": 167
+   "pessoas": 169
   },
   {
    "minimo": 3000,
    "maximo": null,
-   "pessoas": 59
+   "pessoas": 62
   }
  ],
  "historico": [
@@ -169,6 +169,12 @@
    "pessoas": 5109,
    "ativas": 3361,
    "contribuicoes": 1202168
+  },
+  {
+   "data": "2026-11-30",
+   "pessoas": 5115,
+   "ativas": 3374,
+   "contribuicoes": 1211588
   }
  ]
 }
